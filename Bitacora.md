@@ -1924,7 +1924,7 @@ Cline informó los siguientes resultados preliminares:
 
 ### Siguiente paquete de trabajo
 
-Preparar un único prompt de Cline que aborde M1.1–M1.3 y M2 en secuencia, con subpuntos numerados y reporte de evidencia por cada uno. Puede agrupar inspecciones compatibles, pero deberá detener la generación/regeneración de artefactos si encuentra una fuente no validada, una discrepancia de versión o una ambigüedad jurídica. Al finalizar, entregar matriz de estado, archivos revisados/modificados, comandos ejecutados, resultados, discrepancias, decisiones requeridas y lista exacta de puntos que habilitan M3.
+Preparar un único prompt de Cline para **M1 exclusivamente**: extracción y corrección de fuentes/artefactos, conforme a la actualización modular del 1-dic-2026. Enumerar cada subpunto, trabajar en orden y reportar archivo, ID/página, comando, resultado y evidencia. No iniciar M2, regenerar embeddings en lote, cargar Aurora ni desplegar. Si no puede confirmarse la fuente oficial, versión o estructura, detener ese punto y registrar el bloqueo. M2 solo se habilita tras el reporte y aceptación de M1.
 
 ### Restricciones vigentes
 
