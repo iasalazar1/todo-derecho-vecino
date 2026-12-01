@@ -1,4 +1,3 @@
-| J-22 | Integrar la recuperación estructurada de tablas al flujo de consulta. La recuperación híbrida de Tabla 22 PPCU está conectada al flujo público de Lambda y generación de respuestas; conservar pruebas de consulta puntual con `activity` y `zonification`, y consulta general desde CloudFront. No equivale a validar todas las celdas ni su vigencia jurídica. | Auditoría previa + commit `1a138f7de8cee5a4cd83b2a06eac6205e0e13feb`, Semana 9 (24-nov-2026) | Alta | S9 | ✅ Cerrado técnicamente — flujo híbrido desplegado y probado; la interfaz de parámetros se mantiene en S9-16/S10 según el plan |
 # Proyecto: Todo Derecho Vecino — MVP de estancia
 # Última actualización: 1 de diciembre de 2026 — revisión de extracción documental y plan Semana 10
 # Mantenedor: Agente de IA (bajo validación del usuario)
@@ -321,6 +320,7 @@ Este apartado documenta los datos que faltaron y que se preguntaron al usuario, 
 ---
 
 ## 9. Historial de pendientes cerrados
+| J-22 | Integración de recuperación estructurada de Tabla 22 PPCU en el flujo público de Lambda y generación de respuestas. | Semana 9 — 24-nov-2026 | Commit `1a138f7de8cee5a4cd83b2a06eac6205e0e13feb`; consulta puntual con `activity`/`zonification` por API y consulta general desde CloudFront reportadas como probadas. No cierra validación jurídica ni captura de parámetros en frontend. |
 
 | ID | Descripción | Cerrado en | Evidencia |
 |---|---|---|---|
