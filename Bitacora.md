@@ -1938,3 +1938,72 @@ No se autoriza en esta entrada:
 - destrucción o reconstrucción de DEV.
 
 Esta entrada registra el plan y el estado reportado. Las actividades se considerarán completadas únicamente cuando se incorporen evidencias verificables y la revisión correspondiente.
+
+---
+
+## Semana 10 — Actualización del plan y secuencia modular (1 de diciembre de 2026)
+
+**Esta actualización prevalece sobre la secuencia anterior en lo relativo al orden de ejecución y al alcance inmediato.** El trabajo operativo actual permanece en **M1: extracción y corrección de fuentes/artefactos de extracción**. M2 y los módulos posteriores no se consideran iniciados ni aprobados por el solo hecho de estar descritos aquí.
+
+### Organización modular del pipeline documental
+
+La modularización se hará sobre el procesador existente, no mediante la creación de un segundo pipeline paralelo. Antes de dividir código, Cline debe identificar las funciones actuales, sus entradas/salidas y dependencias; proponer límites de módulos y pruebas de caracterización. No reorganizar carpetas ni refactorizar de manera amplia durante la corrección de M1.
+
+| Módulo | Responsabilidad | Entrada | Salida / criterio de aceptación | Estado |
+|---|---|---|---|---|
+| **M1. Extracción** | Leer PDF; extraer texto digital; aplicar OCR solo donde el texto no sea utilizable; conservar páginas y procedencia; extraer tablas/cuadros a JSON con estructura; convertir gráficos/figuras relevantes en fichas descriptivas vinculadas a página y figura. Corregir las fuentes y artefactos de extracción identificados en el ODS. | PDF oficial/versionado y configuración del documento | Texto/JSON/fichas con referencias de página, IDs estables y sin pérdida silenciosa; cambios comparables con los artefactos existentes. No genera embeddings ni carga Aurora. | **En curso; único módulo activo** |
+| **M2. Calidad de extracción** | Pruebas de integridad y cotejo contra fuente: cobertura de índice, encabezados, artículos/apartados, tablas, notas, transitorios, OCR, páginas, continuidad y ausencia de truncamientos/duplicados. | Salidas de M1 + PDF fuente | Reporte por instrumento y elemento: aprobado, discrepancia o bloqueo, con ubicación exacta y evidencia. M1 no se cierra si quedan discrepancias sin resolver o bloqueadas explícitamente. | Pendiente de habilitación tras M1 |
+| **M3. Chunking, metadatos y configuración de búsqueda/vectorización** | Aplicar el procesador productivo para segmentar por unidad normativa/documental; definir metadatos, estrategia de chunking y parámetros de búsqueda/vectorización; preservar jerarquía, notas, tablas y citas. | Fuentes y extracción aprobadas por M1/M2 | Chunks trazables, metadatos validados y configuración versionada. No duplicar el chunker ni inferir contenido. | No iniciado |
+| **M4. Calidad de vectorización** | Validar correspondencia chunk-segmento, modelo/dimensión, IDs, texto fuente, conteos, duplicados, segmentos huérfanos y reproducibilidad. | Chunks/metadatos/configuración aprobados | Reporte reproducible por instrumento; cualquier diferencia explicada. | No iniciado |
+| **M5. Recuperación** | Evaluar recuperación semántica y estructurada, cobertura por instrumento y recuperación de tablas/celdas/notas. | Artefactos M4 + conjunto de consultas versionado | Resultados y métricas separadas por tipo de recuperación; sin afirmar calidad jurídica por score técnico. | No iniciado |
+| **M6. Generación y citas** | Revisar prompt, suficiencia de evidencia, fidelidad y citas. | Contexto recuperado validado | Pruebas de respuestas y citas; revisión jurídica humana separada. | No iniciado |
+| **M7. Integración, API y frontend** | Verificar contrato y experiencia de usuario después de estabilizar datos y recuperación. | Módulos anteriores aprobados | Pruebas de integración/E2E y manejo de evidencia insuficiente/errores. | No iniciado |
+| **M8. Evaluación, operación y entrega** | Evaluación reproducible, seguridad, documentación, demo y cierre controlado de DEV. | Evidencia de módulos anteriores | Informe de cierre, artefactos respaldados y decisiones pendientes explícitas. | No iniciado |
+
+### M1 — Alcance de ejecución actual
+
+#### M1.0 Control previo
+1. Confirmar rama `mvp-estancia`, estado local y diff antes de editar.
+2. Identificar el procesador productivo y los scripts ya existentes; no crear otro extractor/chunker.
+3. Registrar para cada archivo la versión, fuente oficial, URL, fecha de consulta y hash cuando estén disponibles.
+4. Conservar copia y comparación de los artefactos previos; no sobrescribir silenciosamente.
+5. Separar corrección de extracción de actualización de vigencia jurídica.
+
+#### M1.1 Leyes: versiones y correcciones identificadas en `Cambios en leyes.ods`
+- **Establecimientos Mercantiles:** cotejar PDF 5.7 con fuente oficial (reforma indicada al 21-ago-2026); actualizar texto y chunks derivados de 5.4 solo después de verificar la fuente. Revisar las diferencias del ODS, incluidas las adiciones/cambios de los arts. 2 y 10. Dividir el chunk `1f3c7123aebb`: Transitorios Primero–Décimo Primero por separado del bloque “Transitorios del Decreto”, con un chunk independiente por transitorio de decreto. Revisar art. 4 fr. XIII bis y el efecto de la controversia constitucional 252/2023 mediante fuente SCJN; dejar la conclusión jurídica a revisión humana.
+- **Desarrollo Urbano del DF:** cotejar versión 5.2 (reforma indicada al 22-jul-2026) con fuente oficial. Corregir los encabezados OCR de arts. 18, 60 y 90 y revisar chunks `d74b1b280a0e`, `7f1faf1d2444` y `cb2bfbaa50ce`. Incorporar los transitorios ausentes del texto/chunks con referencias de página.
+- **Cultura Cívica:** cotejar versión 3.1 (reforma indicada al 21-ago-2026) con fuente oficial. Revisar art. 29, art. 31 (tipo C, rango 21–50 UMA reportado en el ODS) y art. 32 como tabla estructurada; verificar transitorios. No tratar el resumen de diferencias como sustituto del PDF oficial.
+
+#### M1.2 PDDU Cuauhtémoc
+1. Verificar el JSON de Cuadro 15 reportado como 118 actividades/826 celdas; comprobar esquema, valores, procedencia y `nota_celda`.
+2. Verificar que zonificación `CB` sea admitida por el esquema y no se descarte.
+3. Mantener Cuadro 16 fila 3 cotejada según el ODS; procesar página 106 como parte de tabla, no inferir desde texto lineal.
+4. Eliminar la referencia errónea a “Cuadro 17-B”: el ODS indica que no existe con ese nombre en el PDF. Identificar el cuadro real por título/página antes de validar las filas/continuaciones.
+5. Mantener el inventario general de cuadros abierto; el avance de Cuadro 15 no cierra J-19 completo.
+
+#### M1.3 PPCU Hipódromo
+1. Definir criterios concretos para el JSON de Tabla 20, que abarca páginas 60–61: reglas, campos, notas y referencias a fuente.
+2. Conservar Tabla 22 como estructura separada; el ODS reporta 357 celdas y revisión de actividades/estados. J-25 permanece abierto por el significado de `permitido (*)` en el registro 29.
+3. Regenerar `PPCU_Hipodromo_reviewed_chunks.json` desde el procesador productivo solo después de validar la fuente y estructura; no regenerar embeddings ni cargar Aurora en M1.
+4. No concluir que Tabla 23 existe o no existe hasta terminar cotejo visual de numeración, títulos y continuidad del PDF.
+
+#### M1.4 Criterios de calidad para cada salida de extracción
+- JSON parseable y conforme al esquema vigente.
+- IDs únicos y no vacíos; relación explícita con documento, página y artículo/apartado/tabla/figura.
+- Valores y estados literales conservados, sin desplazamientos entre filas/columnas, truncamientos ni pérdida de notas.
+- OCR identificado como tal y cotejado donde afecte contenido normativo.
+- Gráficos/fichas descriptivas vinculados a la figura y página fuente; no inventar texto ilegible.
+- `needs_review` se conserva hasta revisión que autorice su cambio.
+- Reporte de discrepancias con archivo, ID, página, fragmento, comando y resultado.
+
+**Gate de M1:** detenerse y reportar si la fuente oficial/versionado no puede confirmarse, existe discrepancia normativa, el esquema no admite un valor literal, o una tabla/figura no puede reconstruirse sin inferencia. No avanzar a M2 hasta entregar matriz de M1 con evidencias y bloqueos; no avanzar a M3/M4 hasta aprobar M2.
+
+### Estado de asuntos vinculados
+- J-22 se registra como cerrado técnicamente por la integración híbrida probada en Semana 9; no cierra validación jurídica ni captura de parámetros en frontend.
+- J-19 queda parcial: Cuadro 15 estructurado/revisado; inventario total de cuadros sigue abierto.
+- J-25 permanece abierto.
+- Las reformas/versiones de las tres leyes son tareas de cotejo y actualización de extracción, no confirmación automática de vigencia jurídica.
+
+### Restricciones que siguen vigentes
+Durante M1: no invocar Bedrock, no cargar ni modificar Aurora, no desplegar, no cambiar IAM/Terraform, no modificar API/frontend, no regenerar embeddings, no hacer commit/push de código ni destruir/reconstruir DEV sin autorización específica. Esta actualización documental no autoriza esas acciones.
+
