@@ -1,6 +1,6 @@
-# ajustes_pendientes.md
+| J-22 | Integrar la recuperación estructurada de tablas al flujo de consulta. La recuperación híbrida de Tabla 22 PPCU está conectada al flujo público de Lambda y generación de respuestas; conservar pruebas de consulta puntual con `activity` y `zonification`, y consulta general desde CloudFront. No equivale a validar todas las celdas ni su vigencia jurídica. | Auditoría previa + commit `1a138f7de8cee5a4cd83b2a06eac6205e0e13feb`, Semana 9 (24-nov-2026) | Alta | S9 | ✅ Cerrado técnicamente — flujo híbrido desplegado y probado; la interfaz de parámetros se mantiene en S9-16/S10 según el plan |
 # Proyecto: Todo Derecho Vecino — MVP de estancia
-# Última actualización: 25 de noviembre de 2026 — revisión de compatibilidad del frontend (S9-16)
+# Última actualización: 1 de diciembre de 2026 — revisión de extracción documental y plan Semana 10
 # Mantenedor: Agente de IA (bajo validación del usuario)
 
 
@@ -130,6 +130,31 @@ Separar tres niveles de medición:
 | S10-10 | Mejorar la visualización de resultados de Tabla 22 y de las respuestas extensas: legibilidad de matrices, separación de estados y condiciones, visibilidad de advertencias y citas, y presentación progresiva para evitar cortes. | Observación de pruebas de Semana 9, 24-nov-2026 | ⬜ Pendiente — mejora de interfaz para Semana 10 | No bloquea la integración híbrida probada. Definir propuesta visual antes de modificar frontend; conservar los estados literales y las advertencias jurídicas. |
 
 ---
+
+## Actualización de control — 1 de diciembre de 2026
+
+Esta actualización incorpora la revisión del archivo `Cambios en leyes.ods` y los avances documentados después del registro inicial de Semana 10. Se conserva la distinción entre extracción revisada, pruebas técnicas y validación jurídica.
+
+### Ajustes de extracción y versionado para Semana 10
+
+| Instrumento / artefacto | Hallazgo y acción precisa | Estado |
+|---|---|---|
+| Ley de Establecimientos Mercantiles CDMX | El archivo revisado y chunks corresponden a 5.4, mientras que el PDF 5.7 reporta reforma al 21-ago-2026. Cotejar 5.7 con fuente oficial y actualizar fuente/versionado, texto y chunks; revisar diferencias identificadas en el ODS, en particular art. 2 fr. V (párrafo sobre causa de sanción en sellos), art. 10 fr. VIII y VIII ter (animales de compañía/distintivo), fr. XVI (cambiadores) y los demás cambios listados en el comparativo. No copiar ciegamente el comparativo sin cotejo fuente. |
+| Ley de Establecimientos Mercantiles, chunks | Revisar `chunk_id=1f3c7123aebb`: separar los Transitorios Primero–Décimo Primero de los “Transitorios del Decreto”; cada transitorio de decreto debe quedar en chunk independiente, delimitado por las líneas divisorias del PDF. Verificar también art. 4 fr. XIII bis: existencia, identificador correcto y efecto jurídico de la controversia constitucional 252/2023; requiere fuente SCJN y revisión jurídica, no se cierra con la mera referencia. |
+| Ley de Desarrollo Urbano del DF | La versión de trabajo 5.1 es anterior; el ODS señala 5.2 con reforma 22-jul-2026. Verificar PDF oficial y actualizar versión. Corregir extracción de encabezados de arts. 18, 60 y 90 (texto OCR “Artículo 1 8.”, “6 0.” y “9 0.”), revisar chunks `d74b1b280a0e`, `7f1faf1d2444` y `cb2bfbaa50ce`; incorporar y cotejar los transitorios ausentes del texto y chunks. |
+| Ley de Cultura Cívica CDMX | La versión 2.9 no incorpora la reforma señalada del 21-ago-2026; cotejar y actualizar a 3.1 desde fuente oficial. Revisar art. 29 (encabezado), art. 31 (multa tipo C: 21–50 UMA según el ODS) y art. 32 (tabla de clasificación relacionada con fracciones del art. 29), así como transitorios y procedencia. Mantener la tabla como estructura diferenciada, no como texto lineal. |
+| PDDU Cuauhtémoc | Cuadro 15: 118 actividades y 826 celdas reportadas; verificar JSON, campos, valores y nota_celda, y que CB sea admitido por esquema/DB. La extracción de 6,213 tokens se reportó cotejada contra páginas fuente sin discrepancias; conservar evidencia y distinguirla de validación jurídica. Cuadro 16 fila 3 cotejada en el ODS; página 106 pertenece a tabla y requiere procesamiento estructurado. Corregir la referencia equivocada a “Cuadro 17-B”: el PDF no contiene ese cuadro; identificar la tabla real por título, página y filas antes de crear/validar JSON. |
+| PPCU Hipódromo | Tabla 20 ocupa páginas 60–61: definir campos y criterios de validación JSON (reglas completas, referencias y notas), no una instrucción genérica. Tabla 22: el ODS reporta actividades y estados revisados, 357 celdas; mantener J-25 abierto por el significado de `permitido (*)` en registro 29 y su nota. Regenerar `PPCU_Hipodromo_reviewed_chunks.json` desde el procesador productivo después de validar fuente/estructura; no regenerar embeddings ni cargar Aurora en M1. |
+| JSON revisados en el ODS | Aplicar controles de JSON válido, esquema actual, IDs únicos/no vacíos, referencia a página/artículo/tabla, valores sin truncar/desplazar y `needs_review` coherente solo a los JSON concretos señalados. Registrar archivo, objeto/ID, fuente y resultado; no usar una lista genérica como sustituto del cotejo. |
+
+### Estado actualizado de asuntos resueltos o parciales
+
+- **J-22 — cerrado técnicamente:** la recuperación híbrida de Tabla 22 está integrada al flujo público de Lambda y generación de respuestas, con pruebas puntuales registradas en Semana 9. La captura de actividad y zonificación en frontend, la validación integral de celdas y la revisión jurídica no quedan cerradas por este cambio.
+- **J-19 — parcial:** Cuadro 15 del PDDU tiene JSON estructurado reportado (118 actividades, 826 celdas) y revisión humana de extracción; el inventario total de cuadros y su validación técnica continúan pendientes.
+- **Tabla 22 PPCU — revisión de contenido reportada, no cierre jurídico:** actividades y estados se reportaron revisados; J-25 sigue abierto por `permitido (*)` y la nota asociada.
+- **Cuadro 17-B — referencia corregida:** no existe como cuadro en el PDF según la revisión del ODS. No debe mantenerse como entidad a validar; las filas/continuaciones deben identificarse por la tabla real y su ubicación.
+- No se cierran los pendientes de versión de leyes hasta cotejar los PDF oficiales, sus metadatos y los derivados. Tampoco se consideran resueltos por esta actualización los pendientes de autenticación, logs, E2E, seguridad, evaluación, apagado de DEV ni revisión jurídica.
+
 
 ## 3. Pendientes de calidad jurídica y de datos
 
