@@ -1,0 +1,1265 @@
+{
+  "metadatos": {
+    "documento_id": "ppdu_cuauhtemoc",
+    "documento": "Programa Delegacional de Desarrollo Urbano de Cuauhtémoc",
+    "tabla_id": "cuadro_17",
+    "titulo_literal": "Cuadro 17. Plazos de ejecución de acciones",
+    "fuente": {
+      "archivo": "PDDU-CUAUHTÉMOC.pdf",
+      "paginas": {
+        "inicio": 97,
+        "fin": 107
+      },
+      "sha256": "ab2966c6bdab395075a77601d1a81034ecbcd53afe22c1fcc32978af6f03cc66"
+    },
+    "metodo": "Parte A (p. 97): bandas por coordenadas fijas. Parte B (pp. 98-107): rejilla del PDF con umbrales finos (reglas verticales con min_height=8, horizontales con min_width=100): filas = bandas entre reglas horizontales, cada span asignado por su centro vertical; columnas por reglas verticales por página. Celdas fusionadas: el texto queda en la banda de su centro y las filas de continuación quedan con celdas vacías marcadas con nota. p.105 sin rejilla se documenta como lista literal. Revisión humana recomendada en filas con nota.",
+    "needs_review": true,
+    "advertencias": [
+      "p.105: página sin rejilla de tabla; contiene una lista de acciones bajo 'Conservación patrimonial y paisaje urbano' (parcialmente duplicada en p.106); se documenta aparte",
+      "parte B: celdas fusionadas divididas por bandas de reglas horizontales; las filas de continuación tienen celdas vacías con nota y deben revisarse contra el PDF antes de usar"
+    ]
+  },
+  "parte_a_plazos": {
+    "num_filas": 3,
+    "filas": [
+      {
+        "plazo": "Corto",
+        "no_de_anios": "3",
+        "anio": "2011",
+        "_pagina": 97
+      },
+      {
+        "plazo": "Mediano",
+        "no_de_anios": "6",
+        "anio": "2014",
+        "_pagina": 97
+      },
+      {
+        "plazo": "Largo",
+        "no_de_anios": "9",
+        "anio": "2017",
+        "_pagina": 97
+      }
+    ]
+  },
+  "parte_b_programas": {
+    "num_filas": 64,
+    "filas": [
+      {
+        "programa": "Marginalidad",
+        "subprograma": "Atención a las zonas marginadas por medio de programas de generación de empleo, mejoramiento de la vivienda, creación de equipamiento básico de asistencia social, educativo, cultural y recreativo.",
+        "ubicacion": "Atlampa, Peralvillo, Morelos y Centro.",
+        "plazos_ejecucion": "Corto y Mediano",
+        "_pagina": 98,
+        "_y_aprox": 135.4
+      },
+      {
+        "programa": "",
+        "subprograma": "Fortalecer la Actividad Económica de la Delegación como Política de Diversificación de las Actividades Económicas, que permita la atracción de las inversiones.",
+        "ubicacion": "Corredores Urbanos.",
+        "plazos_ejecucion": "",
+        "_pagina": 98,
+        "_y_aprox": 190.9,
+        "nota": "celda Programa vacía en la banda; posible celda fusionada con la fila anterior"
+      },
+      {
+        "programa": "Desarrollo Económico",
+        "subprograma": "Fortalecimiento de las economías familiares y promoción del empleo y formas de asociación empresarial para el desarrollo de actividades económicas de nivel básico en las colonias con zonificación HC, con la participación de todos los agentes sociales interesados en mejorar la capacidad productiva de la Delegación; a través de las áreas encargadas del desarrollo social y fomento económico.",
+        "ubicacion": "Guerrero, Doctores, Obrera, Buenos Aires y Algarín.",
+        "plazos_ejecucion": "Corto y Mediano",
+        "_pagina": 98,
+        "_y_aprox": 226.6
+      },
+      {
+        "programa": "Comercio informal",
+        "subprograma": "Regulación y reordenamiento de zonas con comercio informal.",
+        "ubicacion": "Colonias Centro, Juárez, Roma Norte y Sur, Buenos Aires, Hipódromo, Condesa y Santa María la Ribera (Alameda), así como a lo largo de vialidades de acceso controlado y primarias como: Viaducto Miguel Alemán, Circuito Interior, Ejes Viales, Calzada San Antonio Abad, Paseo de la Reforma, Calz. Guadalupe, Calz. de los Misterios.",
+        "plazos_ejecucion": "Corto y Mediano",
+        "_pagina": 98,
+        "_y_aprox": 319.8
+      },
+      {
+        "programa": "Comercio y Servicios",
+        "subprograma": "Impulso y fortalecimiento de actividades comerciales y servicios en corredores urbanos existentes, centros de barrio y zonas con uso habitacional mixto",
+        "ubicacion": "Territorio delegacional",
+        "plazos_ejecucion": "Corto, Mediano y Largo",
+        "_pagina": 98,
+        "_y_aprox": 481.8
+      },
+      {
+        "programa": "Consolidación de",
+        "subprograma": "Consolidar los Corredores Urbanos, donde se dará prioridad al establecimiento de usos de suelo compatibles y que retomen las ventajas de accesibilidad y localización existentes, todo ello partiendo de la necesidad de absorber las limitantes existentes sobre todo de infraestructura.",
+        "ubicacion": "Corredores Urbanos.",
+        "plazos_ejecucion": "Corto,",
+        "_pagina": 99,
+        "_y_aprox": 439.2
+      },
+      {
+        "programa": "la estructura urbana",
+        "subprograma": "Mejoramiento de la estructura urbana a través del ordenamiento y consolidación de corredores urbanos y centros de barrio existentes",
+        "ubicacion": "Zonas con uso CB, HC, HO y HM",
+        "plazos_ejecucion": "Mediano y Largo",
+        "_pagina": 99,
+        "_y_aprox": 500.1
+      },
+      {
+        "programa": "",
+        "subprograma": "Apoyo a proyectos urbanos y de inversiones específicas que incidan en el desarrollo y consolidación de la estructura urbana e involucren a todos los actores urbanos.",
+        "ubicacion": "Zonas con uso HM",
+        "plazos_ejecucion": "",
+        "_pagina": 99,
+        "_y_aprox": 544.2,
+        "nota": "celda Programa vacía en la banda; posible celda fusionada con la fila anterior"
+      },
+      {
+        "programa": "Proyecto “Centro Histórico”",
+        "subprograma": "Recuperación de los espacios abiertos, desarrollo de proyectos de mejoramiento y vivienda nueva, mejoramiento de mercados y rescate integral de la Zona de Tepito.",
+        "ubicacion": "Colonias Guerrero, Morelos y Centro",
+        "plazos_ejecucion": "Corto y Mediano",
+        "_pagina": 99,
+        "_y_aprox": 585.1
+      },
+      {
+        "programa": "Proyecto Estratégico “Buenavista”",
+        "subprograma": "Integración y mejoramiento del área adyacente al CETRAM Buenavista.",
+        "ubicacion": "Estación Buenavista",
+        "plazos_ejecucion": "Corto",
+        "_pagina": 99,
+        "_y_aprox": 626.2
+      },
+      {
+        "programa": "Programas Parciales",
+        "subprograma": "Actualizar los Programas Parciales de Desarrollo Urbano “Hipódromo”, “Centro Alameda” y “Santa María la Ribera, Atlampa y Santa María Insurgentes”",
+        "ubicacion": "Área de aplicación de los Programas Parciales de Desarrollo Urbano “Hipódromo”, “Centro Alameda” y “Santa María la Ribera, Atlampa y Santa María Insurgentes”",
+        "plazos_ejecucion": "Corto y Mediano",
+        "_pagina": 100,
+        "_y_aprox": 115.2
+      },
+      {
+        "programa": "",
+        "subprograma": "Reconocimiento de equipamientos existentes",
+        "ubicacion": "",
+        "plazos_ejecucion": "Corto,",
+        "_pagina": 100,
+        "_y_aprox": 235.2,
+        "nota": "celda Programa vacía en la banda; posible celda fusionada con la fila anterior"
+      },
+      {
+        "programa": "Equipamiento",
+        "subprograma": "Mejorar las condiciones del equipamiento urbano existente, principalmente en las zonas con alta marginalidad",
+        "ubicacion": "Territorio delegacional",
+        "plazos_ejecucion": "Mediano y Largo",
+        "_pagina": 100,
+        "_y_aprox": 246.9
+      },
+      {
+        "programa": "Vivienda precaria",
+        "subprograma": "Mejoramiento de vivienda deteriorada y/o precaria en lote familiar",
+        "ubicacion": "Territorio Delegacional con particular interés en las colonias Atlampa, Peralvillo, Guerrero, Morelos y Centro.",
+        "plazos_ejecucion": "Corto y Mediano",
+        "_pagina": 100,
+        "_y_aprox": 275.4
+      },
+      {
+        "programa": "Unidades Habitacionales",
+        "subprograma": "Aplicación del Programa Operativo Anual para el mantenimiento preventivo y correctivo de Unidades Habitacionales.",
+        "ubicacion": "Unidades habitacionales",
+        "plazos_ejecucion": "Corto y Mediano",
+        "_pagina": 100,
+        "_y_aprox": 348.5
+      },
+      {
+        "programa": "Áreas de Conservación Patrimonial",
+        "subprograma": "Aplicación de un programa para promover la revitalización y imagen urbana en las zonas de mejoramiento de concentradoras con valor Histórico, Patrimonial o Ambiental, Corredores Urbanos, Centros Urbanos y Subcentros Urbanos.",
+        "ubicacion": "Centro Histórico y Áreas de Conservación Patrimonial. Atención especial, en la zona oriente y norte del Centro Histórico de la Ciudad de México (CHCM), Circuito Interior, San Antonio Abad, Reforma-Calzada de los Misterios y Guadalupe, Eje 4 Sur y Central Lázaro Cárdenas.",
+        "plazos_ejecucion": "Corto y Mediano",
+        "_pagina": 100,
+        "_y_aprox": 387.4
+      },
+      {
+        "programa": "Sistema Electrónico",
+        "subprograma": "Mejorar la accesibilidad y movilidad de la población, elevando el nivel de servicio de la estructura vial mediante la implementación de un sistema electrónico de avisos a conductores que prevenga y proporcione alternativas de integración vial, en caso de cierre de arterias por conflictos, marchas o plantones.",
+        "ubicacion": "Vialidades Primarias de la Delegación.",
+        "plazos_ejecucion": "Corto y Mediano",
+        "_pagina": 101,
+        "_y_aprox": 323.2
+      },
+      {
+        "programa": "Sincronización de semáforos",
+        "subprograma": "Promover el traslado ágil a lo largo de las vialidades primarias y secundarias de la demarcación, a través de la sincronización y sistematización de semáforos.",
+        "ubicacion": "Toda la Delegación",
+        "plazos_ejecucion": "",
+        "_pagina": 101,
+        "_y_aprox": 399.6
+      },
+      {
+        "programa": "Proyecto Estratégico de Transporte",
+        "subprograma": "Promoción del uso de autobuses articulados con carriles confinados.",
+        "ubicacion": "Paseo de la Reforma, Corredor de Emisiones Cero – Eje central Lázaro Cárdenas y Eje 4 Sur.",
+        "plazos_ejecucion": "Mediano y Largo",
+        "_pagina": 101,
+        "_y_aprox": 436.2
+      },
+      {
+        "programa": "público masivo, Metrobus",
+        "subprograma": "Incorporación de Tranvía",
+        "ubicacion": "Terminal Buenavista y LA Villa a Centro Histórico.",
+        "plazos_ejecucion": "",
+        "_pagina": 101,
+        "_y_aprox": 490.3
+      },
+      {
+        "programa": "Accesibilidad al norte del Centro Histórico de la Ciudad de México",
+        "subprograma": "Definición de proyecto integral de vialidad que garantice la integración ágil de la zona con su contexto urbano y metropolitano.",
+        "ubicacion": "Eje 1 Norte Rayón – Héroe de Granaditas.",
+        "plazos_ejecucion": "",
+        "_pagina": 101,
+        "_y_aprox": 534.8
+      },
+      {
+        "programa": "Mejoramiento de la red de transporte",
+        "subprograma": "Mantenimiento y modernización de las instalaciones de los servicios de transporte del Metro",
+        "ubicacion": "Líneas 1, 2, 3, 8 y B del Metro.",
+        "plazos_ejecucion": "Corto,",
+        "_pagina": 101,
+        "_y_aprox": 585.0
+      },
+      {
+        "programa": "Definición de Planes Maestros en CETRAM´s",
+        "subprograma": "Definición y conformación de los Planes Maestros para el mejoramiento, modernización y/o potencialización de los Centros de Transferencia Modal.",
+        "ubicacion": "Buenavista, Chapultepec e Insurgentes",
+        "plazos_ejecucion": "mediano y Largo",
+        "_pagina": 101,
+        "_y_aprox": 618.8
+      },
+      {
+        "programa": "Proyecto Estratégico de Modernización de los CETRAM’s",
+        "subprograma": "Instrumentación de los proyectos urbano-arquitectónicos y su realización con inversión pública y privada.",
+        "ubicacion": "",
+        "plazos_ejecucion": "",
+        "_pagina": 101,
+        "_y_aprox": 668.5
+      },
+      {
+        "programa": "Ciclovía",
+        "subprograma": "Construcción de Parques lineales (ciclovías) establecidas en el Plan Verde que integren al Distrito Federal y en forma particular a las zonas de intensa actividad comercial, interés recreativo o turístico de la Delegación Cuauhtémoc, a cargo de la Secretaría del Medio Ambiente (definición de Red de ciclovías).",
+        "ubicacion": "Colonias Centro, Condesa, Hipódromo, Roma Norte y Paseo de la Reforma, entre otras.",
+        "plazos_ejecucion": "Corto, mediano y Largo",
+        "_pagina": 102,
+        "_y_aprox": 121.0
+      },
+      {
+        "programa": "Estacionamientos públicos",
+        "subprograma": "Operación de un sistema tarifario accesible, en áreas de mayor demanda.",
+        "ubicacion": "Zonas patrimoniales y Centros de Transferencia Modal",
+        "plazos_ejecucion": "Corto y Mediano",
+        "_pagina": 102,
+        "_y_aprox": 191.2
+      },
+      {
+        "programa": "Mantenimiento de la Infraestructura vial",
+        "subprograma": "Aplicación del Programa Operativo Anual para el mantenimiento de vialidades secundarias.",
+        "ubicacion": "",
+        "plazos_ejecucion": "Corto,",
+        "_pagina": 102,
+        "_y_aprox": 234.2
+      },
+      {
+        "programa": "Revisión de las afectaciones",
+        "subprograma": "Revisión de las afectaciones sobre vialidades señaladas en los planos de Alineamientos y Derechos de Vía.",
+        "ubicacion": "Territorio delegacional",
+        "plazos_ejecucion": "mediano y Largo",
+        "_pagina": 102,
+        "_y_aprox": 267.8
+      },
+      {
+        "programa": "",
+        "subprograma": "Mantenimiento y rehabilitación de la red de agua potable e implementación de programas para atender las bajas presiones",
+        "ubicacion": "Territorio",
+        "plazos_ejecucion": "",
+        "_pagina": 102,
+        "_y_aprox": 499.5,
+        "nota": "celda Programa vacía en la banda; posible celda fusionada con la fila anterior"
+      },
+      {
+        "programa": "Red de Agua",
+        "subprograma": "Operación de programas de detección de fugas en la red de distribución de agua potable.",
+        "ubicacion": "delegacional",
+        "plazos_ejecucion": "Corto y",
+        "_pagina": 102,
+        "_y_aprox": 533.1
+      },
+      {
+        "programa": "Potable",
+        "subprograma": "Mejorar y ampliar la capacidad de la red de agua potable en zonas donde se plantea una estrategia de redensificación.",
+        "ubicacion": "Buenavista, Guerrero, Doctores, Obrera, Esperanza, Paulino Navarro, Buenos Aires y Algarín.",
+        "plazos_ejecucion": "Mediano",
+        "_pagina": 102,
+        "_y_aprox": 565.0
+      },
+      {
+        "programa": "Sistema de alcantarillado",
+        "subprograma": "Rehabilitar red de aguas servidas.",
+        "ubicacion": "Colonias Santa María Insurgentes, Peralvillo, Guerrero, Condesa, Hipódromo, Roma Sur, Buenos Aires, Ampliación Asturias, Esperanza y área oriente de colonia Centro.",
+        "plazos_ejecucion": "Corto, Mediano y Largo.",
+        "_pagina": 103,
+        "_y_aprox": 115.2
+      },
+      {
+        "programa": "",
+        "subprograma": "Mejoramiento del servicio de alumbrado público.",
+        "ubicacion": "",
+        "plazos_ejecucion": "",
+        "_pagina": 103,
+        "_y_aprox": 222.1,
+        "nota": "celda Programa vacía en la banda; posible celda fusionada con la fila anterior"
+      },
+      {
+        "programa": "",
+        "subprograma": "Programa para eficientar de recolección de basura.",
+        "ubicacion": "Territorio",
+        "plazos_ejecucion": "Corto,",
+        "_pagina": 103,
+        "_y_aprox": 240.1,
+        "nota": "celda Programa vacía en la banda; posible celda fusionada con la fila anterior"
+      },
+      {
+        "programa": "Servicios urbanos",
+        "subprograma": "Aplicación de programas de educación para una cultura energética de ahorro de energía en los sectores doméstico, industrial, de transporte comercial y edificios públicos.",
+        "ubicacion": "delegacional",
+        "plazos_ejecucion": "Mediano y Largo.",
+        "_pagina": 103,
+        "_y_aprox": 251.5
+      },
+      {
+        "programa": "Servicios Urbanos",
+        "subprograma": "Regulación del uso y ocupación del espacio aéreo e instalación de estaciones repetidoras de telefonía celular.",
+        "ubicacion": "Territorio delegacional",
+        "plazos_ejecucion": "Corto, Mediano y Largo.",
+        "_pagina": 103,
+        "_y_aprox": 302.1
+      },
+      {
+        "programa": "Reducción de los",
+        "subprograma": "Recolección y difusión del manejo de residuos sólidos de origen doméstico e industrial con base en la Ley de Residuos Sólidos",
+        "ubicacion": "",
+        "plazos_ejecucion": "Corto y Mediano",
+        "_pagina": 103,
+        "_y_aprox": 587.3
+      },
+      {
+        "programa": "niveles de contaminación",
+        "subprograma": "Modernización de los procesos de producción con tecnología y uso de energías alternativas no contaminantes.",
+        "ubicacion": "Territorio delegacional",
+        "plazos_ejecucion": "",
+        "_pagina": 103,
+        "_y_aprox": 629.7
+      },
+      {
+        "programa": "",
+        "subprograma": "Impulso al uso de transporte masivo de pasajeros no contaminante, disminuyendo el uso del automóvil particular.",
+        "ubicacion": "",
+        "plazos_ejecucion": "Corto, Mediano y Largo",
+        "_pagina": 103,
+        "_y_aprox": 655.1,
+        "nota": "celda Programa vacía en la banda; posible celda fusionada con la fila anterior"
+      },
+      {
+        "programa": "Forestación de áreas verdes",
+        "subprograma": "Forestación y mantenimiento de áreas verdes, espacios abiertos, parques, jardines, camellones y plazas.",
+        "ubicacion": "",
+        "plazos_ejecucion": "",
+        "_pagina": 103,
+        "_y_aprox": 690.4
+      },
+      {
+        "programa": "",
+        "subprograma": "Elaboración y actualización del Atlas de Riesgo Delegacional.",
+        "ubicacion": "",
+        "plazos_ejecucion": "",
+        "_pagina": 104,
+        "_y_aprox": 506.7,
+        "nota": "celda Programa vacía en la banda; posible celda fusionada con la fila anterior"
+      },
+      {
+        "programa": "Aplicación de la",
+        "subprograma": "Desarrollo y ejecución de programas de acción en caso de contingencia.",
+        "ubicacion": "Territorio",
+        "plazos_ejecucion": "",
+        "_pagina": 104,
+        "_y_aprox": 532.2
+      },
+      {
+        "programa": "legislación en materia de",
+        "subprograma": "Atención de emergencias y difusión de recomendaciones en materia de protección civil.",
+        "ubicacion": "delegacional",
+        "plazos_ejecucion": "Corto",
+        "_pagina": 104,
+        "_y_aprox": 555.2
+      },
+      {
+        "programa": "Protección Civil",
+        "subprograma": "Verificación y monitoreo de las industrias de riesgo, estableciendo las acciones preventivas y estrategias en caso de siniestro.",
+        "ubicacion": "",
+        "plazos_ejecucion": "",
+        "_pagina": 104,
+        "_y_aprox": 581.1
+      },
+      {
+        "programa": "",
+        "subprograma": "Supervisión durante eventos públicos que por su magnitud se considera de riesgo.",
+        "ubicacion": "Territorio",
+        "plazos_ejecucion": "Corto",
+        "_pagina": 104,
+        "_y_aprox": 616.1,
+        "nota": "celda Programa vacía en la banda; posible celda fusionada con la fila anterior"
+      },
+      {
+        "programa": "Mitigación",
+        "subprograma": "Mitigación de impactos por accidentes y contingencias industriales y naturales.",
+        "ubicacion": "delegacional",
+        "plazos_ejecucion": "Corto y Mediano",
+        "_pagina": 104,
+        "_y_aprox": 639.2
+      },
+      {
+        "programa": "",
+        "subprograma": "Implementación de programas de información a la población para las acciones correspondientes en caso de desastres.",
+        "ubicacion": "",
+        "plazos_ejecucion": "",
+        "_pagina": 104,
+        "_y_aprox": 663.1,
+        "nota": "celda Programa vacía en la banda; posible celda fusionada con la fila anterior"
+      },
+      {
+        "programa": "Control de inundaciones",
+        "subprograma": "Aplicación del Programa Operativo Anual para el mantenimiento preventivo y correctivo de la red de drenaje y difusión de una cultura para el adecuado uso de la infraestructura de drenaje.",
+        "ubicacion": "Territorio delegacional",
+        "plazos_ejecucion": "Corto y Mediano",
+        "_pagina": 104,
+        "_y_aprox": 686.2
+      },
+      {
+        "programa": "Zonas",
+        "subprograma": "Aplicación de la normatividad local y federal en materia del patrimonio urbano arquitectónico",
+        "ubicacion": "Zonas Patrimoniales",
+        "plazos_ejecucion": "Corto, Mediano",
+        "_pagina": 106,
+        "_y_aprox": 133.7
+      },
+      {
+        "programa": "Patrimoniales",
+        "subprograma": "Instrumentación de convenios de colaboración entre autoridades locales y federales",
+        "ubicacion": "",
+        "plazos_ejecucion": "y Largo",
+        "_pagina": 106,
+        "_y_aprox": 157.8
+      },
+      {
+        "programa": "",
+        "subprograma": "Elaboración del catálogo único de elementos patrimoniales que incluya elementos de valor histórico, artístico, arqueológico y urbano-arquitectónico.",
+        "ubicacion": "",
+        "plazos_ejecucion": "",
+        "_pagina": 106,
+        "_y_aprox": 186.2,
+        "nota": "celda Programa vacía en la banda; posible celda fusionada con la fila anterior"
+      },
+      {
+        "programa": "Zonas Patrimoniales",
+        "subprograma": "Impulsar proyectos de revitalización de zonas y ejes patrimoniales, y de elementos aislados con valor patrimonial, que permitan su conservación y vinculación con el desarrollo de la Delegación, fortaleciendo la imagen urbana y la identidad local.",
+        "ubicacion": "Zonas Patrimoniales",
+        "plazos_ejecucion": "Corto, mediano y Largo",
+        "_pagina": 106,
+        "_y_aprox": 222.0
+      },
+      {
+        "programa": "Contaminación visual",
+        "subprograma": "Retiro de la publicidad que no cumpla con los ordenamientos reglamentarios",
+        "ubicacion": "Corredores urbanos existentes",
+        "plazos_ejecucion": "Corto, mediano y Largo",
+        "_pagina": 106,
+        "_y_aprox": 287.0
+      },
+      {
+        "programa": "Mejoramiento de la imagen en vía",
+        "subprograma": "Implementación de programas de limpieza de calles y avenidas y promoción del retiro de obstáculos en banquetas",
+        "ubicacion": "Vialidades primarias",
+        "plazos_ejecucion": "Corto y",
+        "_pagina": 106,
+        "_y_aprox": 317.2
+      },
+      {
+        "programa": "pública",
+        "subprograma": "Ordenamiento de las instalaciones aéreas de las vías principales",
+        "ubicacion": "",
+        "plazos_ejecucion": "Mediano",
+        "_pagina": 106,
+        "_y_aprox": 341.3
+      },
+      {
+        "programa": "Mejoramiento de la imagen urbana mediante la intervención de espacios abiertos públicos y la generación de espacios para la convivencia.",
+        "subprograma": "Corredores Urbanos, Centros y Subcentros Urbanos.",
+        "ubicacion": "Territorio delegacional",
+        "plazos_ejecucion": "Corto, Mediano y Largo",
+        "_pagina": 106,
+        "_y_aprox": 370.8
+      },
+      {
+        "programa": "Del Paisaje Urbano",
+        "subprograma": "Aplicación del Reglamento para el Ordenamiento del Paisaje Urbano",
+        "ubicacion": "",
+        "plazos_ejecucion": "",
+        "_pagina": 106,
+        "_y_aprox": 476.8
+      },
+      {
+        "programa": "Mobiliario urbano",
+        "subprograma": "Aplicación del Reglamento de Mobiliario Urbano y vigilar su adecuada instalación",
+        "ubicacion": "Territorio delegacional",
+        "plazos_ejecucion": "Corto, Mediano y Largo",
+        "_pagina": 106,
+        "_y_aprox": 496.5
+      },
+      {
+        "programa": "Anuncios",
+        "subprograma": "Aplicación de la normatividad en materia de anuncios",
+        "ubicacion": "",
+        "plazos_ejecucion": "",
+        "_pagina": 106,
+        "_y_aprox": 527.7
+      },
+      {
+        "programa": "",
+        "subprograma": "Actualización, aplicación y seguimiento a las disposiciones normativas",
+        "ubicacion": "",
+        "plazos_ejecucion": "",
+        "_pagina": 107,
+        "_y_aprox": 133.7,
+        "nota": "celda Programa vacía en la banda; posible celda fusionada con la fila anterior"
+      },
+      {
+        "programa": "Sistema de planeación",
+        "subprograma": "Integrar un inventario de licencias, manifestaciones de construcción y anuncios de manera coordinada entre la SEDUVI y la Delegación Cuauhtémoc.",
+        "ubicacion": "Territorio delegacional",
+        "plazos_ejecucion": "Corto, Mediano y Largo",
+        "_pagina": 107,
+        "_y_aprox": 155.1
+      },
+      {
+        "programa": "Optimización de los recursos delegacionales",
+        "subprograma": "Eficientar la aplicación de los recursos públicos orientando los programas operativos anuales a la asignación de recursos",
+        "ubicacion": "Territorio delegacional",
+        "plazos_ejecucion": "",
+        "_pagina": 107,
+        "_y_aprox": 201.0
+      },
+      {
+        "programa": "Optimización de los recursos delegacionales",
+        "subprograma": "Fomento al desarrollo, definiendo las modalidades de inversión pública, social y privada que conjuntamente darán sustentabilidad a las acciones estratégicas",
+        "ubicacion": "Territorio",
+        "plazos_ejecucion": "Corto, mediano",
+        "_pagina": 107,
+        "_y_aprox": 242.0
+      },
+      {
+        "programa": "Sistema de Información Geográfica",
+        "subprograma": "Creación y actualización permanente del Sistema de Información Geográfica, permitiendo a los usuarios conocer la normatividad y los procedimientos administrativos aplicables en materia de usos del suelo y desarrollo urbano",
+        "ubicacion": "delegacional",
+        "plazos_ejecucion": "y Largo",
+        "_pagina": 107,
+        "_y_aprox": 287.7
+      }
+    ]
+  },
+  "parte_b_listas_narrativas": [
+    {
+      "pagina": 98,
+      "parrafos": [
+        {
+          "y_aprox": 530.1,
+          "texto": "6.1.2 De Estrategia Territorial"
+        },
+        {
+          "y_aprox": 547.2,
+          "texto": "Equilibrar la proporción de usos habitacionales, mediante acciones de estrategia territorial enmarcadas en 6 líneas básicas de"
+        },
+        {
+          "y_aprox": 558.7,
+          "texto": "atención, siendo estas: Estructura Urbana; Vialidad y Transporte; Infraestructura y Servicios Urbanos; Medio Ambiente;"
+        },
+        {
+          "y_aprox": 570.1,
+          "texto": "Riesgos y Protección Civil; Conservación Patrimonial y Paisaje Urbano y; Administración Urbana."
+        },
+        {
+          "y_aprox": 593.9,
+          "texto": "Estructura Urbana"
+        },
+        {
+          "y_aprox": 611.1,
+          "texto": "Reestructurar el funcionamiento de algunas zonas de la Delegación, mediante el fortalecimiento de los centros de barrio, la"
+        },
+        {
+          "y_aprox": 622.6,
+          "texto": "consolidación de los corredores urbanos existentes y el mejoramiento de los servicios e infraestructuras."
+        },
+        {
+          "y_aprox": 640.1,
+          "texto": "Elaborar un programa de generación y/o atención al equipamiento, principalmente en las zonas más deficitarias de la"
+        },
+        {
+          "y_aprox": 651.6,
+          "texto": "Delegación, mejorando las condiciones del equipamiento existente e incorporando espacios abiertos y de esparcimiento."
+        },
+        {
+          "y_aprox": 669.1,
+          "texto": "Promover la revisión y actualización de los Instrumentos de Planeación cuya vigencia este próxima a concluir y/o enfrentan"
+        },
+        {
+          "y_aprox": 680.5,
+          "texto": "cambios sustanciales en los lineamientos que dieron origen a su conformación."
+        },
+        {
+          "y_aprox": 698.0,
+          "texto": "Elevar la densidad de construcción en zonas con potencial de reciclamiento y a proyectos asociados a la construcción de"
+        },
+        {
+          "y_aprox": 709.5,
+          "texto": "vivienda, como son las colonias: Doctores, Obrera, Buenos Aires, Guerrero, Algarín, Tránsito, Esperanza y Paulino"
+        },
+        {
+          "y_aprox": 721.0,
+          "texto": "Navarro."
+        }
+      ]
+    },
+    {
+      "pagina": 99,
+      "parrafos": [
+        {
+          "y_aprox": 84.4,
+          "texto": "Instrumentar programas de mejoramiento y sustitución de viviendas precarias, coordinadamente entre habitantes y/o"
+        },
+        {
+          "y_aprox": 96.0,
+          "texto": "poseedores, sector público y privado."
+        },
+        {
+          "y_aprox": 113.4,
+          "texto": "Promover programas de mejoramiento y ampliación de vivienda en lote familiar, otorgando créditos accesibles de acuerdo a"
+        },
+        {
+          "y_aprox": 124.8,
+          "texto": "la capacidad de pago de las familias con menores ingresos."
+        },
+        {
+          "y_aprox": 142.3,
+          "texto": "Promover la reutilización y reciclamiento de inmuebles abandonados o baldíos, ante la escasez de reserva territorial."
+        },
+        {
+          "y_aprox": 160.0,
+          "texto": "Impulsar programas de revitalización patrimonial y de mejoramiento de imagen urbana del Centro Histórico, teniendo"
+        },
+        {
+          "y_aprox": 171.4,
+          "texto": "especial atención en la zona oriente y norte del Centro Histórico de la Ciudad de México (CHCM)."
+        },
+        {
+          "y_aprox": 188.8,
+          "texto": "Consolidar las zonas habitaciones actuales a través del mejoramiento de la seguridad, desalentar, actividades económicas de"
+        },
+        {
+          "y_aprox": 200.4,
+          "texto": "gran intensidad."
+        },
+        {
+          "y_aprox": 217.8,
+          "texto": "Mejorar las condiciones físicas de las Unidades habitacionales y al interior de las colonias con la finalidad de generar nuevas"
+        },
+        {
+          "y_aprox": 229.3,
+          "texto": "zonas de interés para la construcción de viviendas."
+        },
+        {
+          "y_aprox": 247.0,
+          "texto": "Generar mecanismos de gestiones administrativas ágiles y eficientes con la finalidad de promover la construcción de"
+        },
+        {
+          "y_aprox": 258.4,
+          "texto": "vivienda media y residencial en el Centro."
+        },
+        {
+          "y_aprox": 275.8,
+          "texto": "Generar mecanismos eficientes para promover la vivienda en renta, principalmente en el Centro."
+        },
+        {
+          "y_aprox": 293.4,
+          "texto": "Impulso Económico y Conservación Patrimonial mediante acciones coordinadas entre las distintas instancias del Gobierno"
+        },
+        {
+          "y_aprox": 305.0,
+          "texto": "de la Ciudad y el Gobierno Federal para el desarrollo del Corredor de Servicio Integral Paseo de la Reforma, Alameda,"
+        },
+        {
+          "y_aprox": 316.5,
+          "texto": "Centro Histórico, Catedral Metropolitana-Basílica de Guadalupe, inscrito en el Área de Conservación Patrimonial de mayor"
+        },
+        {
+          "y_aprox": 328.0,
+          "texto": "importancia dentro de la Delegación."
+        },
+        {
+          "y_aprox": 345.3,
+          "texto": "Promover el uso óptimo de las instalaciones de educación básica (actualmente presentan índices con superávit), para usos"
+        },
+        {
+          "y_aprox": 356.8,
+          "texto": "complementarios al tipo de población que los rodea, tales como cursos de capacitación técnica o escuela para adultos."
+        },
+        {
+          "y_aprox": 374.4,
+          "texto": "Preservar y mejorar las condiciones de los inmuebles de equipamiento, principalmente de aquellos con valor histórico y"
+        },
+        {
+          "y_aprox": 385.9,
+          "texto": "artístico."
+        }
+      ]
+    },
+    {
+      "pagina": 100,
+      "parrafos": [
+        {
+          "y_aprox": 567.0,
+          "texto": "Vialidad y Transporte"
+        },
+        {
+          "y_aprox": 584.1,
+          "texto": "Apoyar el mejoramiento del nivel de servicio de la estructura vial dentro de la Delegación, por medio del sistema"
+        },
+        {
+          "y_aprox": 595.6,
+          "texto": "electrónico de avisos a conductores, sincronización y sistematización de semáforos, así como del desarrollo de"
+        },
+        {
+          "y_aprox": 607.0,
+          "texto": "estacionamientos públicos en zonas de intensa actividad económica."
+        },
+        {
+          "y_aprox": 624.6,
+          "texto": "Mejorar la accesibilidad en la zona norte y oriente del CHCM."
+        },
+        {
+          "y_aprox": 642.0,
+          "texto": "Establecer un programa de reordenamiento y mejoramiento del transporte público de forma que los diferentes sistemas de"
+        },
+        {
+          "y_aprox": 653.4,
+          "texto": "transporte (Metro, colectivos y Rutas de Transporte de Pasajeros) se complementen y no compitan entre sí. Por otro lado,"
+        },
+        {
+          "y_aprox": 664.9,
+          "texto": "elevar la seguridad y confort de las unidades debe ser tarea imprescindible en el mejoramiento del transporte."
+        },
+        {
+          "y_aprox": 682.3,
+          "texto": "Promover la construcción de Parques lineales (ciclovías) a fin de integrar al Distrito Federal en un sistema de redes"
+        },
+        {
+          "y_aprox": 693.9,
+          "texto": "determinado en el Plan Verde y cuya Red de Ciclovías será determinada por la Secretaría del Medio Ambiente."
+        },
+        {
+          "y_aprox": 711.3,
+          "texto": "Establecer un programa de mantenimiento sistemático de la vialidad con la finalidad de mejorar la capacidad de servicio de"
+        },
+        {
+          "y_aprox": 722.8,
+          "texto": "ésta."
+        }
+      ]
+    },
+    {
+      "pagina": 101,
+      "parrafos": [
+        {
+          "y_aprox": 84.3,
+          "texto": "Promover el uso de vehículos no contaminantes tales como bicicletas y bicitaxis donde las condiciones del espacio público"
+        },
+        {
+          "y_aprox": 95.7,
+          "texto": "lo permitan."
+        },
+        {
+          "y_aprox": 113.4,
+          "texto": "Modernización y ordenamiento de los Centros de Transferencia Modal Chapultepec e Insurgentes, cuya capacidad ha sido"
+        },
+        {
+          "y_aprox": 124.9,
+          "texto": "rebasada por las condiciones actuales de operación; el ordenamiento deberá orientarse hacia los espacios internos, así como"
+        },
+        {
+          "y_aprox": 136.3,
+          "texto": "a la operación vehicular tanto en su interior como en el área de influencia de los mismos."
+        },
+        {
+          "y_aprox": 153.8,
+          "texto": "Mejorar las condiciones de accesibilidad, principalmente al equipamiento de carácter regional."
+        },
+        {
+          "y_aprox": 171.3,
+          "texto": "Establecer programas para la construcción de estacionamientos públicos y privados adyacentes a los CETRAM y zonas con"
+        },
+        {
+          "y_aprox": 182.8,
+          "texto": "mayor tráfico vehicular; implementar políticas de tarifas diferenciales de manera tal que se fijen cobros bajos en las"
+        },
+        {
+          "y_aprox": 194.2,
+          "texto": "inmediaciones de los CETRAM´s y más altos para las zonas de mayor tráfico para desincentivar el uso del automóvil"
+        },
+        {
+          "y_aprox": 205.8,
+          "texto": "privado en zonas conflictivas."
+        },
+        {
+          "y_aprox": 223.3,
+          "texto": "Combatir la contaminación ambiental, mediante la renovación del transporte público."
+        },
+        {
+          "y_aprox": 240.9,
+          "texto": "Regular a sitios de taxis, normando la ocupación de aceras e instalaciones para el ascenso de pasajeros y vigilando el"
+        },
+        {
+          "y_aprox": 252.4,
+          "texto": "cumplimiento de la normatividad."
+        },
+        {
+          "y_aprox": 269.8,
+          "texto": "Regular y reordenar las bases de transporte concesionado."
+        }
+      ]
+    },
+    {
+      "pagina": 102,
+      "parrafos": [
+        {
+          "y_aprox": 327.3,
+          "texto": "Infraestructura y Servicios Urbanos"
+        },
+        {
+          "y_aprox": 344.4,
+          "texto": "Establecer programas de mantenimiento y rehabilitación continua de la red de agua potable, principalmente en zonas de baja"
+        },
+        {
+          "y_aprox": 355.9,
+          "texto": "presión."
+        },
+        {
+          "y_aprox": 373.3,
+          "texto": "Establecer un programa de mejoramiento y ampliación de la red de agua potable en zonas con potencial de desarrollo y"
+        },
+        {
+          "y_aprox": 384.9,
+          "texto": "reciclaje como apoyo de la estrategia de redensificación de la Delegación."
+        },
+        {
+          "y_aprox": 402.5,
+          "texto": "Establecer medidas y procedimientos claros en la gestión del agua, con la finalidad de promover proyectos asociados con"
+        },
+        {
+          "y_aprox": 414.0,
+          "texto": "usos habitacionales."
+        },
+        {
+          "y_aprox": 431.4,
+          "texto": "Desarrollar proyectos para el tratamiento y reutilización de agua en la delegación."
+        },
+        {
+          "y_aprox": 448.9,
+          "texto": "Rehabilitar el sistema de alcantarillado en zonas inundables."
+        }
+      ]
+    },
+    {
+      "pagina": 103,
+      "parrafos": [
+        {
+          "y_aprox": 355.8,
+          "texto": "Medio Ambiente"
+        },
+        {
+          "y_aprox": 373.0,
+          "texto": "Incrementar los viajes de recolección de basura, principalmente en las zonas de intensa actividad comercial."
+        },
+        {
+          "y_aprox": 390.4,
+          "texto": "Restringir el tránsito de vehículos de carga así como maniobras de carga y descarga en horarios pico."
+        },
+        {
+          "y_aprox": 408.2,
+          "texto": "Mejorar la dotación de áreas verdes y compensar la escasez de parques y jardines, mediante acciones de reforestación"
+        },
+        {
+          "y_aprox": 419.7,
+          "texto": "intensiva en camellones y banquetas, manteniendo y conservando los existentes."
+        },
+        {
+          "y_aprox": 437.1,
+          "texto": "Promover el mejoramiento de las unidades de transporte público con la finalidad de reducir las emisiones."
+        },
+        {
+          "y_aprox": 454.6,
+          "texto": "Avanzar en la instalación de una infraestructura energética segura, así como intensificar el uso de energías más limpias y"
+        },
+        {
+          "y_aprox": 466.2,
+          "texto": "eficientes."
+        },
+        {
+          "y_aprox": 483.6,
+          "texto": "Aplicación de programas que impulsen la reducción en la generación de residuos sólidos y la reducción de los volúmenes"
+        },
+        {
+          "y_aprox": 495.1,
+          "texto": "dirigidos a la disposición final, mediante la administración integral y el mejoramiento tecnológico, así como el rediseño de"
+        },
+        {
+          "y_aprox": 506.6,
+          "texto": "rutas, horarios y calendarios de recolección; además de renovación de unidades."
+        },
+        {
+          "y_aprox": 524.1,
+          "texto": "Impulsar campañas de participación ciudadana para el conocimiento de la Ley de Residuos Sólidos y el manejo de heces"
+        },
+        {
+          "y_aprox": 535.5,
+          "texto": "caninas."
+        }
+      ]
+    },
+    {
+      "pagina": 104,
+      "parrafos": [
+        {
+          "y_aprox": 85.6,
+          "texto": "Riesgos y Protección Civil"
+        },
+        {
+          "y_aprox": 108.9,
+          "texto": "Acciones estratégicas en materia de Protección Civil"
+        },
+        {
+          "y_aprox": 126.2,
+          "texto": "La creación de nuevas obras de cualquier tipo que impliquen un mínimo de 40 usuarios deberá contar con un Programa de"
+        },
+        {
+          "y_aprox": 137.7,
+          "texto": "Riesgo (Programa Interno de Protección Civil) el cual debe contener como mínimo:"
+        },
+        {
+          "y_aprox": 155.2,
+          "texto": "Descripción de rutas de salida de emergencia."
+        },
+        {
+          "y_aprox": 172.6,
+          "texto": "Letreros visibles sobre los teléfonos de emergencia."
+        },
+        {
+          "y_aprox": 190.3,
+          "texto": "Descripción de dispositivos de seguridad con que contará el inmueble y/o local (extinguidotes, botiquín de primeros"
+        },
+        {
+          "y_aprox": 201.8,
+          "texto": "auxilios, señalización, equipo básico de rescate, sistema contra incendio, etc.)"
+        },
+        {
+          "y_aprox": 219.3,
+          "texto": "Identificación de sitios de servicios de emergencia más cercanos."
+        },
+        {
+          "y_aprox": 236.7,
+          "texto": "El comercio en vía pública, principalmente en la zona norte y oriente del CHCM, debe ser considerado como un problema"
+        },
+        {
+          "y_aprox": 248.2,
+          "texto": "de riesgo debido a dos principales factores:"
+        },
+        {
+          "y_aprox": 265.6,
+          "texto": "e La falta de accesibilidad que brindan a los servicios de emergencia; y"
+        },
+        {
+          "y_aprox": 280.1,
+          "texto": "e La existencia de grandes depósitos de mercancías sin los requerimientos mínimos de seguridad."
+        },
+        {
+          "y_aprox": 297.7,
+          "texto": "En este sentido, la propuesta es la de establecer dos programas: el primero de reordenamiento del comercio en vía pública; y"
+        },
+        {
+          "y_aprox": 309.2,
+          "texto": "el segundo, de regulación de bodegas que permitan generar un mapa de riesgos. Asimismo, es urgente la intervención"
+        },
+        {
+          "y_aprox": 320.7,
+          "texto": "sistemática y constante de autoridades correspondientes para el rescate de inmuebles con un alto grado de deterioro,"
+        },
+        {
+          "y_aprox": 332.2,
+          "texto": "principalmente en las colonias Centro y Morelos. A este respecto es importante la cooperación del INAH e INBA para"
+        },
+        {
+          "y_aprox": 343.7,
+          "texto": "otorgar las mayores facilidades para la intervención de inmuebles catalogados."
+        },
+        {
+          "y_aprox": 361.1,
+          "texto": "La creación de instrumentos eficientes y efectivos permitirá otorgar mayores herramientas jurídicas, administrativas,"
+        },
+        {
+          "y_aprox": 372.6,
+          "texto": "operativas y de cooperación a las unidades correspondientes para el cumplimiento de los objetivos que se establecen en el"
+        },
+        {
+          "y_aprox": 384.1,
+          "texto": "presente documento."
+        },
+        {
+          "y_aprox": 401.5,
+          "texto": "Reducir significativamente la vulnerabilidad urbana y avanzar en el desarrollo de un sistema de protección civil sólido y"
+        },
+        {
+          "y_aprox": 413.1,
+          "texto": "eficaz, reduciendo al mínimo los niveles de vulnerabilidad en materia de riesgos fisicoquímicos, sanitarios y socio-"
+        },
+        {
+          "y_aprox": 424.6,
+          "texto": "organizativos, así como de riesgo hidráulico y meteorológico, mediante la prevención y atención oportuna y eficaz de su"
+        },
+        {
+          "y_aprox": 436.0,
+          "texto": "incidencia."
+        },
+        {
+          "y_aprox": 453.7,
+          "texto": "Contar con equipamiento de atención a contingencias como albergues, cuerpo y estaciones de bomberos, de rescate y"
+        },
+        {
+          "y_aprox": 465.2,
+          "texto": "atención médica de emergencias."
+        }
+      ]
+    },
+    {
+      "pagina": 106,
+      "parrafos": [
+        {
+          "y_aprox": 553.5,
+          "texto": "Administración Urbana"
+        },
+        {
+          "y_aprox": 570.6,
+          "texto": "Desarrollar procedimientos claros, transparentes y expeditos para la tramitación de licencias y permisos, principalmente para"
+        },
+        {
+          "y_aprox": 582.1,
+          "texto": "proyectos asociados con la construcción y mejoramiento de vivienda."
+        },
+        {
+          "y_aprox": 599.6,
+          "texto": "Promover un programa de regulación de establecimientos mercantiles."
+        },
+        {
+          "y_aprox": 617.1,
+          "texto": "Generar procedimientos claros, transparentes y expeditos en materia de intervenciones a inmuebles catalogados y/o que se"
+        },
+        {
+          "y_aprox": 628.6,
+          "texto": "encuentren en zona patrimonial."
+        },
+        {
+          "y_aprox": 646.2,
+          "texto": "Establecer un procedimiento de supervisión de usos del suelo, a fin de detectar y corregir el funcionamiento irregular de"
+        },
+        {
+          "y_aprox": 657.7,
+          "texto": "oficinas y comercios."
+        },
+        {
+          "y_aprox": 675.1,
+          "texto": "Integrar un inventario de licencias, manifestaciones de construcción y anuncios, con el objeto de dar seguimiento al"
+        },
+        {
+          "y_aprox": 686.6,
+          "texto": "ejercicio correspondiente."
+        },
+        {
+          "y_aprox": 704.1,
+          "texto": "Establecer el sistema de actualización continua, mediante medios electrónicos del Programa Delegacional, así como la red"
+        },
+        {
+          "y_aprox": 715.6,
+          "texto": "de intercambio de información entre catastro, protección civil, obras y desarrollo urbano delegacional."
+        }
+      ]
+    },
+    {
+      "pagina": 107,
+      "parrafos": [
+        {
+          "y_aprox": 352.5,
+          "texto": "6.2 Instrumentos de Ejecución"
+        },
+        {
+          "y_aprox": 369.6,
+          "texto": "Los instrumentos de ejecución están conformados por soportes jurídicos existentes y propuestos, que permitirán llevar a"
+        },
+        {
+          "y_aprox": 381.1,
+          "texto": "cabo la estrategia propuesta para la Delegación Cuauhtémoc, dentro de las políticas de Desarrollo Urbano establecidas por"
+        },
+        {
+          "y_aprox": 392.5,
+          "texto": "le Programa General de Desarrollo Urbano del Distrito Federal, versión 2003."
+        },
+        {
+          "y_aprox": 410.1,
+          "texto": "La legislación vigente que aplica para el Distrito Federal en materia de planeación del Desarrollo Urbano, sienta las bases"
+        },
+        {
+          "y_aprox": 421.5,
+          "texto": "para el establecimiento y operación de nuevos mecanismos y procedimientos de gestión urbana que se tiene previsto"
+        },
+        {
+          "y_aprox": 433.0,
+          "texto": "promover, desarrollar, gestionar, convenir y dotar de bases institucionales, para que la planeación del Desarrollo Urbano en"
+        },
+        {
+          "y_aprox": 444.4,
+          "texto": "el Distrito Federal sea operativa."
+        },
+        {
+          "y_aprox": 462.0,
+          "texto": "A través de estos instrumentos, se pretende mejorar las condiciones de vida de la población residente, la redensificación de"
+        },
+        {
+          "y_aprox": 473.4,
+          "texto": "las zonas, así como el desarrollo sustentable."
+        },
+        {
+          "y_aprox": 490.9,
+          "texto": "Estos instrumentos y lineamientos apoyan al ejercicio y cumplimiento por parte de las autoridades de oficinas centrales y"
+        },
+        {
+          "y_aprox": 502.3,
+          "texto": "delegacionales, para orientar las acciones públicas y privadas que tienen injerencia en el Desarrollo Urbano de la"
+        },
+        {
+          "y_aprox": 513.8,
+          "texto": "Delegación Cuauhtémoc."
+        },
+        {
+          "y_aprox": 531.3,
+          "texto": "Los Instrumentos se han agrupado en los rubros de: Planeación, Regulación, Fomento, Control y Vigilancia, Coordinación,"
+        },
+        {
+          "y_aprox": 542.8,
+          "texto": "Participación Ciudadana y de Asesoría Profesional, mismos que se desarrollan a continuación:"
+        },
+        {
+          "y_aprox": 566.5,
+          "texto": "6.2.1 De Planeación"
+        },
+        {
+          "y_aprox": 583.8,
+          "texto": "Estos procedimientos son las normas y procedimientos para la elaboración, consulta, aprobación, expedición y registro de"
+        },
+        {
+          "y_aprox": 595.2,
+          "texto": "los Programas de Desarrollo Urbano."
+        },
+        {
+          "y_aprox": 612.7,
+          "texto": "En los Términos de la Ley de Planeación del Desarrollo y conforme a lo que marca la Ley de Desarrollo Urbano, ambas del"
+        },
+        {
+          "y_aprox": 624.2,
+          "texto": "Distrito Federal, la planeación del desarrollo urbano considera los siguientes instrumentos:"
+        },
+        {
+          "y_aprox": 641.6,
+          "texto": "e Programa de Ordenamiento de la Zona Metropolitana del Valle de México."
+        },
+        {
+          "y_aprox": 653.1,
+          "texto": "e Programa General de Desarrollo Urbano del Distrito Federal."
+        },
+        {
+          "y_aprox": 664.6,
+          "texto": "e Programa General de Ordenamiento Ecológico del Distrito Federal."
+        },
+        {
+          "y_aprox": 676.0,
+          "texto": "e Programa Integral de Transporte y Vialidad."
+        },
+        {
+          "y_aprox": 687.5,
+          "texto": "e Programa Parcial de Desarrollo Urbano “Colonia Cuauhtémoc.”"
+        },
+        {
+          "y_aprox": 699.0,
+          "texto": "e Programa Parcial de Desarrollo Urbano “Santa María la Ribera, Atlampa y Santa María Insurgentes”."
+        },
+        {
+          "y_aprox": 710.5,
+          "texto": "e Programa Parcial de Desarrollo Urbano del “Centro Histórico”."
+        },
+        {
+          "y_aprox": 722.0,
+          "texto": "e Programa Parcial de Desarrollo Urbano “Centro Alameda”."
+        }
+      ]
+    }
+  ],
+  "parte_c_lista_p105": {
+    "titulo_bloque": "Conservación patrimonial y paisaje urbano",
+    "acciones": [
+      "Aplicación de la normatividad local y federal para la preservación del patrimonio cultural urbano, instrumentando convenios",
+      "de colaboración entre entidades locales y federales.",
+      "Impulsar proyectos de revitalización de las zonas y ejes patrimoniales, así como de los monumentos históricos, mediante el",
+      "fortalecimiento de su imagen urbana e identidad.",
+      "Establecer reglas claras, transparentes y expeditas no solo para la intervención de fachadas sino el mejoramiento de",
+      "banquetas, parques y jardines, principalmente en las colonias Santa María la Ribera, Juárez, Cuauhtémoc, Tabacalera, Roma",
+      "Norte, Roma Sur, Condesa, Hipódromo e Hipódromo Condesa.",
+      "Establecer un reglamento de imagen urbana específico para las colonias Atlampa, Doctores y Obrera.",
+      "Continuar con programas de arborización en toda la Delegación.",
+      "Conservación y mantenimiento de la fisonomía urbana y del patrimonio arqueológico, histórico, urbano-arquitectónico,",
+      "artístico y cultural.",
+      "Reconocimiento de los valores culturales en materia del patrimonio tangible e intangible existente, a través de instrumentos",
+      "de difusión, vigilancia y coordinación entre autoridades locales, federales, vecinos y visitantes.",
+      "Promover la realización de proyectos que vinculen la conservación del patrimonio cultural urbano con el desarrollo de la",
+      "Delegación y la consolidación de su estructura urbana.",
+      "Aplicación de la normatividad local y federal en materia del patrimonio urbano arquitectónico.",
+      "Elaboración del catálogo único de elementos patrimoniales que incluya elementos de valor histórico, artístico, arqueológico,",
+      "urbano-arquitectónico.",
+      "Difusión de la existencia de las zonas patrimoniales entre la ciudadanía con el objeto de involucrarla en su conservación y",
+      "mejoramiento.",
+      "Rescate de la identidad social y cultural de los pueblos y barrios tradicionales, mediante acciones de mejoramiento urbano -",
+      "ambiental y actividades que estimulen el arraigo y permanencia de los habitantes.",
+      "Aplicación de la regulación del Paisaje Urbano, propiciando la coordinación de todas las instancias involucradas en su",
+      "aplicación.",
+      "Regulación y vigilancia adecuada de la instalación del mobiliario urbano y la publicidad sobre el espacio público, a fin de",
+      "mejorar la imagen y disminuir posibles riesgos para la población.",
+      "Mejoramiento del funcionamiento e imagen urbana en los Corredores Urbanos, nodos e hitos urbanos más importantes de la",
+      "Delegación.",
+      "Impulsar la rehabilitación y conservación del entorno urbano, principalmente en los barrios, pueblos, colonias populares y",
+      "unidades habitacionales.",
+      "Prevenir, corregir y sancionar todas aquellas conductas o hechos que en materia de anuncios puedan atentar contra la",
+      "integridad y seguridad de la población.",
+      "Rehabilitar el mobiliario urbano, los señalamientos viales y la nomenclatura.",
+      "Prohibir el estacionamiento en vía pública a lo largo de vialidades señaladas con zonificación HO y HM, con el objeto de no",
+      "entorpecer la circulación vial."
+    ]
+  }
+}

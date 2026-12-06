@@ -1,0 +1,72 @@
+{
+  "metadatos": {
+    "documento_id": "ppdu_cuauhtemoc",
+    "documento": "Programa Delegacional de Desarrollo Urbano de Cuauhtémoc",
+    "tabla_id": "cuadro_16",
+    "titulo_literal": "Cuadro 16. Normas de Ordenación sobre Vialidad",
+    "fuente": {
+      "archivo": "PDDU-CUAUHTÉMOC.pdf",
+      "paginas": {
+        "inicio": 93,
+        "fin": 94
+      },
+      "sha256": "ab2966c6bdab395075a77601d1a81034ecbcd53afe22c1fcc32978af6f03cc66"
+    },
+    "metodo": "PyMuPDF: reglas horizontales completas delimitan bandas de fila (une segmentos al mismo y); columnas por rango de x (No. 50-84, Vialidad 84-177, Tramo 177-325.5, Usos Permitido 325.5-560).",
+    "needs_review": true,
+    "advertencias": []
+  },
+  "num_filas": 5,
+  "filas": [
+    {
+      "no": "1",
+      "vialidad": "Paseo de la Reforma",
+      "tramo": "A - B de: Circuito Interior José Vasconcelos a: Eje 1 Poniente Bucareli",
+      "usos_permitido": "HM 40/20/Z Aplica a las manzanas con frente a Paseo de la Reforma, adicionalmente un 20% de incremento adicional a lademanda reglamentaria de cajones de estacionamiento para visitantes; además aplica la Norma General de Ordenación N° 12.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 93
+      }
+    },
+    {
+      "no": "2",
+      "vialidad": "Av. Insurgentes Sur - Centro",
+      "tramo": "C - D de: Av. Paseo de la Reforma a: Av. Yucatán",
+      "usos_permitido": "HM 12/20/Z. Aplica un 20% de incremento adicional a la demanda reglamentaria de cajones de estacionamiento para visitantes; además, aplica la Norma General de Ordenación N° 12.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 93
+      }
+    },
+    {
+      "no": "3",
+      "vialidad": "Glorieta de los Insurgentes",
+      "tramo": "A´ Aplica a los predios con frente oficial a la Glorieta de los Insurgentes",
+      "usos_permitido": "HM 25/20/Z. Aplica un 20% de incremento adicional a la demanda reglamentaria de cajones de estacionamiento para visitantes; además, aplica la Norma General de Ordenación N° 12.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 93
+      }
+    },
+    {
+      "no": "4",
+      "vialidad": "Av. Chapultepec",
+      "tramo": "E - F de: Circuito Interior José Vasconcelos a: Eje 1 Poniente Bucareli",
+      "usos_permitido": "HM 10/20/Z. Aplica un 20% de incremento adicional a la demanda reglamentaria de cajones de estacionamiento para visitantes; además, aplica la Norma General de Ordenación N° 12.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 93
+      }
+    },
+    {
+      "no": "5",
+      "vialidad": "Eje 1 Norte Mosqueta",
+      "tramo": "G - H de: Av. Insurgentes Norte a: Av. Paseo de la Reforma.",
+      "usos_permitido": "HM 8/20/Z. Aplica un 20% de incremento adicional a la demanda reglamentaria de cajones de estacionamiento para visitantes; además, aplica la Norma General de Ordenación N° 12.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 94
+      }
+    }
+  ]
+}

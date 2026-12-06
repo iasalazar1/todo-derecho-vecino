@@ -1,0 +1,2929 @@
+{
+  "documento_id": "ppdu_cuauhtemoc",
+  "tabla_id": "cuadro_15",
+  "titulo_literal": "Cuadro 15. Tabla de Usos del Suelo en Suelo Urbano",
+  "pdf_fuente": {
+    "archivo": "PDDU-CUAUHTÉMOC.pdf",
+    "paginas": [
+      64,
+      74
+    ],
+    "sha256": "ab2966c6bdab395075a77601d1a81034ecbcd53afe22c1fcc32978af6f03cc66"
+  },
+  "metodo": "Recuperación geométrica de la matriz vectorial del PDF (retícula y rellenos grises) con PyMuPDF; estados literales según la simbología del propio cuadro: caja sin relleno = Uso Permitido, caja gris = Uso Prohibido. Cobertura gris parcial se marca 'por validar'.",
+  "simbologia": {
+    "caja_sin_relleno": "Uso Permitido",
+    "caja_gris": "Uso Prohibido"
+  },
+  "zonificaciones": {
+    "H": "Habitacional",
+    "HO": "Habitacional con Oficinas",
+    "HC": "Habitacional con Comercio en P. B.",
+    "HM": "Habitacional Mixto",
+    "CB": "Centro de Barrio",
+    "E": "Equipamiento",
+    "EA": "Espacios Abiertos"
+  },
+  "notas_generales": [
+    "1. Los usos que no están señalados en esta tabla, se sujetarán al procedimiento establecido en el Reglamento de la Ley de Desarrollo Urbano del Distrito Federal.",
+    "2. Los equipamientos públicos existentes, quedan sujetos a lo dispuesto por el Art. 3º-fracción IV- de la Ley de Desarrollo Urbano del Distrito Federal; así como las disposiciones aplicables sobre bienes inmuebles públicos.",
+    "3. La presente Tabla de Usos del Suelo no aplica para los cinco Programas Parciales, ya que éstos cuentan con normatividad específica."
+  ],
+  "notas_pagina": [
+    {
+      "numero": 1,
+      "texto": "En las Colonias: Morelos, Peralvillo, Ex Hipódromo de Peralvillo, Maza, Felipe Pescador, Valle Gómez, Tránsito, Esperanza y Paulino Navarro, con zonificación Habitacional se permitirá el Comercio vecinal de productos alimenticios frescos o semiprocesados y el Comercio vecinal de productos básicos, de uso personal y doméstico en planta baja y en un área máxima de 50 m².",
+      "pagina": 64
+    },
+    {
+      "numero": 2,
+      "texto": "En las Colonias Juárez (excepto el Sector Oriente de la Colonia Juárez), Roma Norte y Tabacalera con zonificación HM, se permitirán estos usos del suelo, sólo en los predios localizados sobre los corredores urbanos con zonificación HO y HM.",
+      "pagina": 64
+    },
+    {
+      "numero": 1,
+      "texto": "En las Colonias: Morelos, Peralvillo, Ex Hipódromo de Peralvillo, Maza, Felipe Pescador, Valle Gómez, Tránsito, Esperanza y Paulino Navarro, con zonificación Habitacional se permitirá el Comercio vecinal de productos alimenticios frescos o semiprocesados y el Comercio vecinal de productos básicos, de uso personal y doméstico en planta baja y en un área máxima de 50 m².",
+      "pagina": 66
+    },
+    {
+      "numero": 2,
+      "texto": "En las Colonias Juárez (excepto el Sector Oriente de la Colonia Juárez), Roma Norte y Tabacalera con zonificación HM, se permitirán estos usos del suelo, sólo en los predios localizados sobre los corredores urbanos con zonificación HO y HM.",
+      "pagina": 66
+    }
+  ],
+  "filas": [
+    {
+      "fila_id": "cuadro15_fila_001",
+      "clasificacion": "Habitación",
+      "categoria": "Vivienda",
+      "subcategoria": "",
+      "actividad_original": "Habitacional Unifamiliar.",
+      "zonificaciones": {
+        "H": "permitido",
+        "HO": "permitido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          64
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_002",
+      "clasificacion": "Habitación",
+      "categoria": "Vivienda",
+      "subcategoria": "",
+      "actividad_original": "Habitacional Plurifamiliar.",
+      "zonificaciones": {
+        "H": "permitido",
+        "HO": "permitido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          64
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_003",
+      "clasificacion": "Comercio",
+      "categoria": "Comercio al por menor",
+      "subcategoria": "Comercio vecinal de productos alimenticios frescos semiprocesados o",
+      "actividad_original": "Carnicerías, pollerías, recauderías, lecherías, venta de lácteos, embutidos, salchichonería, rosticerías, tamalerías, bienes alimenticios elaborados a partir de la materia prima ya procesada, entre otros; paleterías, neverías y dulcerías.",
+      "zonificaciones": {
+        "H": "permitido",
+        "HO": "prohibido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {
+        "H": [
+          1
+        ]
+      },
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          64
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_004",
+      "clasificacion": "Comercio",
+      "categoria": "Comercio al por menor",
+      "subcategoria": "Comercio vecinal de productos básicos, de uso personal doméstico y",
+      "actividad_original": "Minisúperes, misceláneas, tiendas de abarrotes, tiendas naturistas, materias primas, artículos para fiestas, estanquillos, perfumerías, ópticas, farmacias, boticas y droguerías; zapaterías, boneterías, tiendas de telas y ropa; paqueterías y joyería; tiendas de equipos electrónicos, discos, música, regalos, decoración, deportes y juguetes, venta de mascotas y artículos para mascotas con servicios veterinarios, librerías papelerías; fotocopias, tlapalerías, mercerías y florerías; venta de ataúdes; expendios de pan y venta de productos manufacturados.",
+      "zonificaciones": {
+        "H": "permitido",
+        "HO": "permitido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {
+        "H": [
+          1
+        ]
+      },
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          64
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_005",
+      "clasificacion": "Comercio",
+      "categoria": "Comercio al por menor",
+      "subcategoria": "Comercio al por menor de especialidades",
+      "actividad_original": "Vinaterías.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {
+        "HM": [
+          2
+        ]
+      },
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          64
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_006",
+      "clasificacion": "Comercio",
+      "categoria": "Comercio al por menor",
+      "subcategoria": "Comercio al por menor de especialidades",
+      "actividad_original": "Ferreterías, material eléctrico, vidrierías y mueblerías.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          64
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_007",
+      "clasificacion": "Comercio",
+      "categoria": "Comercio al por menor",
+      "subcategoria": "Comercio al por menor de especialidades",
+      "actividad_original": "Venta de enseres eléctricos, línea blanca, computadoras y equipos y muebles de oficina.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          64
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_008",
+      "clasificacion": "Comercio",
+      "categoria": "Comercio al por menor",
+      "subcategoria": "Comercio al por menor de especialidades",
+      "actividad_original": "Venta de vehículos",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          65
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_009",
+      "clasificacion": "Comercio",
+      "categoria": "Comercio al por menor",
+      "subcategoria": "Comercio al por menor de especialidades",
+      "actividad_original": "Refaccionarías accesorios con instalación a vehículos.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          65
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_010",
+      "clasificacion": "Comercio",
+      "categoria": "Comercio al por menor",
+      "subcategoria": "Comercio al por menor de especialidades",
+      "actividad_original": "Llanteras con instalación a vehículos.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          65
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_011",
+      "clasificacion": "Comercio",
+      "categoria": "Comercio al por menor",
+      "subcategoria": "Comercio al por menor en establecimientos múltiples",
+      "actividad_original": "Mercados, Bazar.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          65
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_012",
+      "clasificacion": "Comercio",
+      "categoria": "Comercio al por menor",
+      "subcategoria": "Comercio al por menor en establecimientos múltiples",
+      "actividad_original": "Tiendas de autoservicio y supermercados, plazas, centros comerciales y tiendas departamentales.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          65
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_013",
+      "clasificacion": "Comercio",
+      "categoria": "Comercio al por menor",
+      "subcategoria": "Comercio al por menor de materiales de construcción",
+      "actividad_original": "Tiendas de materiales de construcción: tablaroca, material para acabados, muebles para baño, cocinetas, pintura y azulejo.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {
+        "HM": [
+          2
+        ]
+      },
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          65
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_014",
+      "clasificacion": "Comercio",
+      "categoria": "Comercio al por menor",
+      "subcategoria": "Comercio al por menor de combustibles",
+      "actividad_original": "Venta de gasolina, diesel o gas L.P. en gasolinerías y estaciones de gas carburante con o sin tiendas de conveniencia, con o sin servicio de lavado y engrasado de vehículos, encerado y lubricación.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {
+        "HM": [
+          2
+        ]
+      },
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          65
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_015",
+      "clasificacion": "Comercio",
+      "categoria": "Comercio al por mayor",
+      "subcategoria": "Comercio al por mayor de productos alimenticios, de uso personal, doméstico y para oficinas",
+      "actividad_original": "Venta de productos alimenticios, bebidas y tabaco.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          65
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_016",
+      "clasificacion": "Comercio",
+      "categoria": "Comercio al por mayor",
+      "subcategoria": "Comercio al por mayor de productos alimenticios, de uso personal, doméstico y para oficinas",
+      "actividad_original": "Venta de productos de uso personal y doméstico.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          65
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_017",
+      "clasificacion": "Comercio",
+      "categoria": "Comercio al por mayor",
+      "subcategoria": "Comercio al por mayor de productos alimenticios, de uso personal, doméstico y para oficinas",
+      "actividad_original": "Venta de maquinaria y equipo para laboratorios, hospitales, anaqueles frigoríficos.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          65
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_018",
+      "clasificacion": "Comercio",
+      "categoria": "Comercio al por mayor",
+      "subcategoria": "Comercio al por mayor de combustibles",
+      "actividad_original": "Tanques de almacenamiento y distribución de combustibles y gaseras.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "prohibido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          65
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_019",
+      "clasificacion": "Comercio",
+      "categoria": "Comercio al por mayor",
+      "subcategoria": "Comercio de materiales de construcción; maquinaría y equipo pesado",
+      "actividad_original": "Madererías, materiales de construcción, venta y alquiler de cimbra, cemento, cal, grava, arena, varilla y venta de materiales metálicos.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {
+        "HM": [
+          2
+        ]
+      },
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          65
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_020",
+      "clasificacion": "Comercio",
+      "categoria": "Comercio al por mayor",
+      "subcategoria": "Comercio de materiales de construcción; maquinaría y equipo pesado",
+      "actividad_original": "Venta y renta de maquinaria y equipo pesado; grúas, trascabos, plantas de soldar, plantas de luz, bombas industriales y motobombas.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {
+        "HM": [
+          2
+        ]
+      },
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          66
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_021",
+      "clasificacion": "Comercio",
+      "categoria": "Comercio al por mayor",
+      "subcategoria": "Central de abastos",
+      "actividad_original": "Central de abastos.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "prohibido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          66
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_022",
+      "clasificacion": "Comercio",
+      "categoria": "Comercio al por mayor",
+      "subcategoria": "Rastros y Frigoríficos",
+      "actividad_original": "Rastros y Frigoríficos.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "prohibido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          66
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_023",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios básicos en oficinas, despachos y consultorios a escala vecinal",
+      "actividad_original": "Consultorios para: odontólogos, oftalmólogos, quiroprácticos, nutriólogos, psicólogos, dental y médicos; atención de adicciones, planificación familiar, terapia ocupacional y del habla; alcohólicos anónimos y neuróticos anónimos.",
+      "zonificaciones": {
+        "H": "permitido",
+        "HO": "permitido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {
+        "H": [
+          1
+        ]
+      },
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          66
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_024",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios básicos en oficinas, despachos y consultorios a escala vecinal",
+      "actividad_original": "Edición y desarrollo de software.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          66
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_025",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios básicos en oficinas y despachos",
+      "actividad_original": "Oficinas para alquiler y venta de: bienes raíces, sitios para filmación, espectáculos y deportes; alquiler de equipos, mobiliario y bienes muebles.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          66
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_026",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios básicos en oficinas y despachos",
+      "actividad_original": "Renta de vehículos y agencia automotriz.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          66
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_027",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios básicos en oficinas y despachos",
+      "actividad_original": "Oficinas de instituciones de asistencia.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          66
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_028",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios básicos en oficinas y despachos",
+      "actividad_original": "Oficinas y despachos; servicios profesionales y de consultoría, notariales, jurídicos, aduanales, financieros, de contabilidad y auditoria, agencias matrimoniales, de viajes, noticias, publicidad, relaciones públicas,",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          66
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_029",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios básicos en oficinas y despachos",
+      "actividad_original": "Agencias de protección, seguridad y custodia de personas, bienes e inmuebles",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          66
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_030",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Oficinas de gobierno dedicadas orden, justicia y seguridad pública al",
+      "actividad_original": "Garitas y casetas de vigilancia.",
+      "zonificaciones": {
+        "H": "permitido",
+        "HO": "permitido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "permitido",
+        "EA": "permitido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          67
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_031",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Oficinas de gobierno dedicadas orden, justicia y seguridad pública al",
+      "actividad_original": "Centrales, estaciones de policía y encierro de vehículos oficiales.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          67
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_032",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Oficinas de gobierno dedicadas orden, justicia y seguridad pública al",
+      "actividad_original": "Juzgados y tribunales.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          67
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_033",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Oficinas de gobierno dedicadas orden, justicia y seguridad pública al",
+      "actividad_original": "Centro de readaptación social y Reformatorios.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "prohibido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          67
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_034",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Oficinas de gobierno en general, de organismos gremiales organizaciones civiles, políticas, culturales, deportivas, recreativas y religiosos y",
+      "actividad_original": "Oficinas de gobiernos en general, de organismos gremiales y organizaciones civiles, políticas, culturales, deportivas, recreativas y religiosos.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          67
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_035",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Estaciones de bomberos",
+      "actividad_original": "Estaciones de bomberos.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          67
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_036",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Representaciones oficiales, diplomáticas y consulares",
+      "actividad_original": "Representaciones oficiales, diplomáticas y consulares, estatales o gubernamentales.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          67
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_037",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios especializados de salud",
+      "actividad_original": "Hospitales generales, de urgencias y especialidades, centros médicos.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          67
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_038",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios especializados de salud",
+      "actividad_original": "Clínicas generales y de urgencias, clínicas de corta estancia (sin hospitalización), clínicas de salud, bancos de sangre o de órganos, centros de socorro y centrales de ambulancias.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          67
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_039",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios especializados de salud",
+      "actividad_original": "Laboratorios de análisis clínicos, dentales y radiografías, especializados (genéticos), taller médico dental.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          67
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_040",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios especializados de salud",
+      "actividad_original": "Centros antirrábicos, clínicas y hospitales veterinarios.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          67
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_041",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios de educación preescolar y cuidado de menores",
+      "actividad_original": "Guarderías, jardines de niños, escuelas para niños atípicos y centros de desarrollo infantil (permitidos en todos los niveles).",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          67
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_042",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios de capacitación, deportivos, culturales y recreativos escala vecinal a",
+      "actividad_original": "Capacitación técnica y de oficios; academias de belleza, idiomas, contabilidad, computación, manejo, danza, teatro, música y bellas artes;",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          68
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_043",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios de capacitación, deportivos, culturales y recreativos escala vecinal a",
+      "actividad_original": "Gimnasios, centros de adiestramiento físico en yoga, artes marciales, físico culturismo, natación y pesas.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "permitido",
+        "HM": "prohibido",
+        "CB": "permitido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          68
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_044",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios de capacitación, deportivos, culturales y recreativos escala vecinal a",
+      "actividad_original": "Bibliotecas, hemerotecas, ludotecas, centros comunitarios y culturales.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "permitido",
+        "EA": "permitido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          68
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_045",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios de capacitación, educación investigación en general e",
+      "actividad_original": "Escuelas primarias, secundarias técnicas.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          68
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_046",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios de capacitación, educación investigación en general e",
+      "actividad_original": "Preparatorias, vocacionales y normales, institutos tecnológicos, politécnicos, universidades y postgrados; centros de investigación científica y tecnológica.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          68
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_047",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios de capacitación, educación investigación en general e",
+      "actividad_original": "Laboratorio para análisis de mecánica de suelo, laboratorio para análisis de alimentos, laboratorio de pruebas de calidad de equipos y materiales en general.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          68
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_048",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios deportivos, culturales, recreativos y religiosos en general",
+      "actividad_original": "Auditorios, teatros, cines, salas de concierto cinetecas, centros de convenciones, centros de exposiciones, galerías de arte y y museos.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          68
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_049",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios deportivos, culturales, recreativos y religiosos en general",
+      "actividad_original": "Jardines botánicos, zoológicos y acuarios, planetarios, observatorios o estaciones meteorológicas.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "prohibido",
+        "CB": "prohibido",
+        "E": "permitido",
+        "EA": "permitido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          68
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_050",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios deportivos, culturales, recreativos y religiosos en general",
+      "actividad_original": "Vídeo juegos, juegos electromecánicos,",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          68
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_051",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios deportivos, culturales, recreativos y religiosos en general",
+      "actividad_original": "Billares, boliche, pistas de patinaje, juegos de mesa.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          68
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_052",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios deportivos, culturales, recreativos y religiosos en general",
+      "actividad_original": "Circos y ferias temporales y permanentes.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          68
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_053",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios deportivos, culturales, recreativos y religiosos en general",
+      "actividad_original": "Salones para fiestas infantiles.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          68
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_054",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios deportivos, culturales, recreativos y religiosos en general",
+      "actividad_original": "Salones para banquetes y fiestas.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          68
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_055",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios deportivos, culturales, recreativos y religiosos en general",
+      "actividad_original": "Jardines para fiestas.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          68
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_056",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios deportivos, culturales, recreativos, y religiosos en general",
+      "actividad_original": "Centros deportivos, albercas y canchas deportivas bajo techo y descubierta, práctica de golf y squash.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          69
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_057",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios deportivos, culturales, recreativos, y religiosos en general",
+      "actividad_original": "Campos de tiro, lienzos charros, clubes campestres, clubes de golf y pistas de equitación.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "prohibido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          69
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_058",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios deportivos, culturales, recreativos, y religiosos en general",
+      "actividad_original": "Arenas de box y lucha.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          69
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_059",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios deportivos, culturales, recreativos, y religiosos en general",
+      "actividad_original": "Estadios, hipódromos, autódromos, galgódromos, velódromos arenas y taurinas.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "prohibido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          69
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_060",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios deportivos, culturales, recreativos, y religiosos en general",
+      "actividad_original": "Templos y lugares de culto, instalaciones religiosas, seminarios y conventos.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          69
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_061",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios de alimentos y bebidas a escala vecinal",
+      "actividad_original": "Restaurantes sin venta de bebidas alcohólicas, cafés, fondas, loncherías, taquerías, fuentes de sodas, antojerías, torterías y cocinas económicas.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          69
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_062",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios de alimentos y bebidas a escala vecinal",
+      "actividad_original": "Comida para llevar o para suministro por contrato a empresas e instituciones sin servicio de comedor.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          69
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_063",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios de alimentos y bebidas en general",
+      "actividad_original": "Salones de baile y peñas.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          69
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_064",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales y sociales",
+      "subcategoria": "Servicios de alimentos y bebidas en general",
+      "actividad_original": "Restaurante con venta de bebidas alcohólicas, restaurante-bar, cantinas, bares, video-bares, centros nocturnos, discotecas, cervecerías y pulquerías.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          69
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_065",
+      "clasificacion": "Servicios26",
+      "categoria": "Servicios técnicos, profesionales, financieros, de transporte y telecomunicaciones",
+      "subcategoria": "Servicios de hospedaje",
+      "actividad_original": "Hoteles, moteles, hostales, casas de huéspedes y albergues.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {
+        "HO": [
+          2
+        ],
+        "HM": [
+          2
+        ]
+      },
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          70
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_066",
+      "clasificacion": "Servicios26",
+      "categoria": "Servicios técnicos, profesionales, financieros, de transporte y telecomunicaciones",
+      "subcategoria": "Servicios, reparación y mantenimiento, a escala vecinal",
+      "actividad_original": "Salas de belleza, clínicas de belleza sin cirugía, peluquerías y sastrerías en general; estudios fotográficos; lavanderías, tintorerías, recepción de ropa para lavado y planchado, alquiler de ropa (trajes y smokings) y renta de computadoras con o sin servicios de Internet; reparación y mantenimiento de bicicletas; teléfonos celulares, relojes y joyería; de calzado, electrodomésticos e instalaciones domésticas; equipos de precisión, computo y video; tapicería y reparación de muebles y asientos; cerrajerías; servicios de afiladuría, electrónicos, alquiler y reparación de artículos en general.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          70
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_067",
+      "clasificacion": "Servicios26",
+      "categoria": "Servicios técnicos, profesionales, financieros, de transporte y telecomunicaciones",
+      "subcategoria": "Servicios, reparación y mantenimiento, a escala vecinal",
+      "actividad_original": "Agencias de correos, telégrafos y teléfonos.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          70
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_068",
+      "clasificacion": "Servicios26",
+      "categoria": "Servicios técnicos, profesionales, financieros, de transporte y telecomunicaciones",
+      "subcategoria": "Servicios de inhumación e incineración",
+      "actividad_original": "Cementerios, crematorios, mausoleos y criptas.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "prohibido",
+        "CB": "prohibido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          70
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_069",
+      "clasificacion": "Servicios26",
+      "categoria": "Servicios técnicos, profesionales, financieros, de transporte y telecomunicaciones",
+      "subcategoria": "Servicios de inhumación e incineración",
+      "actividad_original": "Velatorios, agencias funerarias, agencias de inhumación sin crematorio.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          70
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_070",
+      "clasificacion": "Servicios26",
+      "categoria": "Servicios técnicos, profesionales, financieros, de transporte y telecomunicaciones",
+      "subcategoria": "Servicios personales en general",
+      "actividad_original": "Servicios de jardinería; lavado y teñido de alfombras, cortinas y muebles.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          70
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_071",
+      "clasificacion": "Servicios26",
+      "categoria": "Servicios técnicos, profesionales, financieros, de transporte y telecomunicaciones",
+      "subcategoria": "Servicios personales en general",
+      "actividad_original": "Sanitarios y baños públicos.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          70
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_072",
+      "clasificacion": "Servicios26",
+      "categoria": "Servicios técnicos, profesionales, financieros, de transporte y telecomunicaciones",
+      "subcategoria": "Servicios personales en general",
+      "actividad_original": "Salas de masaje, spa, camas de bronceado y baño sauna.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          70
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_073",
+      "clasificacion": "Servicios26",
+      "categoria": "Servicios técnicos, profesionales, financieros, de transporte y telecomunicaciones",
+      "subcategoria": "Servicios de mensajería, correos, teléfonos y telecomunicaciones en general",
+      "actividad_original": "Centrales de mensajería y paquetería, telefónicas, correos y telégrafos; estaciones de radio y televisión.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          70
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_074",
+      "clasificacion": "Servicios26",
+      "categoria": "Servicios técnicos, profesionales, financieros, de transporte y telecomunicaciones",
+      "subcategoria": "Servicios de mensajería, correos, teléfonos y telecomunicaciones en general",
+      "actividad_original": "Estaciones repetidoras de comunicación celular y servicios satelitales, de télex y radiolocalización en general; estaciones proveedoras de servicios de Internet.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          70
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_075",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales, financieros, de transporte y telecomunicaciones",
+      "subcategoria": "Servicios financieros, bancarios y fiduciarios, de seguros y similares",
+      "actividad_original": "Bancos, cajeros automáticos y casas de cambio.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          71
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_076",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales, financieros, de transporte y telecomunicaciones",
+      "subcategoria": "Servicios financieros, bancarios y fiduciarios, de seguros y similares",
+      "actividad_original": "Montepíos, casas de bolsa, aseguradoras, sociedades de inversión, cajas de ahorro, casas de préstamo y casas de empeño.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          71
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_077",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales, financieros, de transporte y telecomunicaciones",
+      "subcategoria": "Servicios de transporte de carga, de pasajeros en general de almacenaje temporal y",
+      "actividad_original": "Transporte escolar, para empleados, urbano de pasajeros y renta de vehículos con o sin chofer.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          71
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_078",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales, financieros, de transporte y telecomunicaciones",
+      "subcategoria": "Servicios de transporte de carga, de pasajeros en general de almacenaje temporal y",
+      "actividad_original": "Transporte de carga con o sin refrigeración y equipos especiales, alquiler de bodegas con o sin refrigeración de productos perecederos o no perecederos; incluye servicios conexos de: oficinas de atención al público, sitios de encierro y mantenimiento de las unidades de transporte sin servicio al público. ",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          71
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_079",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales, financieros, de transporte y telecomunicaciones",
+      "subcategoria": "Servicios de transporte de carga, de pasajeros en general de almacenaje temporal y",
+      "actividad_original": "Servicio de mudanzas, servicio de grúas para vehículos.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          71
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_080",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales, financieros, de transporte y telecomunicaciones",
+      "subcategoria": "Servicios de transporte masivos de carga y pasajeros",
+      "actividad_original": "Terminales y estaciones de autotransporte urbano y foráneo, terminales de carga, terminales y estaciones de transporte colectivo (metro), estaciones de ferrocarriles y estaciones aéreas.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          71
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_081",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales, financieros, de transporte y telecomunicaciones",
+      "subcategoria": "Servicios de transporte masivos de carga y pasajeros",
+      "actividad_original": "Helipuertos",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          71
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_082",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales, financieros, de transporte y telecomunicaciones",
+      "subcategoria": "Estacionamientos públicos y privados",
+      "actividad_original": "Estacionamientos públicos, privados y pensiones. (en “HC”, se permitieran en todos los niveles).",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "permitido",
+        "EA": "permitido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          71
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_083",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales, financieros, de transporte y telecomunicaciones",
+      "subcategoria": "Reparación, mantenimiento, renta de maquinaria y equipo en general",
+      "actividad_original": "Reparación, mantenimiento, renta de maquinaria y equipo en general, talleres de soldadura; tapicería de automóviles y camiones, talleres de reparación de autoestéreos y equipos de cómputo.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          71
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_084",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales, financieros, de transporte y telecomunicaciones",
+      "subcategoria": "Reparación, mantenimiento y renta de maquinaria y equipo pesado",
+      "actividad_original": "Reparación, mantenimiento y renta de maquinaria, equipo pesado y grúas.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          71
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_085",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales, financieros, de transporte y",
+      "subcategoria": "Reparación, mantenimiento automotriz y servicios relacionados",
+      "actividad_original": "Verificentros.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          72
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_086",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales, financieros, de transporte y",
+      "subcategoria": "Reparación, mantenimiento automotriz y servicios relacionados",
+      "actividad_original": "Vulcanizadoras, centros de diagnóstico sin reparación del vehículo y lavado manual, servicio de alineamiento y balanceo.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          72
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_087",
+      "clasificacion": "Servicios",
+      "categoria": "Servicios técnicos, profesionales, financieros, de transporte y",
+      "subcategoria": "Reparación, mantenimiento automotriz y servicios relacionados",
+      "actividad_original": "Talleres automotrices y de motocicletas; reparación de motores, equipos y partes eléctricas, vidrios y cristales, hojalatería y pintura, cámaras, lavado mecánico, lubricación, mofles y convertidores catalíticos.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          72
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_088",
+      "clasificacion": "Industria",
+      "categoria": "Producción manufacturera básica",
+      "subcategoria": "Producción artesanal o microindustrial de productos alimenticios, de uso personal y para el hogar",
+      "actividad_original": "Producción artesanal y microindustrial de alimentos (tortillerías, panaderías); confección de prendas de vestir; confección de otros artículos textiles a partir de telas cuero y piel; producción de artículos de madera; carpintería y ebanistería; producción de artículos de papel, cartón o cartoncillo; producción de artículos de vidrio y cerámicos no estructurales; envasado de aguas purificadas o de manantial, producción de velas y jabones.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          72
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_089",
+      "clasificacion": "Industria",
+      "categoria": "Producción manufacturera básica",
+      "subcategoria": "Editoriales, imprentas y composición tipográfica",
+      "actividad_original": "Corrección de estilo y composición tipográfica, encuadernación, producción de fotograbados, clichés, placas tipográficas, placas de offset y litografía, sellos metálicos y goma, materiales para fotocomposición a nivel microindustrial o artesanal, fotolito.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          72
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_090",
+      "clasificacion": "Industria",
+      "categoria": "Producción manufacturera básica",
+      "subcategoria": "Producción de artículos de hule y plástico",
+      "actividad_original": "Producción de artículos de hule y plástico por extrusión e inyección (moldeo y soplado).",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          72
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_091",
+      "clasificacion": "Industria",
+      "categoria": "Producción manufacturera básica",
+      "subcategoria": "Producción artesanal o microindustrial de artículos, productos y estructuras metálicas",
+      "actividad_original": "Herrerías, elaboración de piezas de joyería y orfebrería, lámparas y candiles de uso doméstico y ornamental; juguetes de diversos tipos; instrumentos musicales; artículos y aparatos deportivos y otras manufacturas metálicas, cancelarías, torno y suajados.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          73
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_092",
+      "clasificacion": "Industria",
+      "categoria": "Producción manufacturera básica",
+      "subcategoria": "Producción artesanal o microindustrial de artículos, productos y estructuras metálicas",
+      "actividad_original": "Ensamble de equipos, aparatos, accesorios y componentes de informática a nivel microindustrial.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          73
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_093",
+      "clasificacion": "Industria",
+      "categoria": "Producción manufacturera básica",
+      "subcategoria": "Producción de químicos secundarios a partir de la sustancia básica",
+      "actividad_original": "Producción de artículos de higiene, para el cuidado personal y del hogar.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          73
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_094",
+      "clasificacion": "Industria",
+      "categoria": "Producción manufacturera básica",
+      "subcategoria": "Producción, reproducción distribución de bienes audiovisuales y",
+      "actividad_original": "Producción reproducción y distribución de bienes audiovisuales.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          73
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_095",
+      "clasificacion": "Industria",
+      "categoria": "Producción manufacturera en general",
+      "subcategoria": "Industria de alimentos, bebidas y tabaco.",
+      "actividad_original": "Producción industrial de alimentos para el consumo humano",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          73
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_096",
+      "clasificacion": "Industria",
+      "categoria": "Producción manufacturera en general",
+      "subcategoria": "Industria de alimentos, bebidas y tabaco.",
+      "actividad_original": "Producción industrial de bebidas y tabacos.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "prohibido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          73
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_097",
+      "clasificacion": "Industria",
+      "categoria": "Producción manufacturera en general",
+      "subcategoria": "Industria textil, de la confección y artículos de cuero y piel.",
+      "actividad_original": "Confección de prendas de vestir (calzado, bolsas).",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          73
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_098",
+      "clasificacion": "Industria",
+      "categoria": "Producción manufacturera en general",
+      "subcategoria": "Industria textil, de la confección y artículos de cuero y piel.",
+      "actividad_original": "Confección de otros artículos textiles a partir de telas, cuero y piel (bolsas, costales).",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          73
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_099",
+      "clasificacion": "Industria",
+      "categoria": "Producción manufacturera en general",
+      "subcategoria": "Industria textil, de la confección y artículos de cuero y piel.",
+      "actividad_original": "Hilado y tejido de fibras naturales duras y blandas (alfombras, sombreros).",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "prohibido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          73
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_100",
+      "clasificacion": "Industria",
+      "categoria": "Producción manufacturera en general",
+      "subcategoria": "Industria de la madera",
+      "actividad_original": "Producción de laminados y artículos de madera para bienes inmuebles.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "prohibido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          73
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_101",
+      "clasificacion": "Industria",
+      "categoria": "Producción manufacturera en general",
+      "subcategoria": "Industria de la madera",
+      "actividad_original": "Producción industrial de muebles y otros artículos de madera (juguetes).",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          73
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_102",
+      "clasificacion": "Industria",
+      "categoria": "Producción manufacturera en general",
+      "subcategoria": "Industria editorial productos de papel, cartón y cartoncillo y",
+      "actividad_original": "Edición e impresión de periódicos, revistas y libros.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          73
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_103",
+      "clasificacion": "Industria",
+      "categoria": "Producción manufacturera en general",
+      "subcategoria": "Industria editorial productos de papel, cartón y cartoncillo y",
+      "actividad_original": "Producción de artículos de papel, cartón y cartoncillo (cuadernos, sobres, fólderes).",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          73
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_104",
+      "clasificacion": "Industria",
+      "categoria": "Producción manufacturera en general",
+      "subcategoria": "Industria química secundaria, del hule y el plástico",
+      "actividad_original": "Producción de farmacéuticos y medicamentos.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "prohibido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          74
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_105",
+      "clasificacion": "Industria",
+      "categoria": "Producción manufacturera en general",
+      "subcategoria": "Industria química secundaria, del hule y el plástico",
+      "actividad_original": "Producción industrial de artículos de higiene y de cuidado personal y para el hogar.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "prohibido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          74
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_106",
+      "clasificacion": "Industria",
+      "categoria": "Producción manufacturera en general",
+      "subcategoria": "Industria química secundaria, del hule y el plástico",
+      "actividad_original": "Producción de artículos de hule y plástico.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "prohibido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          74
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_107",
+      "clasificacion": "Industria",
+      "categoria": "Producción manufacturera en general",
+      "subcategoria": "Producción de artículos de bienes a base de minerales no metálicos",
+      "actividad_original": "Producción de artículos cerámicos no estructurales (artículos domésticos y ornamentales de barro, loza y porcelana).",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          74
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_108",
+      "clasificacion": "Industria",
+      "categoria": "Producción manufacturera en general",
+      "subcategoria": "Industria de artículos de bienes base de minerales no metálicos a",
+      "actividad_original": "Producción de artículos de vidrio (artículos domésticos y ornamentales).",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          74
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_109",
+      "clasificacion": "Industria",
+      "categoria": "Producción manufacturera en general",
+      "subcategoria": "Industria de artículos de bienes base de minerales no metálicos a",
+      "actividad_original": "Productos de otros bienes a base de minerales no metálicos.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          74
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_110",
+      "clasificacion": "Industria",
+      "categoria": "Producción manufacturera en general",
+      "subcategoria": "Industria metalmecánica",
+      "actividad_original": "Producción de estructuras metálicas, tanques y calderas.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "prohibido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          74
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_111",
+      "clasificacion": "Industria",
+      "categoria": "Producción manufacturera en general",
+      "subcategoria": "Industria metalmecánica",
+      "actividad_original": "Producción de muebles principalmente metálicos, enseres domésticos e instrumentos profesionales, técnicos y de precisión.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "prohibido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          74
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_112",
+      "clasificacion": "Industria",
+      "categoria": "Producción manufacturera en general",
+      "subcategoria": "Industria metalmecánica",
+      "actividad_original": "Ensamble de equipos, aparatos, accesorios y componentes eléctricos, electrónicos, de informática y oficina.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "prohibido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          74
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_113",
+      "clasificacion": "Industria",
+      "categoria": "Producción manufacturera en general",
+      "subcategoria": "Industria de tratamiento y reciclaje de materiales y residuos peligrosos",
+      "actividad_original": "Tratamiento y reciclaje de materiales y residuos peligrosos incluyendo transportación y confinamiento.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "prohibido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          74
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_114",
+      "clasificacion": "Infraestructura",
+      "categoria": "Infraestructura",
+      "subcategoria": "Industria de tratamiento y reciclaje de materiales y residuos peligrosos",
+      "actividad_original": "Estaciones y subestaciones eléctricas.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "permitido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          74
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_115",
+      "clasificacion": "Infraestructura",
+      "categoria": "Infraestructura",
+      "subcategoria": "Industria de tratamiento y reciclaje de materiales y residuos peligrosos",
+      "actividad_original": "Estaciones de bombeo, cárcamo, tanques y depósitos de agua.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "permitido",
+        "EA": "permitido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          74
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_116",
+      "clasificacion": "Infraestructura",
+      "categoria": "Infraestructura",
+      "subcategoria": "Industria de tratamiento y reciclaje de materiales y residuos peligrosos",
+      "actividad_original": "Dique y vaso regulador.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "prohibido",
+        "CB": "prohibido",
+        "E": "prohibido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          74
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_117",
+      "clasificacion": "Infraestructura",
+      "categoria": "Infraestructura",
+      "subcategoria": "Industria de tratamiento y reciclaje de materiales y residuos peligrosos",
+      "actividad_original": "Estaciones de transferencia de basura.",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "prohibido",
+        "HC": "prohibido",
+        "HM": "prohibido",
+        "CB": "prohibido",
+        "E": "permitido",
+        "EA": "prohibido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          74
+        ]
+      },
+      "needs_review": true
+    },
+    {
+      "fila_id": "cuadro15_fila_118",
+      "clasificacion": "Infraestructura",
+      "categoria": "Infraestructura",
+      "subcategoria": "Industria de tratamiento y reciclaje de materiales y residuos peligrosos",
+      "actividad_original": "Plantas de tratamiento de aguas residuales (de acuerdo al proyecto).",
+      "zonificaciones": {
+        "H": "prohibido",
+        "HO": "permitido",
+        "HC": "permitido",
+        "HM": "permitido",
+        "CB": "prohibido",
+        "E": "permitido",
+        "EA": "permitido"
+      },
+      "notas_celda": {},
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "paginas": [
+          74
+        ]
+      },
+      "needs_review": true
+    }
+  ],
+  "advertencias": [],
+  "needs_review": true
+}

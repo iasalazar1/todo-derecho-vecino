@@ -176,7 +176,7 @@
     "actividad_id": "actividad_007",
     "categoria": "Comercio",
     "subcategoria": "Abasto y Almacenamiento",
-    "actividad_original": "Gasolineras y verificantes",
+    "actividad_original": "Gasolineras y verificentros",
     "zonificaciones": {
       "H": "prohibido",
       "HC": "prohibido",
@@ -613,7 +613,7 @@
     "actividad_id": "actividad_022",
     "categoria": "Comercio",
     "subcategoria": "Tiendas de Servicios",
-    "actividad_original": "Servicios de alquiler de artículos en general, mudanzas y maquetería",
+    "actividad_original": "Servicios de alquiler de artículos en general, mudanzas y paquetería",
     "zonificaciones": {
       "H": "prohibido",
       "HC": "prohibido",
@@ -1754,10 +1754,37 @@
   },
 
 
-   {
+{
     "documento_id": "ppdu_hipodromo",
     "tabla_id": "tabla_22",
     "actividad_id": "actividad_062",
+    "categoria": "Servicios",
+    "subcategoria": "Transportes Terrestres",
+    "actividad_original": "Terminales de autotransporte urbano y foráneo",
+    "zonificaciones": {
+      "H": "prohibido",
+      "HC": "prohibido",
+      "HO": "prohibido",
+      "HM": "prohibido",
+      "HCS": "prohibido",
+      "E": "prohibido",
+      "EA": "prohibido"
+    },
+    "alias_busqueda": [
+      "terminales de carga",
+      "carga"
+    ],
+    "fuente": {
+      "archivo": "PPCU_Hipodromo-80-81.pdf",
+      "paginas": [81]
+    },
+    "needs_review": true
+  },
+
+   {
+    "documento_id": "ppdu_hipodromo",
+    "tabla_id": "tabla_22",
+    "actividad_id": "actividad_063",
     "categoria": "Servicios",
     "subcategoria": "Transportes Terrestres",
     "actividad_original": "Terminales de carga",
@@ -1783,7 +1810,7 @@
   {
     "documento_id": "ppdu_hipodromo",
     "tabla_id": "tabla_22",
-    "actividad_id": "actividad_063",
+    "actividad_id": "actividad_064",
     "categoria": "Servicios",
     "subcategoria": "Transportes Terrestres",
     "actividad_original": "Estaciones del sistema del transporte colectivo",
@@ -1809,7 +1836,7 @@
   {
     "documento_id": "ppdu_hipodromo",
     "tabla_id": "tabla_22",
-    "actividad_id": "actividad_064",
+    "actividad_id": "actividad_065",
     "categoria": "Servicios",
     "subcategoria": "Transportes Terrestres",
     "actividad_original": "Estacionamientos públicos",
@@ -1835,7 +1862,7 @@
   {
     "documento_id": "ppdu_hipodromo",
     "tabla_id": "tabla_22",
-    "actividad_id": "actividad_065",
+    "actividad_id": "actividad_066",
     "categoria": "Servicios",
     "subcategoria": "Transportes Terrestres",
     "actividad_original": "Edificios para estacionamiento de vehículos",
@@ -1861,7 +1888,7 @@
   {
     "documento_id": "ppdu_hipodromo",
     "tabla_id": "tabla_22",
-    "actividad_id": "actividad_066",
+    "actividad_id": "actividad_067",
     "categoria": "Servicios",
     "subcategoria": "Transportes Terrestres",
     "actividad_original": "Encierro y mantenimiento de vehículos",
@@ -1887,7 +1914,7 @@
   {
     "documento_id": "ppdu_hipodromo",
     "tabla_id": "tabla_22",
-    "actividad_id": "actividad_067",
+    "actividad_id": "actividad_068",
     "categoria": "Servicios",
     "subcategoria": "Transportes Terrestres",
     "actividad_original": "Terminales del sistema del transporte colectivo.",
@@ -1913,7 +1940,7 @@
   {
     "documento_id": "ppdu_hipodromo",
     "tabla_id": "tabla_22",
-    "actividad_id": "actividad_068",
+    "actividad_id": "actividad_069",
     "categoria": "Servicios",
     "subcategoria": "Transportes Aéreos",
     "actividad_original": "Terminales aéreas",
@@ -1938,7 +1965,7 @@
   {
     "documento_id": "ppdu_hipodromo",
     "tabla_id": "tabla_22",
-    "actividad_id": "actividad_069",
+    "actividad_id": "actividad_070",
     "categoria": "Servicios",
     "subcategoria": "Transportes Aéreos",
     "actividad_original": "Helipuertos",
@@ -1965,7 +1992,7 @@
   {
     "documento_id": "ppdu_hipodromo",
     "tabla_id": "tabla_22",
-    "actividad_id": "actividad_070",
+    "actividad_id": "actividad_071",
     "categoria": "Servicios",
     "subcategoria": "Comunicaciones",
     "actividad_original": "Agencias de correo, telégrafos y teléfonos",
@@ -1992,7 +2019,7 @@
   {
     "documento_id": "ppdu_hipodromo",
     "tabla_id": "tabla_22",
-    "actividad_id": "actividad_071",
+    "actividad_id": "actividad_072",
     "categoria": "Servicios",
     "subcategoria": "Comunicaciones",
     "actividad_original": "Centrales telefónicas y de correos, telégrafos con atención al público.",
@@ -2019,7 +2046,7 @@
   {
     "documento_id": "ppdu_hipodromo",
     "tabla_id": "tabla_22",
-    "actividad_id": "actividad_072",
+    "actividad_id": "actividad_073",
     "categoria": "Servicios",
     "subcategoria": "Comunicaciones",
     "actividad_original": "Centrales telefónicas sin atención al público.",
@@ -2046,7 +2073,7 @@
   {
     "documento_id": "ppdu_hipodromo",
     "tabla_id": "tabla_22",
-    "actividad_id": "actividad_073",
+    "actividad_id": "actividad_074",
     "categoria": "Servicios",
     "subcategoria": "Comunicaciones",
     "actividad_original": "Estación de radio o televisión, con auditorio y estudios cinematográficos",
@@ -2076,7 +2103,7 @@
   {
     "documento_id": "ppdu_hipodromo",
     "tabla_id": "tabla_22",
-    "actividad_id": "actividad_074",
+    "actividad_id": "actividad_075",
     "categoria": "Servicios",
     "subcategoria": "Comunicaciones",
     "actividad_original": "Estaciones repetidoras de comunicación celular",
@@ -2104,7 +2131,7 @@
   {
     "documento_id": "ppdu_hipodromo",
     "tabla_id": "tabla_22",
-    "actividad_id": "actividad_075",
+    "actividad_id": "actividad_076",
     "categoria": "Industria",
     "subcategoria": "Industria",
     "actividad_original": "Microindustria, industria doméstica y de alta tecnología",
@@ -2133,10 +2160,10 @@
   {
     "documento_id": "ppdu_hipodromo",
     "tabla_id": "tabla_22",
-    "actividad_id": "actividad_076",
+    "actividad_id": "actividad_077",
     "categoria": "Industria",
     "subcategoria": "Industria",
-    "actividad_original": "Industria y pequeña",
+    "actividad_original": "Industria vecina y pequeña",
     "zonificaciones": {
       "H": "prohibido",
       "HC": "prohibido",
@@ -2161,7 +2188,7 @@
   {
     "documento_id": "ppdu_hipodromo",
     "tabla_id": "tabla_22",
-    "actividad_id": "actividad_077",
+    "actividad_id": "actividad_078",
     "categoria": "Infraestructura",
     "subcategoria": "Infraestructura",
     "actividad_original": "Estaciones y subestaciones eléctricas",
@@ -2189,7 +2216,7 @@
   {
     "documento_id": "ppdu_hipodromo",
     "tabla_id": "tabla_22",
-    "actividad_id": "actividad_078",
+    "actividad_id": "actividad_079",
     "categoria": "Infraestructura",
     "subcategoria": "Infraestructura",
     "actividad_original": "Estaciónes de transferencia de basura",

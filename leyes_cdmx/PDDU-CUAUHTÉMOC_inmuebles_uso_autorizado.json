@@ -1,0 +1,589 @@
+{
+  "metadatos": {
+    "documento_id": "ppdu_cuauhtemoc",
+    "documento": "Programa Delegacional de Desarrollo Urbano de Cuauhtémoc",
+    "tabla_id": "inmuebles_uso_autorizado",
+    "titulo_literal": "Norma de Ordenación Particular para Predios con Normatividad Específica (inmuebles con uso autorizado)",
+    "fuente": {
+      "archivo": "PDDU-CUAUHTÉMOC.pdf",
+      "paginas": {
+        "inicio": 89,
+        "fin": 93
+      },
+      "sha256": "ab2966c6bdab395075a77601d1a81034ecbcd53afe22c1fcc32978af6f03cc66"
+    },
+    "metodo": "PyMuPDF: reglas horizontales completas delimitan bandas de fila; asignación de columnas por rango de x (No. 50-80, Ubicación 80-305, Uso Autorizado 305-560). Texto literal sin normalizar contenido.",
+    "needs_review": true,
+    "advertencias": []
+  },
+  "num_filas": 63,
+  "filas": [
+    {
+      "no": "1",
+      "ubicacion": "HM 4/20/M en el Barrio de la Romita, con la definición de usos específicos.",
+      "uso_autorizado": "HM 4/20/M",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 89
+      }
+    },
+    {
+      "no": "2",
+      "ubicacion": "Cambio de Uso del Suelo para Universidad para el predio localizado en Calle Sadi Carnot N° 57, Col. San Rafael.",
+      "uso_autorizado": "E 4/20",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 89
+      }
+    },
+    {
+      "no": "3",
+      "ubicacion": "Cambio de Uso del Suelo para Universidad para el predio ubicado en Calle Mérida N° 33, Col. Roma.",
+      "uso_autorizado": "E 3/20",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 89
+      }
+    },
+    {
+      "no": "4",
+      "ubicacion": "Cambio de Uso del Suelo para Universidad para el predio localizado en Calle Ezequiel Montes No. 16, Col. Tabacalera.",
+      "uso_autorizado": "E 2/20",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 89
+      }
+    },
+    {
+      "no": "5",
+      "ubicacion": "Autorización para construir 10 niveles en el predio localizado en Calle Niza No. 66, Col. Juárez.",
+      "uso_autorizado": "HM 10/40/A",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 89
+      }
+    },
+    {
+      "no": "6",
+      "ubicacion": "Autorización para construir 8 niveles en el predio localizado en Calle Bajío N° 322, Col. Roma Sur",
+      "uso_autorizado": "H 8/20/M",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 89
+      }
+    },
+    {
+      "no": "7",
+      "ubicacion": "Se autorice la venta de bebidas alcohólicas para el predio localizado en Plaza Miravalle y/o Plaza Villa Madrid o Plaza de las Cibeles N° 9, Col. Roma.",
+      "uso_autorizado": "HM 6/20/Z",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 89
+      }
+    },
+    {
+      "no": "8",
+      "ubicacion": "Sinaloa No. 216, Col. Roma Norte",
+      "uso_autorizado": "Oficinas en 3 niveles sobre nivel de banqueta (pb+2), en una superficie de terreno de 262.50 m², con una superficie total de construcción de 495.00 m², proporcionando 29.23 m² de área libre. (Aplicará la zonificación HO 3/10/B)",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 89
+      }
+    },
+    {
+      "no": "9",
+      "ubicacion": "Arista No.25, Col. Guerrero",
+      "uso_autorizado": "Clínica Hospital de Oftalmología con Servicio de Óptica y Taller de Reparación de lentes en 3 niveles sobre el nivel de banqueta (p.b.+2), en una superficie de terreno de 513.00 m², con una superficie máxima de construcción de 1,231.20 m² y un sótano para estacionamiento con una superficie de construcción de 410.40 m², proporcionando 102.60 m² de área libre. (Aplicará la zonificación E 3/20/M)",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 89
+      }
+    },
+    {
+      "no": "10",
+      "ubicacion": "Linares No. 71, Col. Roma Sur",
+      "uso_autorizado": "7 viviendas en 6 niveles (p.b. + 5) más un sótano para estacionamiento, en una superficie de terreno de 270.00 m², con una superficie máxima de construcción de 1,279.45 m², proporcionando 50.53 m² de área libre. (Aplicará la zonificación H 6/19/A)",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 90
+      }
+    },
+    {
+      "no": "11",
+      "ubicacion": "Lucerna No. 54, Col. Juárez",
+      "uso_autorizado": "Centro de especialización en postgrados, en una superficie de terreno de 310.40 m², con una superficie máxima de construcción de 430.00 m² en 2 niveles (pb+1) ú 8.40 metros sobre nivel de banqueta. (Aplicará la zonificación E 2/30/M)",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 90
+      }
+    },
+    {
+      "no": "12",
+      "ubicacion": "Jalapa No. 134, Col. Roma",
+      "uso_autorizado": "Escuela de licenciaturas en materia de comercio en 4 niveles (p.b.+3), en una superficie de terreno de 965.00 m², con una superficie total de construcción de 3,471.30 m², incluyendo un sótano para estacionamiento con una superficie de construcción de 948.00 m², proporcionando 319.72 m² (33%) mínimo de área libre. (Aplicará la zonificación E 4/33/M)",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 90
+      }
+    },
+    {
+      "no": "13",
+      "ubicacion": "H 6/25/Z para Zacatecas Nº 74, Col. Roma",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 90
+      }
+    },
+    {
+      "no": "14",
+      "ubicacion": "H 4/20/Z para Mérida 263 (antes 163), Col. Roma",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 90
+      }
+    },
+    {
+      "no": "15",
+      "ubicacion": "H 6/25/Z para Topacio Nº 264, Col. Tránsito",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 90
+      }
+    },
+    {
+      "no": "16",
+      "ubicacion": "H 4/20/Z para Degollado Nº 74, Col. Guerrero",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 90
+      }
+    },
+    {
+      "no": "17",
+      "ubicacion": "HM 6/30/Z para Tokio Nº 8, Col. Juárez",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 90
+      }
+    },
+    {
+      "no": "18",
+      "ubicacion": "HM 6/30/Z para Guanajuato 17, Colonia Roma",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 90
+      }
+    },
+    {
+      "no": "19",
+      "ubicacion": "HM 6/30/Z para Lucerna 45 y 45 bis, Colonia Juárez",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 90
+      }
+    },
+    {
+      "no": "20",
+      "ubicacion": "HM 6/30/Z para Orizaba 191, Colonia Roma",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 90
+      }
+    },
+    {
+      "no": "21",
+      "ubicacion": "HM 6/30/Z para Zacatecas 144, Colonia Roma",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 90
+      }
+    },
+    {
+      "no": "22",
+      "ubicacion": "HM 6/30/Z para Abraham González 119, Colonia Juárez",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 90
+      }
+    },
+    {
+      "no": "23",
+      "ubicacion": "H 6/20/Z para Bucareli 65, Colonia Juárez",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 90
+      }
+    },
+    {
+      "no": "24",
+      "ubicacion": "H 6/20/Z para Londres 181, Colonia Juárez",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 90
+      }
+    },
+    {
+      "no": "25",
+      "ubicacion": "H 6/20/Z para Cerrada de Morelia 2, Colonia Roma",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 91
+      }
+    },
+    {
+      "no": "26",
+      "ubicacion": "H 6/20/Z para Chapultepec 342, Colonia Roma Norte",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 91
+      }
+    },
+    {
+      "no": "27",
+      "ubicacion": "H 6/20/Z para Jalapa 30 y 32, Colonia Roma",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 91
+      }
+    },
+    {
+      "no": "28",
+      "ubicacion": "H 6/20/Z para Medellín 27, Colonia Roma Sur",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos del Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 91
+      }
+    },
+    {
+      "no": "29",
+      "ubicacion": "H 6/20/Z para Medellín 361, Colonia Roma Sur",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 91
+      }
+    },
+    {
+      "no": "30",
+      "ubicacion": "H 6/20/Z para Monterrey 278, Colonia Roma Sur",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 91
+      }
+    },
+    {
+      "no": "31",
+      "ubicacion": "H 6/20/Z para Orizaba 191, Colonia Roma",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 91
+      }
+    },
+    {
+      "no": "32",
+      "ubicacion": "H 6/20/Z para Orizaba 209, Colonia Roma",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 91
+      }
+    },
+    {
+      "no": "33",
+      "ubicacion": "H 6/20/Z para Puebla 254, Colonia Roma",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 91
+      }
+    },
+    {
+      "no": "34",
+      "ubicacion": "H 6/20/Z para Puebla 418, Colonia Roma",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 91
+      }
+    },
+    {
+      "no": "35",
+      "ubicacion": "H 6/20/Z para Querétaro 191, Colonia Roma",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 91
+      }
+    },
+    {
+      "no": "36",
+      "ubicacion": "H 6/20/Z para San Luis Potosí 82, Colonia Roma",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 91
+      }
+    },
+    {
+      "no": "37",
+      "ubicacion": "H 6/20/Z para Sinaloa 58, Colonia Roma",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 91
+      }
+    },
+    {
+      "no": "38",
+      "ubicacion": "H 6/20/Z para Chihuahua 166, Colonia Roma Norte",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 91
+      }
+    },
+    {
+      "no": "39",
+      "ubicacion": "H 6/20/Z para Chihuahua 58, Colonia Roma Norte",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 91
+      }
+    },
+    {
+      "no": "40",
+      "ubicacion": "H 6/20/Z para Coahuila 156, Colonia Roma Sur",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 91
+      }
+    },
+    {
+      "no": "41",
+      "ubicacion": "H 6/20/Z para Colima 123, Colonia Roma Norte",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 91
+      }
+    },
+    {
+      "no": "42",
+      "ubicacion": "H 6/20/Z para José Alvarado 35, Colonia Roma Norte",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 92
+      }
+    },
+    {
+      "no": "43",
+      "ubicacion": "H 6/20/Z para Mérida 90, Colonia Roma",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos del Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 92
+      }
+    },
+    {
+      "no": "44",
+      "ubicacion": "H 6/20/Z para Nayarit 20, Colonia Roma Sur",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 92
+      }
+    },
+    {
+      "no": "45",
+      "ubicacion": "H 6/20/Z para Puebla 53, Colonia Roma Norte",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos del Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 92
+      }
+    },
+    {
+      "no": "46",
+      "ubicacion": "H 6/20/Z para Querétaro 68, Colonia Roma Norte",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 92
+      }
+    },
+    {
+      "no": "47",
+      "ubicacion": "H 6/20/Z para Querétaro 81, Colonia Roma Norte",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 92
+      }
+    },
+    {
+      "no": "48",
+      "ubicacion": "H 6/20/Z para San Luis Potosí 82, Colonia Roma Norte",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 92
+      }
+    },
+    {
+      "no": "49",
+      "ubicacion": "H 6/20/Z para San Luis Potosí 175, Colonia Roma Norte",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 92
+      }
+    },
+    {
+      "no": "50",
+      "ubicacion": "H 6/20/Z para Sonora 9, Colonia Roma Norte",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 92
+      }
+    },
+    {
+      "no": "51",
+      "ubicacion": "H 6/20/Z para Tlaxcala 112, Colonia Roma Sur",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 92
+      }
+    },
+    {
+      "no": "52",
+      "ubicacion": "H 6/20/Z para Tonalá 125, Colonia Roma Norte",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 92
+      }
+    },
+    {
+      "no": "53",
+      "ubicacion": "H 6/20/Z para Zacatecas 65, Colonia Roma Norte",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 92
+      }
+    },
+    {
+      "no": "54",
+      "ubicacion": "H 6/20/Z para Juan de la Barrera 25, Colonia Condesa",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 92
+      }
+    },
+    {
+      "no": "55",
+      "ubicacion": "H 6/20/Z para Cuautla 113, Colonia Condesa",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 92
+      }
+    },
+    {
+      "no": "56",
+      "ubicacion": "H 6/20/Z para Coahuila 182, Colonia Roma Sur",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 92
+      }
+    },
+    {
+      "no": "57",
+      "ubicacion": "H 20/20/Z Calle Río Rhin No. 34 y 36, Colonia Cuauhtémoc",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano. Cambio condicionado a cumplir con el procedimiento establecido en el Artículo26 de la LDUDF.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 92
+      }
+    },
+    {
+      "no": "58",
+      "ubicacion": "H 20/20/Z Calle Juan de La Barrera No. 55, Colonia Condesa.",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano. Cambio condicionado a cumplir con el procedimiento establecido en el Artículo26 de la LDUDF",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 93
+      }
+    },
+    {
+      "no": "59",
+      "ubicacion": "H 8/20/Z Calle Tulipan No. 130, Colonia Santa María La Ribera.",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.. Cambio condicionado a cumplir con el procedimiento establecido en el Artículo26 de la LDUDF.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 93
+      }
+    },
+    {
+      "no": "60",
+      "ubicacion": "H 18/50/Z Calle Fresno No. 412, Colonia Atlampa.",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano. Cambio condicionado a cumplir con el procedimiento establecido en el Artículo26 de la LDUDF.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 93
+      }
+    },
+    {
+      "no": "61",
+      "ubicacion": "H 6/40/Z Calle Fresno No. 409, Colonia Atlampa.",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos del Suelo del presente Programa Delegacional de Desarrollo Urbano. Cambio condicionado a cumplir con el procedimiento establecido en el Artículo26 de la LDUDF.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 93
+      }
+    },
+    {
+      "no": "62",
+      "ubicacion": "H 8/20/Z Calle Río Poo No. 71, Colonia Cuauhtémoc.",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano. Cambio condicionado a cumplir con el procedimiento establecido en el Artículo26 de la LDUDF.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 93
+      }
+    },
+    {
+      "no": "63",
+      "ubicacion": "HM 9/20/Z Calle de Pachuca N° 2, esquina con calle Veracruz",
+      "uso_autorizado": "Aplicarán los usos del suelo establecidos en la Tabla de Usos de Suelo del presente Programa Delegacional de Desarrollo Urbano.",
+      "fuente": {
+        "archivo": "PDDU-CUAUHTÉMOC.pdf",
+        "pagina": 93
+      }
+    }
+  ]
+}

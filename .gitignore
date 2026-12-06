@@ -37,3 +37,8 @@ Instructivo_operacion_2.md
 
 # Reporte local de experimentación híbrida
 REPORTE_FINAL_HIBRIDO.md
+
+# Scratch y scripts locales de inspección
+/.vibe-scratchpad/
+/debug_*
+/inspeccion_*

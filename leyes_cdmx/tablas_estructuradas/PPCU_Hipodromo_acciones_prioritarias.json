@@ -1,37 +1,2874 @@
 {
   "identificador": "acciones_prioritarias",
-  "titulo_literal": "TABLA DE PROGRAMA DE ACCIONES PRIORITARIAS",
-  "tipo_elemento": "tabla_sin_numeracion",
-  "documento_fuente": "leyes_cdmx/PPCU_Hipodromo.pdf",
-  "paginas_fisicas_pdf": [
+  "instrumento": "Programa Parcial de Desarrollo Urbano de la colonia Hipódromo (PPCU Hipódromo)",
+  "tabla": "Tabla de Acciones Prioritarias",
+  "titulo_en_fuente": "TABLA DE PROGRAMA DE ACCIONES PRIORITARIAS COLONIA HIPÓDROMO",
+  "nota_denominacion": "La denominación oficial del proyecto es «Tabla de Acciones Prioritarias»; el rótulo literal de la fuente se conserva en titulo_en_fuente.",
+  "fuente": "leyes_cdmx/PPCU_Hipodromo.pdf",
+  "paginas_pdf": [
     101,
     102,
     103,
     104
   ],
-  "pagina_impresa": null,
-  "columnas": [
-    "Programa",
-    "Problema",
-    "Objetivo",
-    "Políticas",
-    "Metas",
-    "Responsable",
-    "Acción",
-    "Plazo",
-    "Ubicación",
-    "Acción relacionada",
-    "Cuánto"
+  "fecha_construccion": "2026-12-04",
+  "metodo": "Extracción por coordenadas (PyMuPDF): palabras asignadas a 12 columnas físicas y a celdas delimitadas por las líneas horizontales que cruzan cada columna; cotejado con recortes visuales (render) y con la revisión humana del 4-dic-2026.",
+  "columnas_fisicas": [
+    {
+      "orden": 1,
+      "nombre": "ESTRATEGIA",
+      "x_pdf": [
+        56.2,
+        63.8
+      ],
+      "tipo": "sin_rotulo_horizontal_texto_vertical"
+    },
+    {
+      "orden": 2,
+      "nombre": "PROGRAMA",
+      "x_pdf": [
+        63.8,
+        91.5
+      ],
+      "tipo": "columna_independiente"
+    },
+    {
+      "orden": 3,
+      "nombre": "PROBLEMA",
+      "x_pdf": [
+        91.5,
+        126.0
+      ],
+      "tipo": "columna_independiente"
+    },
+    {
+      "orden": 4,
+      "nombre": "OBJETIVO",
+      "x_pdf": [
+        126.0,
+        157.5
+      ],
+      "tipo": "columna_independiente"
+    },
+    {
+      "orden": 5,
+      "nombre": "POLITICAS",
+      "x_pdf": [
+        157.5,
+        189.0
+      ],
+      "tipo": "columna_independiente"
+    },
+    {
+      "orden": 6,
+      "nombre": "METAS",
+      "x_pdf": [
+        189.0,
+        237.8
+      ],
+      "tipo": "columna_independiente"
+    },
+    {
+      "orden": 7,
+      "nombre": "Responsab.",
+      "x_pdf": [
+        237.8,
+        258.8
+      ],
+      "tipo": "subcolumna_del_agrupador"
+    },
+    {
+      "orden": 8,
+      "nombre": "Acción",
+      "x_pdf": [
+        258.8,
+        310.5
+      ],
+      "tipo": "subcolumna_del_agrupador"
+    },
+    {
+      "orden": 9,
+      "nombre": "Plazo",
+      "x_pdf": [
+        310.5,
+        321.0
+      ],
+      "tipo": "subcolumna_del_agrupador"
+    },
+    {
+      "orden": 10,
+      "nombre": "Ubicación",
+      "x_pdf": [
+        321.0,
+        348.8
+      ],
+      "tipo": "subcolumna_del_agrupador"
+    },
+    {
+      "orden": 11,
+      "nombre": "Acción relacionada",
+      "x_pdf": [
+        348.8,
+        417.0
+      ],
+      "tipo": "subcolumna_del_agrupador"
+    },
+    {
+      "orden": 12,
+      "nombre": "Cuanto",
+      "x_pdf": [
+        417.0,
+        450.8
+      ],
+      "tipo": "subcolumna_del_agrupador"
+    }
   ],
-  "filas": [],
-  "numero_filas_verificadas": null,
-  "numero_columnas_verificadas": 11,
-  "grupos": [],
-  "notas": [],
-  "observaciones": [
-    "Se confirmó visualmente el título, la extensión de cuatro páginas físicas y los 11 encabezados de columna. La extracción de texto coloca celdas de varias columnas en orden intercalado; no se estructuraron filas ni valores para evitar atribuciones inventadas."
+  "jerarquia_encabezados": {
+    "banda_titulo": {
+      "texto_literal": "TABLA DE PROGRAMA DE ACCIONES PRIORITARIAS COLONIA HIPÓDROMO",
+      "y_pdf": [
+        117.5,
+        132.9
+      ]
+    },
+    "rotulos_nivel_1": [
+      "PROGRAMA",
+      "PROBLEMA",
+      "OBJETIVO",
+      "POLITICAS",
+      "METAS"
+    ],
+    "encabezado_agrupador": {
+      "rotulo_literal": "ACCIONES PRIORITARIAS",
+      "y_pdf": 134.5,
+      "evidencia": "palabras «ACCIONES» (x 303.8) y «PRIORITARIAS» (x 330.4) en la banda de rótulos",
+      "subcolumnas": [
+        "Responsab.",
+        "Acción",
+        "Plazo",
+        "Ubicación",
+        "Acción relacionada",
+        "Cuanto"
+      ]
+    },
+    "columna_estrategia": "Sin rótulo horizontal; contiene texto vertical por bloque (etiquetas de estrategia).",
+    "resolucion_doce_vs_once_rotulos": "Los doce rótulos detectados incluyen el agrupador «ACCIONES PRIORITARIAS», que no es una columna física. Las once columnas declaradas corresponden a las once columnas con rótulo horizontal (PROGRAMA a Cuanto); la columna física 1 (ESTRATEGIA) no tiene rótulo horizontal. Total: 12 columnas físicas."
+  },
+  "convenciones_transcripcion": [
+    "texto_literal: transcripción de la fuente, incluidas sus erratas (no se corrigen).",
+    "Guiones de corte de línea y palabras fragmentadas por la capa («d e», «estacionamient os», «Delegació n», «Despobla- miento», etc.) se reunen en una sola palabra; no alteran el contenido.",
+    "tipo=celda_vacia: celda sin texto y sin diagonal en la fuente.",
+    "tipo=no_aplica_diagonal: celda con diagonal (X) trazada, que en esta tabla significa «no aplica»; nunca se convierte en texto ni se confunde con celda vacía.",
+    "tipo=fragmentada: celda con varios valores distinguibles por posición (y_pdf); no se inventan relaciones entre ellos.",
+    "Los campos combinados verticalmente se almacenan una sola vez (en el bloque o en campos_nivel_bloque) y las acciones los referencian mediante campos_compartidos.",
+    "Las interpretaciones o asignaciones provisionales se registran en notas y observaciones, sin sustituir el texto literal."
   ],
-  "estado_cotejo_documental": "pendiente",
+  "bloques": [
+    {
+      "id_bloque": "B01",
+      "paginas_pdf": [
+        101
+      ],
+      "y_rango_pdf": [
+        132.9,
+        270.1
+      ],
+      "estrategia": {
+        "texto_literal": "ESTRATEGIA DEMOGRÁFICA",
+        "orientacion": "letras apiladas verticales, lectura descendente (p. 101)",
+        "y_pdf": [
+          161.5,
+          244.6
+        ],
+        "nota": "La capa de texto apila letras (ES TR AT E GI A / D E M O G R AF IC); la lectura por render confirma «ESTRATEGIA DEMOGRÁFICA». Sin tildes en la capa.",
+        "forma_normalizada": "Estrategia Demográfica",
+        "seccion_ppcu_correspondiente": "3.3 Estrategia Demográfica",
+        "estado_interpretacion": "confirmado_por_revision_humana"
+      },
+      "programa": {
+        "texto_literal": "1. VIVIENDA",
+        "celda_combinada": true,
+        "y_pdf": [
+          132.9,
+          270.1
+        ],
+        "cubre_acciones": [
+          "AP-B01-01",
+          "AP-B01-02",
+          "AP-B01-03",
+          "AP-B01-04"
+        ]
+      },
+      "problema": {
+        "texto_literal": "1.1 Despoblamiento",
+        "celda_combinada": true,
+        "y_pdf": [
+          132.9,
+          270.1
+        ],
+        "cubre_acciones": [
+          "AP-B01-01",
+          "AP-B01-02",
+          "AP-B01-03",
+          "AP-B01-04"
+        ],
+        "nota": "Capa: «1.1 Despobla- miento»; guion de corte de línea reunido."
+      },
+      "objetivo": {
+        "texto_literal": "Revertir la tendencia de despoblamiento",
+        "celda_combinada": true,
+        "y_pdf": [
+          132.9,
+          270.1
+        ],
+        "cubre_acciones": [
+          "AP-B01-01",
+          "AP-B01-02",
+          "AP-B01-03",
+          "AP-B01-04"
+        ]
+      },
+      "campos_nivel_bloque": [],
+      "acciones": [
+        "AP-B01-01",
+        "AP-B01-02",
+        "AP-B01-03",
+        "AP-B01-04"
+      ]
+    },
+    {
+      "id_bloque": "B02",
+      "paginas_pdf": [
+        101
+      ],
+      "y_rango_pdf": [
+        270.1,
+        457.5
+      ],
+      "estrategia": {
+        "texto_literal": "URBANA ESTRUCTURA ESTRATEGIA",
+        "orientacion": "letras apiladas verticales, lectura descendente (p. 101)",
+        "y_pdf": [
+          322.0,
+          455.4
+        ],
+        "detalle_palabras": [
+          {
+            "palabra_literal": "URBANA",
+            "y_pdf": [
+              322.0,
+              351.1
+            ]
+          },
+          {
+            "palabra_literal": "ESTRUCTURA",
+            "y_pdf": [
+              355.8,
+              396.9
+            ]
+          },
+          {
+            "palabra_literal": "ESTRATEGIA",
+            "y_pdf": [
+              419.5,
+              455.4
+            ]
+          }
+        ],
+        "nota": "Etiqueta vertical apilada (y 322.0-455.4, lectura descendente). Interpretacion anterior rechazada por revision humana (PR-03).",
+        "decision_revision_humana": {
+          "ref": "PR-03",
+          "detalle": "La interpretacion «ESTRATEGIA [DE] ESTRUCTURA URBANA» fue retirada. La etiqueta vertical «URBANA ESTRUCTURA ESTRATEGIA» se conserva como transcripcion literal de la columna ESTRATEGIA (anomalia de lectura); los textos de PROGRAMA y PROBLEMA corresponden a sus celdas y no se trasladan a ESTRATEGIA."
+        }
+      },
+      "programa": {
+        "texto_literal": "2. USOS DE SUELO Y ADMON. URBANA",
+        "celda_combinada": true,
+        "y_pdf": [
+          270.1,
+          457.5
+        ],
+        "cubre_acciones": [
+          "AP-B02-01",
+          "AP-B02-02",
+          "AP-B02-03",
+          "AP-B02-04"
+        ],
+        "nota": "Revision humana (PR-03): el texto horizontal «URBANA» (AF-01) forma parte de la celda PROGRAMA."
+      },
+      "problema": {
+        "texto_literal": "2.1 Usos de suelo incompatibles a.Restaurantes y comercios b.Oficinas c.Giros Negros",
+        "celda_combinada": true,
+        "y_pdf": [
+          270.1,
+          457.5
+        ],
+        "cubre_acciones": [
+          "AP-B02-01",
+          "AP-B02-02",
+          "AP-B02-03",
+          "AP-B02-04"
+        ],
+        "nota": "Revision humana (PR-03): lectura confirmada de la celda PROBLEMA, incluida la lista a/b/c. Lectura previa fragmentada: «2.1 Usos de suelo incompatibles» + «a.Restaurantes y comercios b.Oficinas c.Giros negros»."
+      },
+      "objetivo": null,
+      "campos_nivel_bloque": [
+        {
+          "columna": "PROBLEMA",
+          "texto_literal": "a.Restaurantes y comercios b.Oficinas c.Giros Negros",
+          "cubre_acciones": [
+            "AP-B02-01",
+            "AP-B02-02",
+            "AP-B02-03",
+            "AP-B02-04"
+          ],
+          "y_pdf": [
+            395.8,
+            457.5
+          ],
+          "nota": "Revision humana (PR-03): la lista pertenece a la celda PROBLEMA; ya no se asocia a la anomalia AF-01 ni a la columna ESTRATEGIA."
+        }
+      ],
+      "acciones": [
+        "AP-B02-01",
+        "AP-B02-02",
+        "AP-B02-03",
+        "AP-B02-04"
+      ]
+    },
+    {
+      "id_bloque": "B03",
+      "paginas_pdf": [
+        102
+      ],
+      "y_rango_pdf": [
+        117.9,
+        180.0
+      ],
+      "nota_estructura": "No existe línea divisoria entre la fila 3.1 (B03) y la fila 4.1 (B04): comparten la banda y 117.9-235.2. El límite entre bloques se estableció por contenido y posición (revisión humana del 4-dic-2026); y_rango aproximado.",
+      "estrategia": {
+        "texto_literal": "EQUIPAMIENTO",
+        "orientacion": "texto vertical almacenado con dir=(0,-1), lectura de abajo hacia arriba (p. 102)",
+        "y_pdf": [
+          126.4,
+          154.2
+        ],
+        "forma_normalizada": "Equipamiento",
+        "seccion_ppcu_correspondiente": "3.9 Equipamiento y Servicios",
+        "estado_interpretacion": "confirmado_por_revision_humana"
+      },
+      "programa": {
+        "texto_literal": "3. EQUIPAMIENTO. Ver 5.1",
+        "y_pdf": [
+          137.7,
+          149.0
+        ],
+        "nota": "Capa: «3. EQUIPAMIEN TO. Ver 5.1»; corte de línea reunido."
+      },
+      "problema": {
+        "texto_literal": "3.1 Falta de rehabilitación de las instalaciones educativas",
+        "y_pdf": [
+          126.5,
+          149.0
+        ]
+      },
+      "objetivo": null,
+      "campos_nivel_bloque": [],
+      "acciones": [
+        "AP-B03-01"
+      ]
+    },
+    {
+      "id_bloque": "B04",
+      "paginas_pdf": [
+        102
+      ],
+      "y_rango_pdf": [
+        180.0,
+        300.5
+      ],
+      "nota_estructura": "Banda 4.1 compartida con 3.1 (sin línea divisoria); filas 4.2 (y 235.2-267.5) y 4.3 (y 267.9-300.5) con líneas propias.",
+      "estrategia": {
+        "texto_literal": "ESPACIO PUBLICO",
+        "orientacion": "texto vertical almacenado con dir=(0,-1), lectura de abajo hacia arriba (p. 102)",
+        "y_pdf": [
+          193.9,
+          234.5
+        ],
+        "forma_normalizada": "Espacio Público",
+        "seccion_ppcu_correspondiente": "3.14 Espacio Público",
+        "estado_interpretacion": "confirmado_por_revision_humana"
+      },
+      "programa": {
+        "texto_literal": "4. ESPACIO PUBLICO",
+        "y_pdf": [
+          224.0,
+          230.0
+        ]
+      },
+      "problema": {
+        "texto_literal": "4.1 Déficit de estacionamientos",
+        "y_pdf": [
+          218.7,
+          230.0
+        ],
+        "nota": "Capa: «4.1 Déficit de estaciona- mientos»; guion de corte reunido."
+      },
+      "objetivo": null,
+      "campos_nivel_bloque": [],
+      "acciones": [
+        "AP-B04-01",
+        "AP-B04-02",
+        "AP-B04-03"
+      ]
+    },
+    {
+      "id_bloque": "B05",
+      "paginas_pdf": [
+        102
+      ],
+      "y_rango_pdf": [
+        300.9,
+        564.0
+      ],
+      "estrategia": {
+        "texto_literal": "SITIOS PATRIMONIALES",
+        "orientacion": "texto vertical almacenado con dir=(0,-1), lectura de abajo hacia arriba (p. 102)",
+        "y_pdf": [
+          405.5,
+          459.5
+        ],
+        "forma_normalizada": "Sitios Patrimoniales",
+        "seccion_ppcu_correspondiente": "3.12 Sitios Patrimoniales",
+        "estado_interpretacion": "confirmado_por_revision_humana"
+      },
+      "programa": {
+        "texto_literal": "5. EDIFICACIONES PATRIMONIALES",
+        "celda_combinada": true,
+        "y_pdf": [
+          300.9,
+          564.0
+        ],
+        "nota": "Capa: «5. EDIFICACIO- NES PATRIMONIA- LES»; cortes de línea reunidos."
+      },
+      "problema": {
+        "texto_literal": "5.1 Deterioro y demolición de edificios patrimoniales",
+        "celda_combinada": true,
+        "y_pdf": [
+          415.2,
+          431.7
+        ],
+        "cubre_acciones": [
+          "AP-B05-01",
+          "AP-B05-02",
+          "AP-B05-03",
+          "AP-B05-04"
+        ]
+      },
+      "objetivo": null,
+      "campos_nivel_bloque": [
+        {
+          "columna": "OBJETIVO",
+          "celda_combinada": true,
+          "y_pdf": [
+            300.9,
+            564.0
+          ],
+          "cubre_acciones": [
+            "AP-B05-01",
+            "AP-B05-02",
+            "AP-B05-03",
+            "AP-B05-04"
+          ],
+          "nota": "Revision humana (PR-06): el problema 5.1 tiene dos objetivos diferenciados, no fusionados: (1) «Revitalizar la zona de estudio»; (2) «Proteger edificios del siglo XX con valor artístico.» Correspondencia establecida por revision humana (la columna no tiene lineas divisorias internas).",
+          "fragmentos": [
+            {
+              "texto_literal": "Revitalizar la zona de estudio",
+              "y_pdf": [
+                427.6,
+                432.9
+              ],
+              "asignacion_revision_humana": "objetivo_1_del_problema_5.1"
+            },
+            {
+              "texto_literal": "Proteger edificios del siglo XX con valor artístico.",
+              "y_pdf": [
+                501.5,
+                517.2
+              ],
+              "asignacion_revision_humana": "objetivo_2_del_problema_5.1"
+            }
+          ]
+        },
+        {
+          "columna": "METAS",
+          "celda_combinada": true,
+          "y_pdf": [
+            437.0,
+            564.0
+          ],
+          "cubre_acciones": [
+            "AP-B05-03",
+            "AP-B05-04"
+          ],
+          "nota": "Celda combinada sin linea divisoria entre las filas 3 y 4 del bloque. Revision humana (PR-06): la meta «Preservación de edificios patrimoniales» corresponde al objetivo 2, junto con las politicas de AP-B05-03 y AP-B05-04. Nota: la decision humana cito la politica como «Restaruación y adecuación a las ...»; la capa de texto del PDF dice «Restauración» (x 159.0, y 476.0) y el JSON conserva su transcripcion completa.",
+          "fragmentos": [
+            {
+              "texto_literal": "Preservación de edificios patrimoniales",
+              "y_pdf": [
+                512.0,
+                517.2
+              ]
+            }
+          ],
+          "asociacion_revision_humana": {
+            "ref": "PR-06",
+            "objetivo": "objetivo_2_del_problema_5.1",
+            "politicas_asociadas": [
+              "AP-B05-03",
+              "AP-B05-04"
+            ]
+          }
+        }
+      ],
+      "acciones": [
+        "AP-B05-01",
+        "AP-B05-02",
+        "AP-B05-03",
+        "AP-B05-04"
+      ]
+    },
+    {
+      "id_bloque": "B06",
+      "paginas_pdf": [
+        103
+      ],
+      "y_rango_pdf": [
+        117.9,
+        521.0
+      ],
+      "nota_estructura": "Página 103 completa. Sin marco inferior: la tabla continúa en la p. 104 con el bloque 7 (sin filas omitidas).",
+      "estrategia": {
+        "texto_literal": "IMAGEN URBANA",
+        "orientacion": "texto vertical almacenado con dir=(0,-1), lectura de abajo hacia arriba (p. 103)",
+        "y_pdf": [
+          323.6,
+          361.2
+        ],
+        "forma_normalizada": "Imagen Urbana",
+        "seccion_ppcu_correspondiente": "3.13 Fisonomía Urbana (programa «6. IMAGEN URBANA»)",
+        "estado_interpretacion": "confirmado_por_revision_humana"
+      },
+      "programa": {
+        "texto_literal": "6. IMAGEN URBANA",
+        "celda_combinada": true,
+        "y_pdf": [
+          117.9,
+          521.0
+        ],
+        "cubre_acciones": [
+          "AP-B06-01",
+          "AP-B06-02",
+          "AP-B06-03",
+          "AP-B06-04",
+          "AP-B06-05",
+          "AP-B06-06",
+          "AP-B06-07"
+        ]
+      },
+      "problema": {
+        "texto_literal": "6.1 Pérdida de identidad de la imagen urbana",
+        "celda_combinada": true,
+        "y_pdf": [
+          117.9,
+          521.0
+        ],
+        "cubre_acciones": [
+          "AP-B06-01",
+          "AP-B06-02",
+          "AP-B06-03",
+          "AP-B06-04",
+          "AP-B06-05",
+          "AP-B06-06",
+          "AP-B06-07"
+        ]
+      },
+      "objetivo": null,
+      "campos_nivel_bloque": [
+        {
+          "columna": "OBJETIVO",
+          "texto_literal": "Rescate de elementos urbanos con valor patrimonial",
+          "celda_combinada": true,
+          "y_pdf": [
+            117.9,
+            250.2
+          ],
+          "cubre_acciones": [
+            "AP-B06-01",
+            "AP-B06-02"
+          ]
+        },
+        {
+          "columna": "OBJETIVO",
+          "texto_literal": "Aprovechar nuevas edificaciones para recomponer la imagen urbana",
+          "celda_combinada": true,
+          "y_pdf": [
+            250.6,
+            359.0
+          ],
+          "cubre_acciones": [
+            "AP-B06-03",
+            "AP-B06-04"
+          ]
+        },
+        {
+          "columna": "OBJETIVO",
+          "texto_literal": "Armonizar la imagen urbana de los 6 distritos",
+          "celda_combinada": true,
+          "y_pdf": [
+            359.0,
+            521.0
+          ],
+          "cubre_acciones": [
+            "AP-B06-05",
+            "AP-B06-06",
+            "AP-B06-07"
+          ]
+        },
+        {
+          "columna": "POLITICAS",
+          "texto_literal": "Todos los paramentos verticales que sobresalgan de los edificios colindantes deberán tener la misma calidad de diseño que la fachada principal vertical.",
+          "celda_combinada": true,
+          "y_pdf": [
+            250.6,
+            359.0
+          ],
+          "cubre_acciones": [
+            "AP-B06-03",
+            "AP-B06-04"
+          ]
+        },
+        {
+          "columna": "POLITICAS",
+          "texto_literal": "Reforzar la imagen a través de hitos",
+          "celda_combinada": true,
+          "y_pdf": [
+            359.0,
+            476.0
+          ],
+          "cubre_acciones": [
+            "AP-B06-05",
+            "AP-B06-06"
+          ]
+        },
+        {
+          "columna": "METAS",
+          "texto_literal": "Conformar la colonia como un todo",
+          "celda_combinada": true,
+          "y_pdf": [
+            359.0,
+            521.0
+          ],
+          "cubre_acciones": [
+            "AP-B06-05",
+            "AP-B06-06",
+            "AP-B06-07"
+          ]
+        }
+      ],
+      "acciones": [
+        "AP-B06-01",
+        "AP-B06-02",
+        "AP-B06-03",
+        "AP-B06-04",
+        "AP-B06-05",
+        "AP-B06-06",
+        "AP-B06-07"
+      ]
+    },
+    {
+      "id_bloque": "B07",
+      "paginas_pdf": [
+        104
+      ],
+      "y_rango_pdf": [
+        117.5,
+        321.1
+      ],
+      "nota_estructura": "La p. 104 inicia directamente con la fila 7.1 sin marco superior (diseño de la fuente; sin filas omitidas).",
+      "estrategia": {
+        "texto_literal": "ESTRATEGIA FISICO NATURAL",
+        "orientacion": "texto vertical almacenado con dir=(0,-1), lectura de abajo hacia arriba (p. 104)",
+        "y_pdf": [
+          182.1,
+          254.0
+        ],
+        "nota": "Sin tilde ni guion en la etiqueta vertical de la fuente; el programa sí usa «7. FISICO- NATURAL».",
+        "forma_normalizada": "Estrategia Físico Natural",
+        "seccion_ppcu_correspondiente": "3.2 Estrategia Físico Natural",
+        "estado_interpretacion": "confirmado_por_revision_humana"
+      },
+      "programa": {
+        "texto_literal": "7. FISICO-NATURAL",
+        "celda_combinada": true,
+        "y_pdf": [
+          117.5,
+          321.1
+        ],
+        "cubre_acciones": [
+          "AP-B07-01",
+          "AP-B07-02",
+          "AP-B07-03",
+          "AP-B07-04"
+        ]
+      },
+      "problema": null,
+      "objetivo": null,
+      "campos_nivel_bloque": [],
+      "acciones": [
+        "AP-B07-01",
+        "AP-B07-02",
+        "AP-B07-03",
+        "AP-B07-04"
+      ]
+    },
+    {
+      "id_bloque": "B08",
+      "paginas_pdf": [
+        104
+      ],
+      "y_rango_pdf": [
+        321.1,
+        353.8
+      ],
+      "estrategia": {
+        "texto_literal": "VIALIDAD Y TRANSPORTE",
+        "orientacion": "texto vertical almacenado con dir=(0,-1), lectura de abajo hacia arriba (p. 104)",
+        "y_pdf": [
+          356.1,
+          416.8
+        ],
+        "nota": "Etiqueta vertical compartida por los bloques B08 y B09 (programas 8 y 9). No cambiar por «Transporte y Vialidad».",
+        "forma_normalizada": "Vialidad y Transporte",
+        "seccion_ppcu_correspondiente": "3.5 Estructura Vial / 3.6 Transporte",
+        "estado_interpretacion": "confirmado_por_revision_humana"
+      },
+      "programa": {
+        "texto_literal": "8. TRANSPORTE",
+        "y_pdf": [
+          337.9,
+          349.2
+        ]
+      },
+      "problema": {
+        "texto_literal": "8.1 Exceso de automóviles",
+        "y_pdf": [
+          343.2,
+          349.2
+        ]
+      },
+      "objetivo": null,
+      "campos_nivel_bloque": [],
+      "acciones": [
+        "AP-B08-01"
+      ]
+    },
+    {
+      "id_bloque": "B09",
+      "paginas_pdf": [
+        104
+      ],
+      "y_rango_pdf": [
+        354.1,
+        453.9
+      ],
+      "estrategia": {
+        "texto_literal": "VIALIDAD Y TRANSPORTE",
+        "orientacion": "texto vertical compartido con B08 (misma etiqueta, y 356.1-416.8)",
+        "forma_normalizada": "Vialidad y Transporte",
+        "seccion_ppcu_correspondiente": "3.5 Estructura Vial / 3.6 Transporte",
+        "estado_interpretacion": "confirmado_por_revision_humana"
+      },
+      "programa": {
+        "texto_literal": "9. VIALIDAD",
+        "y_pdf": [
+          447.4,
+          453.5
+        ]
+      },
+      "problema": {
+        "texto_literal": "9.1 Paradero de autobuses, nodo vial conflictivo y ambulantes asociados al flujo peatonal y de transporte que invaden el espacio público y degradan el entorno en el metro Chilpancingo",
+        "y_pdf": [
+          376.2,
+          447.4
+        ]
+      },
+      "objetivo": null,
+      "campos_nivel_bloque": [],
+      "acciones": [
+        "AP-B09-01"
+      ]
+    },
+    {
+      "id_bloque": "B10",
+      "paginas_pdf": [
+        104
+      ],
+      "y_rango_pdf": [
+        453.9,
+        518.8
+      ],
+      "estrategia": {
+        "texto_literal": "INFRAESTRUCTURA",
+        "orientacion": "texto vertical almacenado con dir=(0,-1), lectura de abajo hacia arriba (p. 104)",
+        "y_pdf": [
+          460.5,
+          509.8
+        ],
+        "forma_normalizada": "Infraestructura",
+        "seccion_ppcu_correspondiente": "3.8 Infraestructura",
+        "estado_interpretacion": "confirmado_por_revision_humana"
+      },
+      "programa": {
+        "texto_literal": "10. RED HIDRAULICA Y SANITARIA",
+        "y_pdf": [
+          453.9,
+          518.8
+        ],
+        "nota": "Sin tilde en la fuente; se conserva literal."
+      },
+      "problema": null,
+      "objetivo": null,
+      "campos_nivel_bloque": [],
+      "acciones": [
+        "AP-B10-01",
+        "AP-B10-02"
+      ]
+    }
+  ],
+  "acciones": [
+    {
+      "id_accion": "AP-B01-01",
+      "id_bloque": "B01",
+      "orden_global": 1,
+      "pagina_pdf": 101,
+      "y_rango_pdf": [
+        147.0,
+        174.5
+      ],
+      "estado_revision": "por_validar",
+      "observaciones": [
+        "Revision humana (PR-01, resuelto): la fila es una accion general, registrada como objetivo general del Programa de Desarrollo (clasificacion_semantica). Celda Accion vacia conservada; Responsable con diagonal (no aplica)."
+      ],
+      "numeral_problema": "1.1",
+      "politicas": {
+        "texto_literal": "Mayor oferta de vivienda"
+      },
+      "metas": {
+        "texto_literal": "Alcanzar la densidad urbana del proyecto original. (150 hab./ha.)"
+      },
+      "responsable": {
+        "tipo": "no_aplica_diagonal",
+        "nota": "Diagonal (X) en la celda Responsab. (y 148.2-173.8, x 238.5-258.8) = no aplica."
+      },
+      "accion": {
+        "tipo": "celda_vacia",
+        "nota": "Celda sin texto y sin diagonal en la fuente (rótulo de columna exceptuado)."
+      },
+      "plazo": {
+        "texto_literal": "I",
+        "y_pdf": 170.0
+      },
+      "ubicacion": {
+        "texto_literal": "Colonia Hipódromo Todos los distritos"
+      },
+      "accion_relacionada": {
+        "texto_literal": "Establecer un número de niveles e intensidad de construcción que haga económicamente factible la inversión para vivienda media y residencial. Legislación."
+      },
+      "cuanto": {
+        "texto_literal": "Tener 16,600 hab. en el año 2018."
+      },
+      "contenido_accion_relacionada": true,
+      "celda_accion_vacia": true,
+      "clasificacion_semantica": {
+        "valor": "objetivo_general_programa",
+        "fuente": "revision_humana",
+        "ref": "PR-01",
+        "nota": "Clasificacion semantica separada de la transcripcion literal: la fila se registra como objetivo general del Programa de Desarrollo; la celda Accion permanece vacia y no se crea una accion prioritaria ficticia."
+      }
+    },
+    {
+      "id_accion": "AP-B01-02",
+      "id_bloque": "B01",
+      "orden_global": 2,
+      "pagina_pdf": 101,
+      "y_rango_pdf": [
+        174.5,
+        206.8
+      ],
+      "estado_revision": "por_validar",
+      "observaciones": [],
+      "numeral_problema": "1.1",
+      "politicas": {
+        "texto_literal": "Hacer más rentable la inversión en vivienda",
+        "nota": "Revision humana (PR-02): politica independiente; no continúa en la celda de la fila siguiente.",
+        "asociacion_revision_humana": {
+          "ref": "PR-02",
+          "meta_asociada": "Incrementar el número de viviendas a 5,300 en el año 2018 y un promedio de 3.13 hab. por vivienda"
+        }
+      },
+      "metas": {
+        "texto_literal": "Incrementar el número de viviendas a 5,300 en el año 2018 y un promedio de 3.13 hab. por vivienda"
+      },
+      "responsable": {
+        "texto_literal": "Gobierno del D.F. Iniciativa privada"
+      },
+      "accion": {
+        "texto_literal": "Cambios en alturas permitidas, uso de suelo y densidad. Hasta 6 niv. en distritos V,VI ; hasta 8 niv. distritos I,II,III"
+      },
+      "plazo": {
+        "texto_literal": "L"
+      },
+      "ubicacion": {
+        "texto_literal": "Colonia Hipódromo Todos los distritos"
+      },
+      "accion_relacionada": {
+        "texto_literal": "Determinar las condiciones para que la vivienda pueda competir económicamente con otros usos del suelo."
+      },
+      "cuanto": {
+        "texto_literal": "Construcción de 950 viviendas nuevas. Promedio aprox.: 6 edificios por año"
+      },
+      "contenido_accion_relacionada": true
+    },
+    {
+      "id_accion": "AP-B01-03",
+      "id_bloque": "B01",
+      "orden_global": 3,
+      "pagina_pdf": 101,
+      "y_rango_pdf": [
+        206.8,
+        242.8
+      ],
+      "estado_revision": "por_validar",
+      "observaciones": [],
+      "numeral_problema": "1.1",
+      "politicas": {
+        "texto_literal": "Estimular la construcción de edificios de vivienda para renta y venta que sea accesible a un estrato más",
+        "nota": "Revision humana (PR-02): politica independiente. La palabra «bajo» falta en la transcripcion de la fuente segun la revision humana y NO se presenta como texto literalmente visible.",
+        "interpretacion_revision_humana": {
+          "ref": "PR-02",
+          "texto": "Estimular la construcción de edificios de vivienda para renta y venta que sea accesible a un estrato más bajo"
+        },
+        "asociacion_revision_humana": {
+          "ref": "PR-02",
+          "meta_asociada": "Impulsar inversión privada en la colonia"
+        }
+      },
+      "metas": {
+        "texto_literal": "Impulsar inversión privada en la colonia"
+      },
+      "responsable": {
+        "texto_literal": "Gobierno del D.F. Iniciativa privada"
+      },
+      "accion": {
+        "texto_literal": "Hacer más competitiva la inversión en vivienda en relación con otros usos"
+      },
+      "plazo": {
+        "texto_literal": "L"
+      },
+      "ubicacion": {
+        "texto_literal": "Colonia Hipódromo Todos los distritos"
+      },
+      "accion_relacionada": {
+        "texto_literal": "Incentivos fiscales específicos para ciertos lotes"
+      },
+      "cuanto": {
+        "tipo": "no_aplica_diagonal",
+        "nota": "Diagonal (X) en la celda Cuanto (y 206.8-242.8, x 417.8-450.8) = no aplica."
+      },
+      "contenido_accion_relacionada": true
+    },
+    {
+      "id_accion": "AP-B01-04",
+      "id_bloque": "B01",
+      "orden_global": 4,
+      "pagina_pdf": 101,
+      "y_rango_pdf": [
+        243.1,
+        270.1
+      ],
+      "estado_revision": "por_validar",
+      "observaciones": [],
+      "numeral_problema": "1.1",
+      "politicas": {
+        "texto_literal": "Atraer población joven a la colonia"
+      },
+      "metas": {
+        "texto_literal": "Recuperar el equilibrio entre los estratos por edades de población."
+      },
+      "responsable": {
+        "texto_literal": "Gobierno del D.F. Iniciativa privada"
+      },
+      "accion": {
+        "texto_literal": "Construcción de departamentos de 90 m2 mínimo, adecuados para familias en crecimiento."
+      },
+      "plazo": {
+        "texto_literal": "M"
+      },
+      "ubicacion": {
+        "texto_literal": "Todos los distritos excepto el IV"
+      },
+      "accion_relacionada": {
+        "texto_literal": "Modificar la normatividad existente que limita a 4 niveles. Considerar las casas deterioradas sin valor arquitectónico como reserva territorial."
+      },
+      "cuanto": {
+        "texto_literal": "El 90% de vivienda nueva pueda ser ocupada por población joven"
+      },
+      "contenido_accion_relacionada": true
+    },
+    {
+      "id_accion": "AP-B02-01",
+      "id_bloque": "B02",
+      "orden_global": 5,
+      "pagina_pdf": 101,
+      "y_rango_pdf": [
+        270.1,
+        304.2
+      ],
+      "estado_revision": "por_validar",
+      "observaciones": [],
+      "numeral_problema": "2.1",
+      "objetivo": {
+        "texto_literal": "Hacer compatibles los usos"
+      },
+      "politicas": {
+        "texto_literal": "Regular la localización de los giros distintos a vivienda"
+      },
+      "metas": {
+        "texto_literal": "Lograr una zona predominantemente habitacional con servicios complementarios"
+      },
+      "responsable": {
+        "texto_literal": "Gobierno del D.F. S.E.D.U.V.I. Inversionistas"
+      },
+      "accion": {
+        "texto_literal": "Normar por ruidos, olores, estacionamiento y uso del espacio público"
+      },
+      "plazo": {
+        "texto_literal": "I"
+      },
+      "ubicacion": {
+        "texto_literal": "Colonia Hipódromo Todos los distritos"
+      },
+      "accion_relacionada": {
+        "texto_literal": "Normar usos por vialidad y por distritos. Convenios de concertación para giros existentes."
+      },
+      "cuanto": {
+        "texto_literal": "Todos los que están dados de alta"
+      },
+      "contenido_accion_relacionada": true
+    },
+    {
+      "id_accion": "AP-B02-02",
+      "id_bloque": "B02",
+      "orden_global": 6,
+      "pagina_pdf": 101,
+      "y_rango_pdf": [
+        304.2,
+        347.0
+      ],
+      "estado_revision": "por_validar",
+      "observaciones": [],
+      "numeral_problema": "2.1",
+      "objetivo": {
+        "texto_literal": "Recuperar predios para habitación ocupada informalmente por restaurantes y comercios"
+      },
+      "politicas": {
+        "texto_literal": "Ordenar el uso del suelo desalentando cambios de habitacional a otro tipo."
+      },
+      "metas": {
+        "texto_literal": "Lograr un equilibrio entre los distintos usos del suelo."
+      },
+      "responsable": {
+        "texto_literal": "Delegación Cuauhtémoc"
+      },
+      "accion": {
+        "texto_literal": "No autorizar nuevas licencias para cambios de uso de suelo"
+      },
+      "plazo": {
+        "texto_literal": "I"
+      },
+      "ubicacion": {
+        "texto_literal": "Todos los distritos excepto el III"
+      },
+      "accion_relacionada": {
+        "texto_literal": "Normas de ordenación para nuevas obras o actividades en materia de ruidos, olores, estacionamientos y uso del espacio público. Programa de inspección y vigilancia a cargo de las autoridades delegacionales y con la participación de vecinos."
+      },
+      "cuanto": {
+        "tipo": "celda_vacia",
+        "nota": "Celda Cuanto sin texto ni diagonal en la fuente (banda y 304.2-347.0)."
+      },
+      "contenido_accion_relacionada": true
+    },
+    {
+      "id_accion": "AP-B02-03",
+      "id_bloque": "B02",
+      "orden_global": 7,
+      "pagina_pdf": 101,
+      "y_rango_pdf": [
+        347.4,
+        395.8
+      ],
+      "estado_revision": "por_validar",
+      "observaciones": [],
+      "numeral_problema": "2.1",
+      "objetivo": {
+        "texto_literal": "Conservar el uso habitacional"
+      },
+      "politicas": {
+        "texto_literal": "Promover que los casas catalogadas y no catalogadas permanezcan con el uso habitacional",
+        "nota": "Se conserva la concordancia «los casas» tal como aparece en la fuente."
+      },
+      "metas": {
+        "texto_literal": "Desalentar cambios del uso habitacional a otros usos."
+      },
+      "responsable": {
+        "texto_literal": "Delegación Cuauhtémoc Direcc. de sitios patrimoniales"
+      },
+      "accion": {
+        "texto_literal": "Otorgar iIniciativa privadancentivos fiscales",
+        "nota": "Superposición de texto en la fuente: «Iniciativa privada» aparece impreso sobre «incentivos»; lectura probable «Otorgar incentivos fiscales» (interpretación pendiente, no sustituye al literal)."
+      },
+      "plazo": {
+        "texto_literal": "C"
+      },
+      "ubicacion": {
+        "texto_literal": "Todos los distritos, especialmente el V"
+      },
+      "accion_relacionada": {
+        "texto_literal": "Exención de impuestos por 5 años para casas catalogadas Exención de pagos de licencia por remodelaciones Exención de pago de traslado de dominio si va a ser habitacional"
+      },
+      "cuanto": {
+        "texto_literal": "432 edificios catalogados que pretenden conservarse con uso habitacional (conservandolas o con obra nueva)."
+      },
+      "contenido_accion_relacionada": true
+    },
+    {
+      "id_accion": "AP-B02-04",
+      "id_bloque": "B02",
+      "orden_global": 8,
+      "pagina_pdf": 101,
+      "y_rango_pdf": [
+        395.8,
+        457.5
+      ],
+      "estado_revision": "por_validar",
+      "observaciones": [],
+      "numeral_problema": "2.1",
+      "objetivo": {
+        "texto_literal": "Recuperar edificaciones para habitación ocupada informalmente por oficinas"
+      },
+      "politicas": {
+        "texto_literal": "Promover la ocupación de edificios de oficinas en desuso por oficinas que ocupan informalmente inmuebles de vivienda"
+      },
+      "metas": {
+        "texto_literal": "Reubicar las oficinas que se encuentran en distritos que son habitacionales principalmente a oficinas vacantes en el Distrito III."
+      },
+      "responsable": {
+        "texto_literal": "S.E.D.U.V.I. Delegación Cuauhtémoc Inversionistas privados"
+      },
+      "accion": {
+        "texto_literal": "Verificación de usos Promoción de edificios vacantes"
+      },
+      "plazo": {
+        "texto_literal": "C"
+      },
+      "ubicacion": {
+        "texto_literal": "Todos los distritos"
+      },
+      "accion_relacionada": {
+        "texto_literal": "Proporcionar estacionamiento en sector III. Ofrecer alternativas de transporte en el sector III. Sanciones en cambios de habitacional a otros usos diferentes a habitacional."
+      },
+      "cuanto": {
+        "texto_literal": "Todas las oficinas que ocupan informalmente edificaciones con uso habitacional."
+      },
+      "contenido_accion_relacionada": true
+    },
+    {
+      "id_accion": "AP-B03-01",
+      "id_bloque": "B03",
+      "orden_global": 9,
+      "pagina_pdf": 102,
+      "y_rango_pdf": [
+        117.9,
+        149.0
+      ],
+      "estado_revision": "por_validar",
+      "observaciones": [
+        "Fila 3.1: texts de la banda compartida con 4.1 separados por posición y contenido; sin línea divisoria en la fuente (pendiente de validación final)."
+      ],
+      "numeral_problema": "3.1",
+      "objetivo": {
+        "texto_literal": "Posibilidad de ofrecer el servicio educativo cuando se requiera",
+        "y_pdf": [
+          122.7,
+          149.0
+        ]
+      },
+      "politicas": {
+        "texto_literal": "Rehabilitar y modernizar el equipamiento",
+        "y_pdf": [
+          138.5,
+          149.0
+        ]
+      },
+      "metas": {
+        "texto_literal": "Atender el retorno de la población joven",
+        "y_pdf": [
+          143.7,
+          149.0
+        ]
+      },
+      "responsable": {
+        "texto_literal": "Iniciativa privada Secretaría de Educación Pública",
+        "y_pdf": [
+          122.7,
+          149.0
+        ]
+      },
+      "accion": {
+        "texto_literal": "Rehabilitar las instalaciones existentes. Promover la reutilización de casas catalogadas como instalaciones para la educación elemental.",
+        "y_pdf": [
+          122.7,
+          149.0
+        ]
+      },
+      "plazo": {
+        "texto_literal": "M/L",
+        "y_pdf": 149.0,
+        "nota": "La cadena «M/L C» de la extracción corresponde a dos plazos independientes: «M/L» (esta fila, y 149) y «C» (fila 4.1, y 230). Confirmado por revisión humana (R-1a)."
+      },
+      "ubicacion": {
+        "texto_literal": "Instalaciones existentes Todos los distritos",
+        "y_pdf": [
+          133.2,
+          149.0
+        ]
+      },
+      "accion_relacionada": {
+        "texto_literal": "Facilidad en la obtencion de licencias para cambios de uso. Exención de pagos de impuestos.",
+        "y_pdf": [
+          138.5,
+          149.0
+        ],
+        "nota": "Revision humana (PR-04): corte de la banda 3.1/4.1 confirmado. Errata literal «obtencion» conservada (la capa de texto decia «obtención»)."
+      },
+      "cuanto": {
+        "texto_literal": "existentes (revisar su capacidad actual). Estimar la población de niños esperada para el 2018",
+        "y_pdf": [
+          117.5,
+          149.0
+        ],
+        "nota": "Inicia en minúscula; posible continuación de la frase de la celda Acción."
+      },
+      "contenido_accion_relacionada": true
+    },
+    {
+      "id_accion": "AP-B04-01",
+      "id_bloque": "B04",
+      "orden_global": 10,
+      "pagina_pdf": 102,
+      "y_rango_pdf": [
+        193.2,
+        231.5
+      ],
+      "estado_revision": "por_validar",
+      "observaciones": [
+        "Ubicación asignada provisionalmente a 4.1 (no duplicar en 3.1). Pendiente de validación final.",
+        "Frase de Acción relacionada continuada en la celda de 4.2 (desbordamiento de la fuente)."
+      ],
+      "numeral_problema": "4.1",
+      "objetivo": {
+        "texto_literal": "Proveer estacionamiento público suficiente",
+        "y_pdf": [
+          214.2,
+          230.0
+        ]
+      },
+      "politicas": {
+        "texto_literal": "Permitir la construcción de edificios para estacionamientos en vacantes urbanas con más de 1200 m2.",
+        "y_pdf": [
+          193.2,
+          230.0
+        ],
+        "nota": "Revision humana (PR-09): politica confirmada por lectura visual: «Permitir la construcción de edificios para estacionamientos en vacantes urbanas con más de 1200 m2.»"
+      },
+      "metas": {
+        "texto_literal": "Incrementar la oferta de estacionamiento destinado a servicios esa e ta e uso",
+        "y_pdf": [
+          219.5,
+          231.5
+        ],
+        "nota": "La cola «esa e ta e uso» es microtexto (≈4.2 pt) fragmentado en la capa, y 231.5; se conserva literal (anomalía AF-04)."
+      },
+      "responsable": {
+        "texto_literal": "S.E.T.R.A.V.I. Restauranteros y oficinas. Sector privado.",
+        "y_pdf": [
+          198.5,
+          230.0
+        ]
+      },
+      "accion": {
+        "texto_literal": "Estacionamientos de autoservicio con opción de acomodadores",
+        "y_pdf": [
+          219.5,
+          230.0
+        ]
+      },
+      "plazo": {
+        "texto_literal": "C",
+        "y_pdf": 230.0,
+        "nota": "Segundo plazo de la cadena «M/L C»; asignado a 4.1 por revisión humana (R-1a)."
+      },
+      "ubicacion": {
+        "texto_literal": "Dos lotes baldíos en la esq. de Quintana Roo e Insurgentes, 1 lote en Michoacán #66, 2 niv. Uno subterráneo bajo las canchas del Junior Club.",
+        "y_pdf": [
+          162.5,
+          230.0
+        ],
+        "nota": "Asignacion CONFIRMADA por revision humana (PR-05): la ubicación «Dos lotes baldíos...» corresponde a 4.1. Marca provisional retirada. Texto conservado literalmente, sin normalizar abreviaturas."
+      },
+      "accion_relacionada": {
+        "texto_literal": "Proponer lotes baldíos para edificios de estacionamientos. Zonificación: que favorezca la existencia de ese uso del suelo. Normas de ordenación que disminuyan o eliminen restricciones urbanísticas para el desarrrollo de este tipo de usos. Convenio de concertación para operación eficiente de estacionamientos existentes. Programa de verificación de cumplimiento de la Ley para el Funcionamiento de Establecimientos Mercantiles, en materia de ocupación de banquetas a cargo de la",
+        "nota": "Revision humana (PR-04): corte confirmado. Erratas literales «ese uso» y «desarrrollo» conservadas. Final truncado «a cargo de la»: no se completa la oracion. La linea de microtexto y 231.5 (AF-04) corresponde a la Accion relacionada de 4.2."
+      },
+      "cuanto": {
+        "texto_literal": "Incrementar la oferta de estacionam. para restaurantes con 1060 cajones",
+        "y_pdf": [
+          209.0,
+          230.0
+        ]
+      },
+      "contenido_accion_relacionada": true
+    },
+    {
+      "id_accion": "AP-B04-02",
+      "id_bloque": "B04",
+      "orden_global": 11,
+      "pagina_pdf": 102,
+      "y_rango_pdf": [
+        235.2,
+        267.5
+      ],
+      "estado_revision": "por_validar",
+      "observaciones": [],
+      "numeral_problema": "4.2",
+      "problema": {
+        "texto_literal": "4.2 Apropiación de la vía pública",
+        "nota": "Capa: «4.2 Apropia-ción»; guion de corte reunido."
+      },
+      "objetivo": {
+        "texto_literal": "Evitar estacionamiento en vía pública, evitar apropiación de vía pública"
+      },
+      "politicas": {
+        "texto_literal": "Instalar parquímetros por distritos o zonas.",
+        "nota": "Revision humana (PR-09): la politica es «Instalar parquímetros por distritos o zonas.»; la cola de microtexto «ace a pas» (AF-04, y 264.5) no forma parte de la politica y queda documentada en la anomalia."
+      },
+      "metas": {
+        "texto_literal": "prolongado y desordenado de la vía pública. Evitar estacionamiento en doble fila sobre las vialidades",
+        "nota": "Inicia en minúscula; la frase inicial parece continuar la del objetivo («Evitar estacionamiento [prolongado y desordenado] de la vía pública»). Se conserva literal."
+      },
+      "responsable": {
+        "texto_literal": "S.E.T.R.A.V.I."
+      },
+      "accion": {
+        "texto_literal": "Que los parquímetros sean de un tiempo max. de 3 hrs. Sanciones con multas. Calcomanías de exención para residentes."
+      },
+      "plazo": {
+        "texto_literal": "C"
+      },
+      "ubicacion": {
+        "texto_literal": "Distritos I,II,III"
+      },
+      "accion_relacionada": {
+        "texto_literal": "Norma de ordenación que establezca la operación y funcionamiento de parquímetros. Creación de un fondo con los recursos provenientes de los parquímetros para obras en beneficio de la colonia.",
+        "nota": "Revision humana (PR-04/PR-09): la frase inicial «Norma de ordenación que» corresponde a la linea de microtexto (AF-04, y 231.5) leida visualmente; la transcripcion previa iniciaba en «establezca...»."
+      },
+      "cuanto": {
+        "texto_literal": "1560 parquímetros"
+      },
+      "contenido_accion_relacionada": true
+    },
+    {
+      "id_accion": "AP-B04-03",
+      "id_bloque": "B04",
+      "orden_global": 12,
+      "pagina_pdf": 102,
+      "y_rango_pdf": [
+        267.9,
+        300.5
+      ],
+      "estado_revision": "por_validar",
+      "observaciones": [],
+      "numeral_problema": "4.3",
+      "problema": {
+        "texto_literal": "4.3 Los discapacitados no pueden movilizarse dentro de la colonia"
+      },
+      "objetivo": {
+        "texto_literal": "Accesibilidad en banquetas y camellones"
+      },
+      "politicas": {
+        "texto_literal": "Hacer rampas en todas las banquetas de la colonia. Empezar por las cercanas a parques y",
+        "nota": "Revision humana (PR-09): lectura visual de la celda (el inicio «Hacer rampas» no figuraba en la capa de texto). Termina truncada en «parques y»: ultima palabra truncada en la fuente, no se completa."
+      },
+      "metas": {
+        "texto_literal": "Hacer accesibles para discapacitados banquetas y camellones"
+      },
+      "responsable": {
+        "texto_literal": "Delegación."
+      },
+      "accion": {
+        "texto_literal": "Construcción de rampas, reparación y nivelación de banquetas."
+      },
+      "plazo": {
+        "texto_literal": "C"
+      },
+      "ubicacion": {
+        "texto_literal": "Todos los Distritos"
+      },
+      "accion_relacionada": {
+        "texto_literal": "Aplicar las disposiciones del Programa Parcial en materia de ordenamiento territorial."
+      },
+      "cuanto": {
+        "tipo": "no_aplica_diagonal",
+        "nota": "Diagonal (X) en la celda Cuanto (y 268.2-300.5, x 417.8-450.8) = no aplica."
+      },
+      "contenido_accion_relacionada": true
+    },
+    {
+      "id_accion": "AP-B05-01",
+      "id_bloque": "B05",
+      "orden_global": 13,
+      "pagina_pdf": 102,
+      "y_rango_pdf": [
+        300.9,
+        350.0
+      ],
+      "estado_revision": "por_validar",
+      "observaciones": [],
+      "numeral_problema": "5.1",
+      "politicas": {
+        "texto_literal": "Permitir modificaciones o sustitución controlada de edificios que resulten inhabitables"
+      },
+      "metas": {
+        "texto_literal": "Incrementar el área edificable para vivienda"
+      },
+      "responsable": {
+        "texto_literal": "sitios patrimoniales y Monumentos. Subdelegación Roma-Condesa",
+        "nota": "Inicia en minúscula en la fuente; se conserva literal."
+      },
+      "accion": {
+        "texto_literal": "Sustitución de edificios sin valor artístico por edificios habitacionales de mayor calidad arquitectónica que vayan de acuerdo con los objetivos del nuevo programa parcial de desarrollo"
+      },
+      "plazo": {
+        "texto_literal": "M"
+      },
+      "ubicacion": {
+        "texto_literal": "Todos los distritos"
+      },
+      "accion_relacionada": {
+        "texto_literal": "Elaboración de un nuevo catálogo. Convenio de coordinación entre el Gobierno del D.F. y el INBA, con la finalidad de lograr un nuevo catálogo concertado real y definitivo."
+      },
+      "cuanto": {
+        "texto_literal": "432 catalogados por el INBA."
+      },
+      "campos_compartidos": {
+        "objetivo": "B05.campos_nivel_bloque[0] (fragmento 1 por posición, ver nota del bloque)"
+      },
+      "contenido_accion_relacionada": true
+    },
+    {
+      "id_accion": "AP-B05-02",
+      "id_bloque": "B05",
+      "orden_global": 14,
+      "pagina_pdf": 102,
+      "y_rango_pdf": [
+        350.4,
+        437.0
+      ],
+      "estado_revision": "por_validar",
+      "observaciones": [],
+      "numeral_problema": "5.1",
+      "politicas": {
+        "texto_literal": "Recatalogación de edificios del siglo XX por niveles de calidad e incidencia en el contexto urbano"
+      },
+      "metas": {
+        "texto_literal": "Contar con un catálogo razonado que permita una intervención en los edificios catalogados que garanticen su sana y productiva permanencia"
+      },
+      "responsable": {
+        "texto_literal": "Area de sitios patrimoniales Subdelegación Roma-Condesa"
+      },
+      "accion": {
+        "texto_literal": "Incentivos fiscales permanentes para edificios anteriores a 1950 catalogados por su valor arquitectónico relevante, siempre y cuando conserven el uso habitacional"
+      },
+      "plazo": {
+        "texto_literal": "C"
+      },
+      "ubicacion": {
+        "texto_literal": "Colonia Hipódromo Todos los distritos"
+      },
+      "accion_relacionada": {
+        "texto_literal": "Descuento (de 50%) sobre impuesto predial para casas habitadas por sus propietarios y/o casas o deptos. rentados para vivienda. Descuento (de 30%) sobre impuesto predial para casas y deptos. Ocupados por oficinas ubicados sobre vialidades permitidas y que cuenten con estacionamiento. Descuento del 50% sobre impuesto predial para rentas producidas por deptos. en edificios de uso mixto que hayan tenido esos usos desde que fueron construídos. Exención de pagos por derecho de licencia Espacios para patrocinadores en",
+        "nota": "La frase final continúa en la celda de Acción relacionada de 5.1-c («las mamparas que se colocan...»): desbordamiento de texto entre celdas en la fuente."
+      },
+      "cuanto": {
+        "texto_literal": "432 edificios catalogados para un nuevo catálogo"
+      },
+      "campos_compartidos": {
+        "objetivo": "B05.campos_nivel_bloque[0] (fragmento 1 «Revitalizar la zona de estudio», por posición)"
+      },
+      "contenido_accion_relacionada": true
+    },
+    {
+      "id_accion": "AP-B05-03",
+      "id_bloque": "B05",
+      "orden_global": 15,
+      "pagina_pdf": 102,
+      "y_rango_pdf": [
+        437.0,
+        522.5
+      ],
+      "estado_revision": "por_validar",
+      "observaciones": [],
+      "numeral_problema": "5.1",
+      "politicas": {
+        "texto_literal": "Restauración y adecuación a las necesidades actuales de edificios catalogados con valor artístico"
+      },
+      "responsable": {
+        "texto_literal": "Area de Sitios Patrimoniales y Monumentos Inversionistas privados"
+      },
+      "accion": {
+        "texto_literal": "Restauración de construcciones valiosas"
+      },
+      "plazo": {
+        "texto_literal": "M"
+      },
+      "ubicacion": {
+        "texto_literal": "Todos los distritos"
+      },
+      "accion_relacionada": {
+        "texto_literal": "las mamparas que se colocan en las fachadas de edificaciones en proceso de restauración con logotipo de patrocinadores para incentivar restauraciones Creación de fideicomisos para edificios cuyos propietarios no estén en condiciones económicas para aportar. Establecimiento de un polígono de actuación mediante el sistema de cooperación para la determinación concertada de derechos y obligaciones entre autoridades, propietarios e inversionistas para la realización de acciones de restauración.",
+        "nota": "Inicia en minúscula: continúa la frase de la Acción relacionada de 5.1-b."
+      },
+      "cuanto": {
+        "texto_literal": "Los edificios que se cataloguen como arquitectónicamente relevantes."
+      },
+      "campos_compartidos": {
+        "objetivo": "B05.campos_nivel_bloque[0] (fragmento 2 «Proteger edificios del siglo XX con valor artístico.», por posición)",
+        "metas": "B05.campos_nivel_bloque[1] (celda combinada 5.1-c/5.1-d)"
+      },
+      "contenido_accion_relacionada": true
+    },
+    {
+      "id_accion": "AP-B05-04",
+      "id_bloque": "B05",
+      "orden_global": 16,
+      "pagina_pdf": 102,
+      "y_rango_pdf": [
+        522.9,
+        564.0
+      ],
+      "estado_revision": "por_validar",
+      "observaciones": [],
+      "numeral_problema": "5.1",
+      "politicas": {
+        "texto_literal": "Posibilidad de tener otros usos, además de vivienda para casas con valor artístico."
+      },
+      "responsable": {
+        "texto_literal": "de Desarrollo Social, Direcc. de Asistencia Social, Area de Sitios",
+        "nota": "Truncamiento en la fuente CONFIRMADO por revision humana (PR-07, AF-07). El texto se conserva tal cual; no se completa el nombre del area ni de la institucion."
+      },
+      "accion": {
+        "texto_literal": "Otorgar licencias para otros usos: Educación elemental, Centros de información, galerías, Exhibiciones, Asistencia social, \"Alojamiento y Desayuno\" (Bed & Breakfast)."
+      },
+      "plazo": {
+        "texto_literal": "I"
+      },
+      "ubicacion": {
+        "texto_literal": "Todos los distritos"
+      },
+      "accion_relacionada": {
+        "texto_literal": "Programar y ejecutar las acciones contenidas en el apartado de estrategia de equipamiento del estudio."
+      },
+      "cuanto": {
+        "tipo": "no_aplica_diagonal",
+        "nota": "Diagonal (X) en la celda Cuanto (y 522.5-563.8, x 417.8-450.8) = no aplica."
+      },
+      "campos_compartidos": {
+        "metas": "B05.campos_nivel_bloque[1] (celda combinada 5.1-c/5.1-d)"
+      },
+      "contenido_accion_relacionada": true
+    },
+    {
+      "id_accion": "AP-B06-01",
+      "id_bloque": "B06",
+      "orden_global": 17,
+      "pagina_pdf": 103,
+      "y_rango_pdf": [
+        117.9,
+        185.8
+      ],
+      "estado_revision": "por_validar",
+      "observaciones": [],
+      "numeral_problema": "6.1",
+      "politicas": {
+        "texto_literal": "Nuevos elementos urbanos"
+      },
+      "metas": {
+        "texto_literal": "Unificar la imagen urbana de la colonia"
+      },
+      "responsable": {
+        "texto_literal": "Subdelegación Roma-Condesa Area de Sitios Patrimoniales y Monumentos Iniciativa privada"
+      },
+      "accion": {
+        "texto_literal": "Propuestas de nuevos elementos y su realización"
+      },
+      "plazo": {
+        "texto_literal": "C"
+      },
+      "ubicacion": {
+        "texto_literal": "Distritos V y VI."
+      },
+      "accion_relacionada": {
+        "texto_literal": "Monumento de Alfonso Reyes en el camellón, como remate de la Av. con el cruce de Nuevo León. Diseño de Areas verdes sobre Av. Benjamín Franklin."
+      },
+      "cuanto": {
+        "texto_literal": "3 acciones."
+      },
+      "campos_compartidos": {
+        "objetivo": "B06.campos_nivel_bloque[0] (celda combinada filas 1-2)"
+      },
+      "contenido_accion_relacionada": true
+    },
+    {
+      "id_accion": "AP-B06-02",
+      "id_bloque": "B06",
+      "orden_global": 18,
+      "pagina_pdf": 103,
+      "y_rango_pdf": [
+        186.1,
+        250.2
+      ],
+      "estado_revision": "por_validar",
+      "observaciones": [],
+      "numeral_problema": "6.1",
+      "politicas": {
+        "texto_literal": "Restaurar elementos de imagen urbana"
+      },
+      "metas": {
+        "texto_literal": "Mejorar la imagen urbana"
+      },
+      "responsable": {
+        "texto_literal": "Subdelegación Roma-Condesa Area de Sitios Patrimoniales y Monumentos Iniciativa privada"
+      },
+      "accion": {
+        "texto_literal": "Recabar información de las características originales de los elementos para su restauración. Mesas de trabajo con gente especializada. Elaboración de una guía de restauración o mantenimiento apegada al proyecto original."
+      },
+      "plazo": {
+        "texto_literal": "C"
+      },
+      "ubicacion": {
+        "texto_literal": "Distrito I y II: Las tres fuentes Av. Amsterdam Parque México"
+      },
+      "accion_relacionada": {
+        "texto_literal": "Restituir forma, color y acabados de las tres Fuentes, reponer bancas-farola de Av. Amsterdam (con un mayor apego al diseño original). Parque: restaurar foro, reubicar sanitarios públicos, suprimir sanitarios actuales, reponer reloj, sonido y restituir acabados de la torre-radio."
+      },
+      "cuanto": {
+        "texto_literal": "6 acciones. (restitución). 1 acción (obra nueva de sanitarios)."
+      },
+      "campos_compartidos": {
+        "objetivo": "B06.campos_nivel_bloque[0] (celda combinada filas 1-2)"
+      },
+      "contenido_accion_relacionada": true
+    },
+    {
+      "id_accion": "AP-B06-03",
+      "id_bloque": "B06",
+      "orden_global": 19,
+      "pagina_pdf": 103,
+      "y_rango_pdf": [
+        250.6,
+        282.5
+      ],
+      "estado_revision": "por_validar",
+      "observaciones": [],
+      "numeral_problema": "6.1",
+      "metas": {
+        "texto_literal": "Crear una nueva identidad armónica"
+      },
+      "responsable": {
+        "texto_literal": "Delegación Cuauhtémoc S.E.D.U.V.I. Inversionistas privados"
+      },
+      "accion": {
+        "texto_literal": "Colindancias que armonicen con su fachada principal. Establecer lineamientos y criterios básicos"
+      },
+      "plazo": {
+        "texto_literal": "I"
+      },
+      "ubicacion": {
+        "texto_literal": "Todos los distritos"
+      },
+      "accion_relacionada": {
+        "texto_literal": "Sujetarse a la normatividad del Programa Parcial de Desarrollo Urbano"
+      },
+      "cuanto": {
+        "texto_literal": "En todas las nuevas construcciones a partir de 1999"
+      },
+      "campos_compartidos": {
+        "objetivo": "B06.campos_nivel_bloque[1] (celda combinada filas 3-4)",
+        "politicas": "B06.campos_nivel_bloque[3] (celda combinada filas 3-4)"
+      },
+      "contenido_accion_relacionada": true
+    },
+    {
+      "id_accion": "AP-B06-04",
+      "id_bloque": "B06",
+      "orden_global": 20,
+      "pagina_pdf": 103,
+      "y_rango_pdf": [
+        282.9,
+        359.0
+      ],
+      "estado_revision": "por_validar",
+      "observaciones": [],
+      "numeral_problema": "6.1",
+      "metas": {
+        "texto_literal": "Establecer criterios para las nuevas edificaciones"
+      },
+      "responsable": {
+        "texto_literal": "Delegación Cuauhtémoc S.E.D.U.V.I. Inversionistas privados"
+      },
+      "accion": {
+        "texto_literal": "Crear herramientas o recursos para estudiar el impacto de las nuevas construcciones. Sujetarse a las modadlidades de aprobación establecidas en el P.P.D.U.",
+        "nota": "«modadlidades» es errata de la fuente; se conserva literal."
+      },
+      "plazo": {
+        "texto_literal": "I"
+      },
+      "ubicacion": {
+        "texto_literal": "Todos los distritos"
+      },
+      "accion_relacionada": {
+        "texto_literal": "Se sugiere: la elaboración de una maqueta contextual de la colonia, ubicarla en la Casa de la Cultura J.R.F. y su utilización para evaluar la presencia de proyectos nuevos con base en su volumetría. (Autoridades, vecinos y personal capacitado)."
+      },
+      "cuanto": {
+        "texto_literal": "En todas las nuevas construcciones a partir de 1999"
+      },
+      "campos_compartidos": {
+        "objetivo": "B06.campos_nivel_bloque[1] (celda combinada filas 3-4)",
+        "politicas": "B06.campos_nivel_bloque[3] (celda combinada filas 3-4)"
+      },
+      "contenido_accion_relacionada": true
+    },
+    {
+      "id_accion": "AP-B06-05",
+      "id_bloque": "B06",
+      "orden_global": 21,
+      "pagina_pdf": 103,
+      "y_rango_pdf": [
+        359.0,
+        416.8
+      ],
+      "estado_revision": "por_validar",
+      "observaciones": [],
+      "numeral_problema": "6.1",
+      "responsable": {
+        "texto_literal": "Iniciativa privada Gobierno del D.F. Deleg. Cuauhtémoc"
+      },
+      "accion": {
+        "texto_literal": "Reforzar edificios como hitos"
+      },
+      "plazo": {
+        "texto_literal": "M"
+      },
+      "ubicacion": {
+        "texto_literal": "Edificios: Lafayette, Michoacán, México, Jardín, Royalty, Sonora #140, Ozuluama #11."
+      },
+      "accion_relacionada": {
+        "texto_literal": "Se restaurarán los edificios de calidad arquitectónica sobresaliente que se encuentran en mal estado de conservación."
+      },
+      "cuanto": {
+        "texto_literal": "6 Edificios (prioridad 1)."
+      },
+      "campos_compartidos": {
+        "objetivo": "B06.campos_nivel_bloque[2] (celda combinada filas 5-7)",
+        "politicas": "B06.campos_nivel_bloque[4] (celda combinada filas 5-6)",
+        "metas": "B06.campos_nivel_bloque[5] (celda combinada filas 5-7)"
+      },
+      "contenido_accion_relacionada": true
+    },
+    {
+      "id_accion": "AP-B06-06",
+      "id_bloque": "B06",
+      "orden_global": 22,
+      "pagina_pdf": 103,
+      "y_rango_pdf": [
+        416.8,
+        476.0
+      ],
+      "estado_revision": "por_validar",
+      "observaciones": [],
+      "numeral_problema": "6.1",
+      "responsable": {
+        "texto_literal": "Iniciativa privada Gobierno del D.F. Deleg. Cuauhtémoc"
+      },
+      "accion": {
+        "texto_literal": "Creación de nuevos hitos"
+      },
+      "plazo": {
+        "texto_literal": "M"
+      },
+      "ubicacion": {
+        "texto_literal": "Alfonso Reyes y N.León, N. León y B.Calif., Mexicali con Aguascalientes"
+      },
+      "accion_relacionada": {
+        "texto_literal": "En cruces de vialidades que resultan confusos"
+      },
+      "cuanto": {
+        "texto_literal": "3 proyectos"
+      },
+      "campos_compartidos": {
+        "objetivo": "B06.campos_nivel_bloque[2] (celda combinada filas 5-7)",
+        "politicas": "B06.campos_nivel_bloque[4] (celda combinada filas 5-6)",
+        "metas": "B06.campos_nivel_bloque[5] (celda combinada filas 5-7)"
+      },
+      "contenido_accion_relacionada": true
+    },
+    {
+      "id_accion": "AP-B06-07",
+      "id_bloque": "B06",
+      "orden_global": 23,
+      "pagina_pdf": 103,
+      "y_rango_pdf": [
+        476.4,
+        521.0
+      ],
+      "estado_revision": "por_validar",
+      "observaciones": [],
+      "numeral_problema": "6.1",
+      "politicas": {
+        "texto_literal": "Arborizar"
+      },
+      "responsable": {
+        "texto_literal": "Iniciativa privada Gobierno del D.F. Deleg. Cuauhtémoc"
+      },
+      "accion": {
+        "texto_literal": "Plantar con la cooperación de los vecinos bajo supervisión especializada"
+      },
+      "plazo": {
+        "texto_literal": "I"
+      },
+      "ubicacion": {
+        "texto_literal": "Av. Nuevo León, Alfonso Reyes, Av. Insurgentes"
+      },
+      "accion_relacionada": {
+        "texto_literal": "Av. Insurgentes: plantar setos que impidan el descenso desordenado del pasaje del ascenso y del transporte público. Alfonso Reyes: Plantar árboles que tengan flor a lo largo del camellón."
+      },
+      "cuanto": {
+        "tipo": "no_aplica_diagonal",
+        "nota": "Diagonal (X) en la celda Cuanto (y 476.0-521.0, x 417.8-450.8) = no aplica."
+      },
+      "campos_compartidos": {
+        "objetivo": "B06.campos_nivel_bloque[2] (celda combinada filas 5-7)",
+        "metas": "B06.campos_nivel_bloque[5] (celda combinada filas 5-7)"
+      },
+      "contenido_accion_relacionada": true
+    },
+    {
+      "id_accion": "AP-B07-01",
+      "id_bloque": "B07",
+      "orden_global": 24,
+      "pagina_pdf": 104,
+      "y_rango_pdf": [
+        117.5,
+        155.0
+      ],
+      "estado_revision": "por_validar",
+      "observaciones": [],
+      "numeral_problema": "7.1",
+      "problema": {
+        "texto_literal": "7.1 Carencia de vegetación"
+      },
+      "objetivo": {
+        "texto_literal": "Renovar áreas verdes"
+      },
+      "politicas": {
+        "texto_literal": "Reforestar"
+      },
+      "metas": {
+        "texto_literal": "Regeneración de la vegetación en el espacio público"
+      },
+      "responsable": {
+        "texto_literal": "Delegación Cuauhtémoc Participación ciudadana"
+      },
+      "accion": {
+        "texto_literal": "Plantar árboles con la participación de los colonos proporcionados por la Iniciativa Privada y/o Delegación"
+      },
+      "plazo": {
+        "texto_literal": "I"
+      },
+      "ubicacion": {
+        "texto_literal": "Camellones y banquetas de los 6 distritos. Av. Insurgentes"
+      },
+      "accion_relacionada": {
+        "texto_literal": "Forestación intensa de Av. Insurgentes."
+      },
+      "cuanto": {
+        "tipo": "no_aplica_diagonal",
+        "nota": "Diagonal (X) en la celda Cuanto (y 117.5-155.0, x 417.8-450.8) = no aplica."
+      },
+      "contenido_accion_relacionada": true
+    },
+    {
+      "id_accion": "AP-B07-02",
+      "id_bloque": "B07",
+      "orden_global": 25,
+      "pagina_pdf": 104,
+      "y_rango_pdf": [
+        155.0,
+        215.0
+      ],
+      "estado_revision": "por_validar",
+      "observaciones": [],
+      "numeral_problema": "7.2",
+      "problema": {
+        "texto_literal": "7.2 Falta de mantenimiento y proliferación desordenada de la vegetación"
+      },
+      "objetivo": {
+        "texto_literal": "Programas de mantenimiento profesional de las áreas verdes incluyendo las podas arbóreas y arbustivas. Ordenamiento de la vegetación,",
+        "nota": "Termina en coma: frase aparentemente sin continuación visible en la celda. Se conserva literal."
+      },
+      "politicas": {
+        "texto_literal": "Estudio detallado por Arquitectos del paisaje. Coordinación y supervisión del mantenimiento."
+      },
+      "metas": {
+        "texto_literal": "Adecuación de la paleta vegetal a las condiciones físicas de la zona."
+      },
+      "responsable": {
+        "texto_literal": "Amigos de los Parque México y España Delegación Cuauhtémoc"
+      },
+      "accion": {
+        "texto_literal": "Ordenamiento de la vegetación en cuanto al espacio vital requerido por cada especie y poda profiláctica. Mantenimiento."
+      },
+      "plazo": {
+        "texto_literal": "I"
+      },
+      "ubicacion": {
+        "texto_literal": "Parque México, Av. Insurgentes, camellones y banquetas de los 6 sectores."
+      },
+      "accion_relacionada": {
+        "texto_literal": "Rehabilitación del Parque México. Rehabilitación de jardinería en camellones y banquetas."
+      },
+      "cuanto": {
+        "tipo": "no_aplica_diagonal",
+        "nota": "Diagonal (X) en la celda Cuanto (y 155.0-215.0, x 417.8-450.8) = no aplica."
+      },
+      "contenido_accion_relacionada": true
+    },
+    {
+      "id_accion": "AP-B07-03",
+      "id_bloque": "B07",
+      "orden_global": 26,
+      "pagina_pdf": 104,
+      "y_rango_pdf": [
+        215.4,
+        278.0
+      ],
+      "estado_revision": "por_validar",
+      "observaciones": [],
+      "numeral_problema": "7.3",
+      "problema": {
+        "texto_literal": "7.3 Seccionamiento del sistema de lagos y falta de mantenimiento",
+        "nota": "Capa: «7.3 Secciona- miento»; guion de corte reunido."
+      },
+      "objetivo": {
+        "texto_literal": "Saneamiento de lagos. Reconstrucción del sistema de lagos."
+      },
+      "politicas": {
+        "texto_literal": "Análisis de distintas alternativas para la operación y mantenimiento de los lagos"
+      },
+      "metas": {
+        "texto_literal": "Recuperar el sistema original y dotarlo del equipo de recirculación."
+      },
+      "responsable": {
+        "texto_literal": "Amigos de los Parque México y España Subdelegación Roma-Condesa D.G.C.O.H."
+      },
+      "accion": {
+        "texto_literal": "Selección de alternativa que reuna mejores características en cuanto a costo de inversión y operación y que logre los objetivos deseados.",
+        "nota": "«reuna» se conserva como en la fuente."
+      },
+      "plazo": {
+        "texto_literal": "I"
+      },
+      "ubicacion": {
+        "texto_literal": "Parque México"
+      },
+      "accion_relacionada": {
+        "texto_literal": "Restaurar el sist. original de los lagos, rediseñar el borde del lago de los patos, dotar de sist. de recirculación, aereación y tratamiento de agua de los lagos. Procurar el mayor volúmen de agua provenga de capatación de lluvia.",
+        "nota": "«capatación» es errata de la fuente; se conserva literal."
+      },
+      "cuanto": {
+        "texto_literal": "1 acción (Lagos del Parque México)."
+      },
+      "contenido_accion_relacionada": true
+    },
+    {
+      "id_accion": "AP-B07-04",
+      "id_bloque": "B07",
+      "orden_global": 27,
+      "pagina_pdf": 104,
+      "y_rango_pdf": [
+        278.0,
+        321.1
+      ],
+      "estado_revision": "por_validar",
+      "observaciones": [],
+      "numeral_problema": "7.4",
+      "problema": {
+        "texto_literal": "7.4 Encharcamientos en vialidades, banquetas y camellones",
+        "nota": "Capa: «7.4 Encharca- mientos»; guion de corte reunido."
+      },
+      "objetivo": {
+        "texto_literal": "Incrementar la capacidad de recarga acuífera en camellones. Captación del agua de lluvia."
+      },
+      "politicas": {
+        "texto_literal": "absorción uniformemente repartidos en áreas jardinadas de banquetas y camellones. Reconstrucción",
+        "nota": "Inicia en minúscula: parece continuar la frase del objetivo. Se conserva literal."
+      },
+      "metas": {
+        "texto_literal": "Lograr que el sistema de drenaje pluvial funcione de manera natural."
+      },
+      "responsable": {
+        "texto_literal": "D.G.C.O.H."
+      },
+      "accion": {
+        "texto_literal": "Proyectoy construcción de la distribución de los pozos de absorción. Intervención de la red de drenaje antes de la próxima época de lluvias",
+        "nota": "«Proyectoy» aparece junto en la fuente (errata o espacio perdido); se conserva literal."
+      },
+      "plazo": {
+        "texto_literal": "I"
+      },
+      "ubicacion": {
+        "texto_literal": "Todos los camellones y banquetas de los 6 distritos."
+      },
+      "accion_relacionada": {
+        "texto_literal": "Hecer estudios de la capacidad de absorción del suelo (permeabilidad del terreno) y del costo(dependiendo de la profundidad) para ver factibilidad de la propuesta.Tratamiento adecuado del agua captada antes de infiltrarla al subsuelo.",
+        "nota": "«Hecer» es errata de la fuente (posible «Hacer»); se conserva literal."
+      },
+      "cuanto": {
+        "tipo": "no_aplica_diagonal",
+        "nota": "Diagonal (X) en la celda Cuanto (y 278.0-320.8, x 417.8-450.8) = no aplica."
+      },
+      "contenido_accion_relacionada": true
+    },
+    {
+      "id_accion": "AP-B08-01",
+      "id_bloque": "B08",
+      "orden_global": 28,
+      "pagina_pdf": 104,
+      "y_rango_pdf": [
+        321.1,
+        353.8
+      ],
+      "estado_revision": "por_validar",
+      "observaciones": [],
+      "numeral_problema": "8.1",
+      "objetivo": {
+        "texto_literal": "Alentar el uso del transporte colectivo"
+      },
+      "politicas": {
+        "texto_literal": "Reestructuración de las rutas del transporte colectivo y paraderos"
+      },
+      "metas": {
+        "texto_literal": "Disminuir la demanda de estacionamiento en la vía pública."
+      },
+      "responsable": {
+        "texto_literal": "S.E.T.R.A.V.I."
+      },
+      "accion": {
+        "texto_literal": "Implementar nueva ruta interna de autobús. Modificar ruta existente."
+      },
+      "plazo": {
+        "texto_literal": "C",
+        "y_pdf": 349.2
+      },
+      "ubicacion": {
+        "texto_literal": "Distrito III",
+        "y_pdf": 349.2
+      },
+      "accion_relacionada": {
+        "texto_literal": "Boletas de trasbordo (Propuesta)"
+      },
+      "cuanto": {
+        "texto_literal": "1 Ruta nueva, 1 Ruta modificada, paraderos."
+      },
+      "contenido_accion_relacionada": true
+    },
+    {
+      "id_accion": "AP-B09-01",
+      "id_bloque": "B09",
+      "orden_global": 29,
+      "pagina_pdf": 104,
+      "y_rango_pdf": [
+        354.1,
+        453.9
+      ],
+      "estado_revision": "por_validar",
+      "observaciones": [
+        "La fila 9.1 contiene dos grupos de valores plazo/ubicación/cuanto (taxis en Parque México; ambulantes en Sector III) dentro de una sola celda sin división interna; se registran como fragmentos con referencia espacial (pendiente de validación humana).",
+        "La celda Acción relacionada contiene dos contenidos impresos separados (bloques de texto y 364.9-374.9 y y 427.2-452.1): es la única fila con dos contenidos en esa columna (conteo AR-31 y AR-32).",
+        "Revision humana (PR-08, resuelto): el usuario confirmo la asociacion del grupo 2 — plazo «M», ubicación «Sector III», cuanto «Reubicar x no. de ambulantes» (y 442.2-448.2) — registrada en grupos_asociados. El grupo 1 (plazo «M», ubicación «Distrito II: Parque México», cuanto «Reubicar 1 Sitio de taxis. (Programa Taxi Seguro).», y 354.4-370.9) queda asociado por alineacion geometrica de las tres columnas. No se inventaron valores y la fila sigue siendo una sola accion prioritaria."
+      ],
+      "numeral_problema": "9.1",
+      "objetivo": {
+        "texto_literal": "Eficientar nodo del metro Chilpancingo"
+      },
+      "politicas": {
+        "texto_literal": "Reordenamiento del peatón y del coche"
+      },
+      "metas": {
+        "texto_literal": "Mayor seguridad al peaton Recuperar la imagen de la vialidad Mejorar afluencia Insurgentes",
+        "nota": "«peaton» sin tilde en la fuente; los tres enunciados se imprimen sin puntuación visible."
+      },
+      "responsable": {
+        "texto_literal": "Delegación Cuauhtémoc S.E.T.R.A.V.I. S.E.D.U.V.I Secretaría de Obras y Servicios."
+      },
+      "accion": {
+        "texto_literal": "Reubicar sitio de taxis. Reubicar ambulantes en el pasaje subterráneo propuesto. Ordenar transferencia intermodal de pasajeros."
+      },
+      "plazo": {
+        "tipo": "fragmentada",
+        "valores": [
+          {
+            "texto_literal": "M",
+            "y_pdf": [
+              370.9,
+              370.9
+            ]
+          },
+          {
+            "texto_literal": "M",
+            "y_pdf": [
+              448.2,
+              448.2
+            ]
+          }
+        ],
+        "nota": "Dos valores «M» en la misma celda (y 370.9 y y 448.2), sin línea divisoria interna; cada uno se alinea con un grupo de ubicación/cuanto distinto."
+      },
+      "ubicacion": {
+        "tipo": "fragmentada",
+        "valores": [
+          {
+            "texto_literal": "Distrito II: Parque México",
+            "y_pdf": [
+              359.7,
+              370.2
+            ]
+          },
+          {
+            "texto_literal": "Sector III",
+            "y_pdf": [
+              447.4,
+              447.4
+            ]
+          }
+        ],
+        "nota": "Dos fragmentos alineados con los dos valores de plazo y cuanto."
+      },
+      "accion_relacionada": {
+        "tipo": "fragmentada",
+        "valores": [
+          {
+            "texto_literal": "Incorporar sitio de taxis al proyecto integral del Parque México",
+            "y_pdf": [
+              364.9,
+              374.9
+            ]
+          },
+          {
+            "texto_literal": "Pasaje subterráneo para relocalizar ambulantes y salidas del metro. Para ver esta acción consultar Capítulos 11 y 12 : Vialidad y transporte.",
+            "y_pdf": [
+              427.2,
+              452.1
+            ]
+          }
+        ],
+        "nota": "La celda contiene dos bloques de texto impresos separados (y 364.9-374.9 y y 427.2-452.1), alineados con los dos grupos de plazo/ubicación/cuanto; conteo AR-31 y AR-32."
+      },
+      "cuanto": {
+        "tipo": "fragmentada",
+        "valores": [
+          {
+            "texto_literal": "Reubicar 1 Sitio de taxis. (Programa Taxi Seguro).",
+            "y_pdf": [
+              354.4,
+              370.2
+            ]
+          },
+          {
+            "texto_literal": "Reubicar x no. de ambulantes",
+            "y_pdf": [
+              442.2,
+              447.4
+            ]
+          }
+        ]
+      },
+      "contenido_accion_relacionada": true,
+      "grupos_asociados": [
+        {
+          "grupo": 1,
+          "plazo": "M",
+          "ubicacion": "Distrito II: Parque México",
+          "cuanto": "Reubicar 1 Sitio de taxis. (Programa Taxi Seguro).",
+          "y_pdf": {
+            "plazo": [
+              370.9,
+              370.9
+            ],
+            "ubicacion": [
+              359.7,
+              370.2
+            ],
+            "cuanto": [
+              354.4,
+              370.2
+            ]
+          },
+          "fuente_asociacion": "alineacion geometrica (coincidencia de y 354.4-370.9 en las tres columnas)"
+        },
+        {
+          "grupo": 2,
+          "plazo": "M",
+          "ubicacion": "Sector III",
+          "cuanto": "Reubicar x no. de ambulantes",
+          "y_pdf": {
+            "plazo": [
+              448.2,
+              448.2
+            ],
+            "ubicacion": [
+              447.4,
+              447.4
+            ],
+            "cuanto": [
+              442.2,
+              447.4
+            ]
+          },
+          "fuente_asociacion": "revision humana (PR-08): plazo «M», ubicación «Sector III» y cuanto «Reubicar x no. de ambulantes» confirmados"
+        }
+      ],
+      "grupos_asociados_nota": "La celda contiene dos grupos plazo/ubicacion/cuanto sin linea divisoria interna (AF-06). Cada grupo conserva su texto literal; el campo cuanto del grupo 2 conserva la «x» literal sin sustituirla por una cantidad. La fila sigue siendo una sola accion prioritaria."
+    },
+    {
+      "id_accion": "AP-B10-01",
+      "id_bloque": "B10",
+      "orden_global": 30,
+      "pagina_pdf": 104,
+      "y_rango_pdf": [
+        453.9,
+        486.5
+      ],
+      "estado_revision": "por_validar",
+      "observaciones": [],
+      "numeral_problema": "10.1",
+      "problema": {
+        "texto_literal": "10.1 Fracturas en las redes hidráulica y sanitaria"
+      },
+      "objetivo": {
+        "texto_literal": "Mejor aprovechamiento de los caudales disponibles"
+      },
+      "politicas": {
+        "texto_literal": "Detectar y reparar las fracturas"
+      },
+      "metas": {
+        "texto_literal": "Ahorrar 1/3 del caudal"
+      },
+      "responsable": {
+        "texto_literal": "D.G.C.O.H. Delegación Cuauhtémoc"
+      },
+      "accion": {
+        "texto_literal": "Detección y reparación de la Red."
+      },
+      "plazo": {
+        "texto_literal": "I"
+      },
+      "ubicacion": {
+        "texto_literal": "Todos los distritos"
+      },
+      "accion_relacionada": {
+        "texto_literal": "Programar y erogar gastos necesarios para cubrir las acciones que se describen en el cap. 11 Acciones estratégicas: Infraestructura."
+      },
+      "cuanto": {
+        "texto_literal": "Las que se detecten"
+      },
+      "contenido_accion_relacionada": true
+    },
+    {
+      "id_accion": "AP-B10-02",
+      "id_bloque": "B10",
+      "orden_global": 31,
+      "pagina_pdf": 104,
+      "y_rango_pdf": [
+        486.9,
+        518.8
+      ],
+      "estado_revision": "por_validar",
+      "observaciones": [],
+      "numeral_problema": "10.2",
+      "problema": {
+        "texto_literal": "10.2 Desaprovechamiento de las aguas pluviales",
+        "nota": "Capa: «10.2 Desaprovecha- miento»; guion de corte reunido."
+      },
+      "objetivo": {
+        "texto_literal": "Aprovechar aguas pluviales"
+      },
+      "politicas": {
+        "texto_literal": "Recogerlas para su tratamiento y utilización en áeras verdes",
+        "nota": "«áeras» es errata de la fuente; se conserva literal."
+      },
+      "metas": {
+        "texto_literal": "Autosuficiencia en cuanto al riego de áreas verdes y fuentes"
+      },
+      "responsable": {
+        "texto_literal": "D.G.C.O.H. Delegación Cuauhtémoc"
+      },
+      "accion": {
+        "texto_literal": "Construir una red independiente que recoja las aguas"
+      },
+      "plazo": {
+        "texto_literal": "C"
+      },
+      "ubicacion": {
+        "texto_literal": "Todos los distritos"
+      },
+      "accion_relacionada": {
+        "texto_literal": "Programar y erogar gastos necesarios para cubrir las acciones que se describen en el cap. 11 Acciones estratégicas: Infraestructura."
+      },
+      "cuanto": {
+        "texto_literal": "Toda la red de la colonia"
+      },
+      "contenido_accion_relacionada": true
+    }
+  ],
+  "anomalias_fuente": [
+    {
+      "id": "AF-01",
+      "pagina": 101,
+      "descripcion": "Texto horizontal «URBANA» en el borde de la columna PROGRAMA (y 452.4-456.6), alineado con la lista «a.Restaurantes y comercios b.Oficinas c.Giros negros» impresa en la celda del problema. Decisión de revisión humana (R-2): conservar como anomalía de fuente, sin incorporarlo al nombre de la estrategia ni del programa.",
+      "estado": "resuelta",
+      "resolucion": "Revision humana (PR-03): el texto horizontal «URBANA» forma parte de la celda PROGRAMA («2. USOS DE SUELO Y ADMON. URBANA»)."
+    },
+    {
+      "id": "AF-02",
+      "pagina": 101,
+      "descripcion": "Superposición de texto en la celda Acción de AP-B02-03: «Otorgar iIniciativa privadancentivos fiscales» («Iniciativa privada» impreso sobre «incentivos»)."
+    },
+    {
+      "id": "AF-03",
+      "pagina": "102-104",
+      "descripcion": "La capa de texto fragmenta palabras y corta con guion («d e», «estacionamient os», «Delegació n», «Despobla- miento», «EDIFICACIO- NES», etc.). Los fragmentos se reunieron en la transcripción; no son erratas de la fuente."
+    },
+    {
+      "id": "AF-04",
+      "pagina": 102,
+      "descripcion": "Líneas de microtexto (≈4.2 pt) fragmentado: «esa e ta e uso» (celda Metas de 4.1, y 231.5), «o a d e o de ac ó que» (celda Acción relacionada de 4.1, y 231.5) y «ace a pas» (celda Políticas de 4.2, y 264.5). Se conservan literalmente; la línea de y 231.5 parece continuar en la celda de 4.2 («establezca la operación...»).",
+      "estado": "parcialmente_resuelta",
+      "resolucion": "Revision humana (PR-04/PR-09): la linea de microtexto de la columna Accion relacionada (y 231.5) corresponde a 4.2 («Norma de ordenación que establezca...») y la cola «ace a pas» de Politicas 4.2 no forma parte de la politica. La cola «esa e ta e uso» de la celda Metas de 4.1 se conserva literal (spans reales de 4.19 pt verificados en y 231.5, x 193.6-233) y queda como microtexto de fuente sin lectura humana."
+    },
+    {
+      "id": "AF-05",
+      "pagina": "102-104",
+      "descripcion": "Desbordamientos de texto entre celdas contiguas: Acción relacionada 4.1→4.2 («...que establezca la operación...»), Acción relacionada 5.1-b→5.1-c («...patrocinadores en / las mamparas...»), Políticas 4.3 y 7.4 inician en minúscula (posibles continuaciones del objetivo de su fila)."
+    },
+    {
+      "id": "AF-06",
+      "pagina": 104,
+      "descripcion": "La fila 9.1 contiene dos grupos plazo/ubicación/cuanto sin línea divisoria interna (dos «M», dos ubicaciones, dos cuantificaciones).",
+      "estado": "resuelta",
+      "resolucion": "Revision humana (PR-08): los dos grupos quedan asociados inequivocamente en grupos_asociados de AP-B09-01 (grupo 2 por confirmacion humana; grupo 1 por alineacion geometrica)."
+    },
+    {
+      "id": "AF-07",
+      "pagina": 102,
+      "descripcion": "Celda Responsable de AP-B05-04 aparentemente truncada: «de Desarrollo Social, Direcc. de Asistencia Social, Area de Sitios» (inicia en minúscula y sin cierre visible).",
+      "estado": "resuelta",
+      "resolucion": "Revision humana (PR-07): truncamiento confirmado; texto conservado sin completar."
+    }
+  ],
+  "observaciones_revision": [
+    {
+      "id": "OR-01",
+      "tema": "Plazos 3.1/4.1",
+      "detalle": "La cadena «M/L C» corresponde a dos plazos independientes: «M/L» (fila 3.1) y «C» (fila 4.1). Confirmado por revisión humana (R-1a); registrados por separado (confirmado)."
+    },
+    {
+      "id": "OR-02",
+      "tema": "Ubicación de 4.1",
+      "detalle": "La ubicación «Dos lotes baldíos...» se asigna provisionalmente a 4.1 por correspondencia temática y continuidad del contenido (R-1b/R-5, no concluyente); la fuente no tiene línea divisoria. No se duplica en 3.1. Pendiente de validación final."
+    },
+    {
+      "id": "OR-03",
+      "tema": "Estrategia B02",
+      "detalle": "Componentes literales URBANA/ESTRUCTURA/ESTRATEGIA (descendentes); interpretación propuesta «ESTRATEGIA [DE] ESTRUCTURA URBANA» (sección 3.4) pendiente de validación; el texto literal prevalece."
+    },
+    {
+      "id": "OR-04",
+      "tema": "Continuidad pp. 102-104",
+      "detalle": "B05 termina en la p. 102 (4 acciones); B06 ocupa la p. 103 (7 acciones). No existe continuación de B05 hacia B06 (R-3, confirmado)."
+    },
+    {
+      "id": "OR-05",
+      "tema": "Etiquetas verticales",
+      "detalle": "Lecturas literales confirmadas con dir=(0,-1) en pp. 102-104 y letras apiladas en p. 101. B08-B09 comparten «VIALIDAD Y TRANSPORTE» (no «Transporte y Vialidad») con programas distintos (R-4, confirmado)."
+    },
+    {
+      "id": "OR-06",
+      "tema": "Diagonales",
+      "detalle": "Se identificaron 8 diagonales «no aplica»: Responsable de AP-B01-01; Cuanto de AP-B01-03, AP-B04-03, AP-B05-04, AP-B06-07, AP-B07-01, AP-B07-02 y AP-B07-04. Las celdas vacías (Cuanto de AP-B02-02; Acción de AP-B01-01) no tienen diagonal."
+    },
+    {
+      "id": "OR-07",
+      "tema": "Conteo",
+      "detalle": "Modelo de conteo validado: 10 bloques, 31 acciones prioritarias (incluida la primera fila de B01, con celda Acción vacía en la fuente) y 32 acciones relacionadas (conteo independiente). Distribución de acciones prioritarias: B01:4, B02:4, B03:1, B04:3, B05:4, B06:7, B07:4, B08:1, B09:1, B10:2."
+    },
+    {
+      "id": "OR-08",
+      "tema": "Acciones relacionadas",
+      "detalle": "Las 31 filas tienen contenido en «Acción relacionada»; la fila 9.1 contiene además un segundo bloque impreso separado («Pasaje subterráneo para relocalizar ambulantes...», y 427.2-452.1), verificado por estructura de bloques de texto del PDF. El campo accion_relacionada de AP-B09-01 se representa como fragmentada (2 valores); la concatenación de ambos conserva literalmente el texto anterior."
+    },
+    {
+      "id": "OR-09",
+      "tema": "Revision humana PR-01..PR-09",
+      "detalle": "Incorporacion de la revision humana del 5-dic-2026 sobre los nueve pendientes: PR-01..PR-07 y PR-09 resueltos; PR-08 parcialmente resuelto. Cambios: clasificacion semantica de AP-B01-01; politicas de B01-02/B01-03 separadas con metas asociadas; PROGRAMA/PROBLEMA de B02 corregidos e interpretacion de estrategia retirada; cortes de Accion relacionada 3.1/4.1/4.2 confirmados (erratas «obtencion», «ese uso», «desarrrollo» conservadas); ubicacion de 4.1 confirmada; dos objetivos de 5.1 diferenciados con meta y politicas asociadas al objetivo 2; Responsable de 5.4 confirmado truncado; PR-08 parcial; politicas 4.1/4.2/4.3 separadas con truncamiento conservado. Ningun texto truncado fue completado por inferencia."
+    },
+    {
+      "id": "OR-10",
+      "tema": "Cierre PR-08",
+      "detalle": "Cierre del pendiente PR-08 (5-dic-2026): revision humana confirmo el grupo 2 de la fila 9.1 (plazo «M», ubicación «Sector III», cuanto «Reubicar x no. de ambulantes», conservando la «x» literal); el grupo 1 queda asociado por alineacion geometrica de las tres columnas. Registrado en grupos_asociados de AP-B09-01. Todos los pendientes PR-01..PR-09 quedan resueltos; la fila sigue siendo una sola accion prioritaria."
+    }
+  ],
+  "pendientes_revision_humana": [
+    {
+      "id": "PR-01",
+      "ref": "AP-B01-01",
+      "detalle": "Fila 1 de B01 con celda Acción vacía y Responsable con diagonal: confirmar si es acción o fila general de la estrategia.",
+      "estado": "resuelto",
+      "resolucion": "Clasificada como accion general / objetivo general del Programa de Desarrollo (clasificacion_semantica)."
+    },
+    {
+      "id": "PR-02",
+      "ref": "AP-B01-02/AP-B01-03",
+      "detalle": "Políticas divididas por una línea entre dos celdas que forman una frase continuada («Estimular la / construcción...»).",
+      "estado": "resuelto",
+      "resolucion": "Politicas separadas como independientes y metas asociadas; «bajo» registrado como faltante en la transcripcion, sin presentarlo como texto literal."
+    },
+    {
+      "id": "PR-03",
+      "ref": "B02",
+      "detalle": "Interpretación de la etiqueta de estrategia (literal vs «Estrategia de Estructura Urbana») y tratamiento de la anomalía AF-01.",
+      "estado": "resuelto",
+      "resolucion": "PROGRAMA «2. USOS DE SUELO Y ADMON. URBANA» y PROBLEMA «2.1 Usos de suelo incompatibles a.Restaurantes y comercios b.Oficinas c.Giros Negros» asignados; interpretacion de estrategia retirada."
+    },
+    {
+      "id": "PR-04",
+      "ref": "AP-B03-01/AP-B04-01",
+      "detalle": "Separación de la banda compartida 3.1/4.1 (sin línea divisoria): cortes por posición y contenido, incluido el corte de la celda Acción relacionada.",
+      "estado": "resuelto",
+      "resolucion": "Cortes de la banda 3.1/4.1 confirmados, incluida la Accion relacionada; erratas «obtencion», «ese uso» y «desarrrollo» conservadas; final «a cargo de la» sin completar."
+    },
+    {
+      "id": "PR-05",
+      "ref": "AP-B04-01",
+      "detalle": "Asignación provisional de la ubicación «Dos lotes baldíos...» a 4.1.",
+      "estado": "resuelto",
+      "resolucion": "Ubicación «Dos lotes baldíos...» confirmada para 4.1; marca provisional retirada."
+    },
+    {
+      "id": "PR-06",
+      "ref": "AP-B05-01..04",
+      "detalle": "Correspondencia por posición de los dos fragmentos de OBJETIVO (celda combinada sin líneas internas) y de la celda combinada METAS 5.1-c/5.1-d.",
+      "estado": "resuelto",
+      "resolucion": "Correspondencia de objetivos, meta y politicas establecida por revision humana; los textos incompletos se conservan como observaciones de fuente."
+    },
+    {
+      "id": "PR-07",
+      "ref": "AP-B05-04",
+      "detalle": "Posible truncado del campo Responsable (AF-07); cotejo visual recomendado.",
+      "estado": "resuelto",
+      "resolucion": "Truncamiento del Responsable confirmado; texto conservado sin completar."
+    },
+    {
+      "id": "PR-08",
+      "ref": "AP-B09-01",
+      "detalle": "Asociación entre los dos grupos plazo/ubicación/cuanto de la fila 9.1 (AF-06).",
+      "estado": "resuelto",
+      "resolucion": "Revision humana: grupo 2 confirmado (plazo «M», ubicación «Sector III», cuanto «Reubicar x no. de ambulantes», y 442.2-448.2) y grupo 1 asociado por coincidencia geometrica de y en las tres columnas (354.4-370.9). Ambos grupos quedan registrados en grupos_asociados de AP-B09-01 con su fuente de asociacion; sin valores inventados ni division de la fila."
+    },
+    {
+      "id": "PR-09",
+      "ref": "AF-04",
+      "detalle": "Lectura del microtexto fragmentado (4.2 pt) en las celdas de 4.1/4.2.",
+      "estado": "resuelto",
+      "resolucion": "Tres politicas identificadas y separadas (4.1, 4.2, 4.3); truncamiento de 4.3 confirmado. La cola «esa e ta e uso» de Metas 4.1 se conserva como microtexto de fuente."
+    }
+  ],
+  "estado_revision": "por_validar",
   "needs_review": true,
-  "numero_filas_estructuradas": 0
+  "validaciones": {
+    "fecha": "2026-12-05",
+    "resultado": "aprobado",
+    "modelo_conteo": {
+      "total_bloques": 10,
+      "total_acciones_prioritarias": 31,
+      "total_acciones_relacionadas": 32
+    },
+    "comprobaciones": [
+      "10 bloques",
+      "31 acciones prioritarias",
+      "32 contenidos de acciones relacionadas",
+      "AP-B09-01 con dos grupos asociados registrados",
+      "grupo 2 = M / Sector III / Reubicar x no. de ambulantes",
+      "grupo 2 con fuente de revision humana (PR-08)",
+      "cuanto del grupo 2 permanece literal, con la «x» sin sustituir",
+      "grupo 1 asociado por alineacion geometrica, sin valores inventados",
+      "AP-B09-01 sigue siendo una sola accion con 2 contenidos de Accion relacionada",
+      "IDs unicos y orden documental consecutivo",
+      "PR-08 resuelto; sin pendientes PR abiertos",
+      "AF-06 resuelta",
+      "needs_review y estado_revision conservados (pendiente de aceptacion formal del JSON)"
+    ],
+    "fallas": []
+  },
+  "criterio_conteo": {
+    "bloques": "Agrupaciones estratégicas delimitadas por la columna ESTRATEGIA y las líneas horizontales del bloque: 10.",
+    "acciones_prioritarias": "Registros de fila con contenido identificable en la tabla (31); incluye la primera fila de B01, cuya celda «Acción» está vacía en la fuente pero cuya fila contiene políticas, metas, plazo, ubicación, acción relacionada y cuantificación.",
+    "acciones_relacionadas": "Contenidos impresos en la columna «Acción relacionada», contados de forma independiente: 31 celdas (una por fila, incluida la primera fila de B01) más un segundo contenido impreso en la fila 9.1 (dos bloques de texto separados: y 364.9-374.9 «Incorporar sitio de taxis...» y y 427.2-452.1 «Pasaje subterráneo... consultar Capítulos 11 y 12»), alineados con los dos grupos de plazo/ubicación/cuanto de esa fila. Total: 32. No existe una acción prioritaria número 32."
+  },
+  "total_bloques": 10,
+  "total_acciones_prioritarias": 31,
+  "total_acciones_relacionadas": 32,
+  "celda_accion_vacia": {
+    "total": 1,
+    "acciones": [
+      "AP-B01-01"
+    ]
+  },
+  "contenido_accion_relacionada": {
+    "total": 32,
+    "nota": "Conteo independiente obtenido recorriendo el campo accion_relacionada de cada acción (1 por acción, 2 en AP-B09-01); ver índice acciones_relacionadas (AR-01..AR-32)."
+  },
+  "acciones_relacionadas": [
+    {
+      "id_accion_relacionada": "AR-01",
+      "id_accion": "AP-B01-01",
+      "id_bloque": "B01",
+      "pagina_pdf": 101,
+      "orden_en_accion": 1,
+      "y_pdf": null,
+      "estado_revision": "por_validar"
+    },
+    {
+      "id_accion_relacionada": "AR-02",
+      "id_accion": "AP-B01-02",
+      "id_bloque": "B01",
+      "pagina_pdf": 101,
+      "orden_en_accion": 1,
+      "y_pdf": null,
+      "estado_revision": "por_validar"
+    },
+    {
+      "id_accion_relacionada": "AR-03",
+      "id_accion": "AP-B01-03",
+      "id_bloque": "B01",
+      "pagina_pdf": 101,
+      "orden_en_accion": 1,
+      "y_pdf": null,
+      "estado_revision": "por_validar"
+    },
+    {
+      "id_accion_relacionada": "AR-04",
+      "id_accion": "AP-B01-04",
+      "id_bloque": "B01",
+      "pagina_pdf": 101,
+      "orden_en_accion": 1,
+      "y_pdf": null,
+      "estado_revision": "por_validar"
+    },
+    {
+      "id_accion_relacionada": "AR-05",
+      "id_accion": "AP-B02-01",
+      "id_bloque": "B02",
+      "pagina_pdf": 101,
+      "orden_en_accion": 1,
+      "y_pdf": null,
+      "estado_revision": "por_validar"
+    },
+    {
+      "id_accion_relacionada": "AR-06",
+      "id_accion": "AP-B02-02",
+      "id_bloque": "B02",
+      "pagina_pdf": 101,
+      "orden_en_accion": 1,
+      "y_pdf": null,
+      "estado_revision": "por_validar"
+    },
+    {
+      "id_accion_relacionada": "AR-07",
+      "id_accion": "AP-B02-03",
+      "id_bloque": "B02",
+      "pagina_pdf": 101,
+      "orden_en_accion": 1,
+      "y_pdf": null,
+      "estado_revision": "por_validar"
+    },
+    {
+      "id_accion_relacionada": "AR-08",
+      "id_accion": "AP-B02-04",
+      "id_bloque": "B02",
+      "pagina_pdf": 101,
+      "orden_en_accion": 1,
+      "y_pdf": null,
+      "estado_revision": "por_validar"
+    },
+    {
+      "id_accion_relacionada": "AR-09",
+      "id_accion": "AP-B03-01",
+      "id_bloque": "B03",
+      "pagina_pdf": 102,
+      "orden_en_accion": 1,
+      "y_pdf": [
+        138.5,
+        149.0
+      ],
+      "estado_revision": "por_validar"
+    },
+    {
+      "id_accion_relacionada": "AR-10",
+      "id_accion": "AP-B04-01",
+      "id_bloque": "B04",
+      "pagina_pdf": 102,
+      "orden_en_accion": 1,
+      "y_pdf": [
+        152.0,
+        231.5
+      ],
+      "estado_revision": "por_validar"
+    },
+    {
+      "id_accion_relacionada": "AR-11",
+      "id_accion": "AP-B04-02",
+      "id_bloque": "B04",
+      "pagina_pdf": 102,
+      "orden_en_accion": 1,
+      "y_pdf": null,
+      "estado_revision": "por_validar"
+    },
+    {
+      "id_accion_relacionada": "AR-12",
+      "id_accion": "AP-B04-03",
+      "id_bloque": "B04",
+      "pagina_pdf": 102,
+      "orden_en_accion": 1,
+      "y_pdf": null,
+      "estado_revision": "por_validar"
+    },
+    {
+      "id_accion_relacionada": "AR-13",
+      "id_accion": "AP-B05-01",
+      "id_bloque": "B05",
+      "pagina_pdf": 102,
+      "orden_en_accion": 1,
+      "y_pdf": null,
+      "estado_revision": "por_validar"
+    },
+    {
+      "id_accion_relacionada": "AR-14",
+      "id_accion": "AP-B05-02",
+      "id_bloque": "B05",
+      "pagina_pdf": 102,
+      "orden_en_accion": 1,
+      "y_pdf": null,
+      "estado_revision": "por_validar"
+    },
+    {
+      "id_accion_relacionada": "AR-15",
+      "id_accion": "AP-B05-03",
+      "id_bloque": "B05",
+      "pagina_pdf": 102,
+      "orden_en_accion": 1,
+      "y_pdf": null,
+      "estado_revision": "por_validar"
+    },
+    {
+      "id_accion_relacionada": "AR-16",
+      "id_accion": "AP-B05-04",
+      "id_bloque": "B05",
+      "pagina_pdf": 102,
+      "orden_en_accion": 1,
+      "y_pdf": null,
+      "estado_revision": "por_validar"
+    },
+    {
+      "id_accion_relacionada": "AR-17",
+      "id_accion": "AP-B06-01",
+      "id_bloque": "B06",
+      "pagina_pdf": 103,
+      "orden_en_accion": 1,
+      "y_pdf": null,
+      "estado_revision": "por_validar"
+    },
+    {
+      "id_accion_relacionada": "AR-18",
+      "id_accion": "AP-B06-02",
+      "id_bloque": "B06",
+      "pagina_pdf": 103,
+      "orden_en_accion": 1,
+      "y_pdf": null,
+      "estado_revision": "por_validar"
+    },
+    {
+      "id_accion_relacionada": "AR-19",
+      "id_accion": "AP-B06-03",
+      "id_bloque": "B06",
+      "pagina_pdf": 103,
+      "orden_en_accion": 1,
+      "y_pdf": null,
+      "estado_revision": "por_validar"
+    },
+    {
+      "id_accion_relacionada": "AR-20",
+      "id_accion": "AP-B06-04",
+      "id_bloque": "B06",
+      "pagina_pdf": 103,
+      "orden_en_accion": 1,
+      "y_pdf": null,
+      "estado_revision": "por_validar"
+    },
+    {
+      "id_accion_relacionada": "AR-21",
+      "id_accion": "AP-B06-05",
+      "id_bloque": "B06",
+      "pagina_pdf": 103,
+      "orden_en_accion": 1,
+      "y_pdf": null,
+      "estado_revision": "por_validar"
+    },
+    {
+      "id_accion_relacionada": "AR-22",
+      "id_accion": "AP-B06-06",
+      "id_bloque": "B06",
+      "pagina_pdf": 103,
+      "orden_en_accion": 1,
+      "y_pdf": null,
+      "estado_revision": "por_validar"
+    },
+    {
+      "id_accion_relacionada": "AR-23",
+      "id_accion": "AP-B06-07",
+      "id_bloque": "B06",
+      "pagina_pdf": 103,
+      "orden_en_accion": 1,
+      "y_pdf": null,
+      "estado_revision": "por_validar"
+    },
+    {
+      "id_accion_relacionada": "AR-24",
+      "id_accion": "AP-B07-01",
+      "id_bloque": "B07",
+      "pagina_pdf": 104,
+      "orden_en_accion": 1,
+      "y_pdf": null,
+      "estado_revision": "por_validar"
+    },
+    {
+      "id_accion_relacionada": "AR-25",
+      "id_accion": "AP-B07-02",
+      "id_bloque": "B07",
+      "pagina_pdf": 104,
+      "orden_en_accion": 1,
+      "y_pdf": null,
+      "estado_revision": "por_validar"
+    },
+    {
+      "id_accion_relacionada": "AR-26",
+      "id_accion": "AP-B07-03",
+      "id_bloque": "B07",
+      "pagina_pdf": 104,
+      "orden_en_accion": 1,
+      "y_pdf": null,
+      "estado_revision": "por_validar"
+    },
+    {
+      "id_accion_relacionada": "AR-27",
+      "id_accion": "AP-B07-04",
+      "id_bloque": "B07",
+      "pagina_pdf": 104,
+      "orden_en_accion": 1,
+      "y_pdf": null,
+      "estado_revision": "por_validar"
+    },
+    {
+      "id_accion_relacionada": "AR-28",
+      "id_accion": "AP-B08-01",
+      "id_bloque": "B08",
+      "pagina_pdf": 104,
+      "orden_en_accion": 1,
+      "y_pdf": null,
+      "estado_revision": "por_validar"
+    },
+    {
+      "id_accion_relacionada": "AR-29",
+      "id_accion": "AP-B09-01",
+      "id_bloque": "B09",
+      "pagina_pdf": 104,
+      "orden_en_accion": 1,
+      "y_pdf": [
+        364.9,
+        374.9
+      ],
+      "estado_revision": "por_validar"
+    },
+    {
+      "id_accion_relacionada": "AR-30",
+      "id_accion": "AP-B09-01",
+      "id_bloque": "B09",
+      "pagina_pdf": 104,
+      "orden_en_accion": 2,
+      "y_pdf": [
+        427.2,
+        452.1
+      ],
+      "estado_revision": "por_validar"
+    },
+    {
+      "id_accion_relacionada": "AR-31",
+      "id_accion": "AP-B10-01",
+      "id_bloque": "B10",
+      "pagina_pdf": 104,
+      "orden_en_accion": 1,
+      "y_pdf": null,
+      "estado_revision": "por_validar"
+    },
+    {
+      "id_accion_relacionada": "AR-32",
+      "id_accion": "AP-B10-02",
+      "id_bloque": "B10",
+      "pagina_pdf": 104,
+      "orden_en_accion": 1,
+      "y_pdf": null,
+      "estado_revision": "por_validar"
+    }
+  ]
 }
