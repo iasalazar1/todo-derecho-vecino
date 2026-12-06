@@ -2117,3 +2117,633 @@ Esta secuencia no marca como completadas las actividades S10-01 a S10-10. Cada u
 ### 11. Control de versiones
 
 La actualización de esta Bitácora se realiza en la rama `mvp-estancia` de GitHub como fuente principal de control. Se conserva el historial previo y se registran los avances sin reemplazar entradas históricas. La copia local deberá alinearse después de revisar sus diferencias; no se presume que el entorno local haya quedado sincronizado automáticamente.
+
+## Antecedentes locales conservados — bloques íntegros de la copia local
+Los bloques siguientes no sustituyen la actualización remota. Se conservan con su texto, fechas y procedencia local; los cortes históricos no se presentan como estados actuales. Los bloques compartidos ya permanecen en la estructura remota.
+
+<!-- Fuente local original: bloque L1062, líneas 1941-1941; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Registro de correcciones M1 y cierre de J-17 — 26 de noviembre de 2026 -->
+### Registro de correcciones M1 y cierre de J-17 — 26 de noviembre de 2026
+<!-- Fuente local original: bloque L1063, líneas 1943-1943; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Registro de correcciones M1 y cierre de J-17 — 26 de noviembre de 2026 -->
+**Configuración activa del MVP:**
+<!-- Fuente local original: bloque L1064, líneas 1944-1944; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Registro de correcciones M1 y cierre de J-17 — 26 de noviembre de 2026 -->
+- La configuración activa del MVP es `documentos_config_mvp.json`.
+<!-- Fuente local original: bloque L1065, líneas 1945-1945; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Registro de correcciones M1 y cierre de J-17 — 26 de noviembre de 2026 -->
+- `documentos_config.json` corresponde a la configuración general del corpus y no debe confundirse con la configuración activa del MVP.
+<!-- Fuente local original: bloque L1066, líneas 1947-1947; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Registro de correcciones M1 y cierre de J-17 — 26 de noviembre de 2026 -->
+**URL del PPCU Hipódromo:**
+<!-- Fuente local original: bloque L1067, líneas 1948-1948; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Registro de correcciones M1 y cierre de J-17 — 26 de noviembre de 2026 -->
+- La URL del PPCU Hipódromo está actualizada en la configuración general (`documentos_config.json`) y debe estar replicada en la configuración MVP (`documentos_config_mvp.json`).
+<!-- Fuente local original: bloque L1068, líneas 1950-1950; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Registro de correcciones M1 y cierre de J-17 — 26 de noviembre de 2026 -->
+**Cultura Cívica:**
+<!-- Fuente local original: bloque L1069, líneas 1951-1951; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Registro de correcciones M1 y cierre de J-17 — 26 de noviembre de 2026 -->
+- Versión correcta: 2.9 (`LEY_DE_CULTURA_CIVICA_DE_LA_CIUDAD_DE_MEXICO_2.9_reviewed.txt`).
+<!-- Fuente local original: bloque L1070, líneas 1952-1952; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Registro de correcciones M1 y cierre de J-17 — 26 de noviembre de 2026 -->
+- URL: `https://data.consejeria.cdmx.gob.mx//images/leyes/2025/2026/190126/LEY_DE_CULTURA_CIVICA_DE_LA_CIUDAD_DE_MEXICO_2.9.pdf`.
+<!-- Fuente local original: bloque L1071, líneas 1954-1954; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Registro de correcciones M1 y cierre de J-17 — 26 de noviembre de 2026 -->
+**Tabla 22 — PPCU Hipódromo:**
+<!-- Fuente local original: bloque L1072, líneas 1955-1955; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Registro de correcciones M1 y cierre de J-17 — 26 de noviembre de 2026 -->
+- 78 actividades distintas.
+<!-- Fuente local original: bloque L1073, líneas 1956-1956; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Registro de correcciones M1 y cierre de J-17 — 26 de noviembre de 2026 -->
+- 7 zonificaciones: H, HC, HO, HM, HCS, E y EA.
+<!-- Fuente local original: bloque L1074, líneas 1957-1957; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Registro de correcciones M1 y cierre de J-17 — 26 de noviembre de 2026 -->
+- 546 celdas (136 `permitido`, 13 `permitido (*)`, 2 `permitido (**)`, 1 `por validar`, 394 `prohibido`).
+<!-- Fuente local original: bloque L1075, líneas 1958-1958; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Registro de correcciones M1 y cierre de J-17 — 26 de noviembre de 2026 -->
+- La cifra 51/357 corresponde a una carga anterior de Aurora y ya no representa el artefacto vigente.
+<!-- Fuente local original: bloque L1076, líneas 1960-1960; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Registro de correcciones M1 y cierre de J-17 — 26 de noviembre de 2026 -->
+**J-17 — Sincronización de Aurora:**
+<!-- Fuente local original: bloque L1078, líneas 1962-1962; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Registro de correcciones M1 y cierre de J-17 — 26 de noviembre de 2026 -->
+- La actualización de datos de Aurora está autorizada, pero debe limitarse a la Tabla 22 del PPCU Hipódromo.
+<!-- Fuente local original: bloque L1079, líneas 1963-1963; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Registro de correcciones M1 y cierre de J-17 — 26 de noviembre de 2026 -->
+- Antes de la carga, se validó el JSON estructurado: 78 actividades, 7 zonificaciones, 546 celdas, estados literales conservados (`permitido`, `permitido (*)`, `permitido (**)`, `por validar`, `prohibido`), sin duplicados de actividad-zonificación, `needs_review` conservado conforme al artefacto fuente.
+<!-- Fuente local original: bloque L1081, líneas 1966-1966; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Registro de correcciones M1 y cierre de J-17 — 26 de noviembre de 2026 -->
+**Estado de 51/357:**
+<!-- Fuente local original: bloque L1082, líneas 1967-1967; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Registro de correcciones M1 y cierre de J-17 — 26 de noviembre de 2026 -->
+- Conservada únicamente como antecedente de la carga histórica, no como estado vigente.
+<!-- Fuente local original: bloque L1083, líneas 1969-1969; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Recuperación de cuadros del PDDU Cuauhtémoc (J-19) — 26 de noviembre de 2026 -->
+### Recuperación de cuadros del PDDU Cuauhtémoc (J-19) — 26 de noviembre de 2026
+<!-- Fuente local original: bloque L1084, líneas 1971-1971; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Recuperación de cuadros del PDDU Cuauhtémoc (J-19) — 26 de noviembre de 2026 -->
+**Alcance ejecutado (con las restricciones vigentes: sin tocar AWS, Aurora, embeddings, chunks, `extracted.txt` ni `reviewed.txt`; sin commits):**
+<!-- Fuente local original: bloque L1085, líneas 1973-1973; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Recuperación de cuadros del PDDU Cuauhtémoc (J-19) — 26 de noviembre de 2026 -->
+- Fuente definitiva: `leyes_cdmx/PDDU-CUAUHTÉMOC.pdf` (SHA256 `ab2966c6bdab395075a77601d1a81034ecbcd53afe22c1fcc32978af6f03cc66`, 316 páginas). No se corrigió ni reconstruyó `extracted.txt` por decisión de alcance; un contenido ausente del extracted no se declara ajeno al documento por ese hecho.
+<!-- Fuente local original: bloque L1086, líneas 1974-1974; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Recuperación de cuadros del PDDU Cuauhtémoc (J-19) — 26 de noviembre de 2026 -->
+- **Cuadro 15** (Tabla de Usos del Suelo en Suelo Urbano, pp. 64–74): 118 filas, 826 celdas (543 `prohibido`, 283 `permitido`, 0 `por validar`), 7 zonificaciones (H, HO, HC, HM, CB, E, EA), notas 1 y 2 conservadas, `needs_review: true`. Validación visual celda por celda en las 11 páginas: todas coinciden.
+<!-- Fuente local original: bloque L1087, líneas 1975-1975; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Recuperación de cuadros del PDDU Cuauhtémoc (J-19) — 26 de noviembre de 2026 -->
+- **Inmuebles con uso autorizado** (pp. 89–93): 63 filas, numeración 1..63 completa → `PDDU-CUAUHTÉMOC_inmuebles_uso_autorizado.json`.
+<!-- Fuente local original: bloque L1088, líneas 1976-1976; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Recuperación de cuadros del PDDU Cuauhtémoc (J-19) — 26 de noviembre de 2026 -->
+- **Cuadro 16** (Normas de Ordenación sobre Vialidad, pp. 93–94): 5 filas; encabezado literal "Usos Permitido" conservado (sic) → `PDDU-CUAUHTÉMOC_cuadro_16.json`.
+<!-- Fuente local original: bloque L1089, líneas 1977-1977; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Recuperación de cuadros del PDDU Cuauhtémoc (J-19) — 26 de noviembre de 2026 -->
+- **Cuadro 17** (Plazos de ejecución de acciones, pp. 97–107): parte A (3 filas), parte B (64 bandas de fila en 9 páginas, con filas de continuación por celdas fusionadas marcadas con nota), narrativas por página y lista de p. 105 (35 acciones) documentadas por separado → `PDDU-CUAUHTÉMOC_cuadro_17.json`.
+<!-- Fuente local original: bloque L1090, líneas 1978-1978; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Recuperación de cuadros del PDDU Cuauhtémoc (J-19) — 26 de noviembre de 2026 -->
+- **Inventario completo** de cuadros, gráficos, mapas y anexo → `inventario_cuadros_PDDU.md` (Cuadros 1–14 estadísticos pp. 18–43; Gráficos 1–6; sección VIII mapas pp. 112–123 sin texto extraíble; Anexo Patrimonio Cultural pp. 124–315, ≈9,000 registros).
+<!-- Fuente local original: bloque L1091, líneas 1979-1979; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Recuperación de cuadros del PDDU Cuauhtémoc (J-19) — 26 de noviembre de 2026 -->
+- **Informe de validación** → `auditoria_PDDU_cuadros.md`.
+<!-- Fuente local original: bloque L1092, líneas 1981-1981; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Recuperación de cuadros del PDDU Cuauhtémoc (J-19) — 26 de noviembre de 2026 -->
+**Método:** `tests/pddu_cuadros_texto_parser.py` (PyMuPDF), adaptando el procedimiento de la Tabla 22 del PPCU. Hallazgo técnico clave: con umbrales finos (`vrules(min_height=8)`, `hrules(min_width=100)`) la parte B del Cuadro 17 sí trae rejilla completa en el PDF (contrario al supuesto previo de tablas sin reglas); filas = bandas entre reglas horizontales, columnas por reglas verticales reales por página, encabezados descartados y bandas narrativas separadas.
+<!-- Fuente local original: bloque L1093, líneas 1983-1983; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Recuperación de cuadros del PDDU Cuauhtémoc (J-19) — 26 de noviembre de 2026 -->
+**Validación:** `tests/validacion_cuadros_texto.py` — 6,213 tokens verificados contra sus páginas de fuente, sin discrepancias; numeración completa en inmuebles y Cuadro 16; overlays de verificación visual de pp. 98 y 104 en `tests/evidencia_pddu/`.
+<!-- Fuente local original: bloque L1094, líneas 1985-1985; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Recuperación de cuadros del PDDU Cuauhtémoc (J-19) — 26 de noviembre de 2026 -->
+**Pendiente de revisión humana:** filas de continuación del Cuadro 17-B (celdas fusionadas divididas por bandas); fila 3 del Cuadro 16 (tramo que traspasa columnas en el original); duplicación parcial p. 105/p. 106; formato de las filas 1–9 de inmuebles (p. 89). Cuadros 1–14 y Anexo quedan sin recuperar (ver inventario).
+<!-- Fuente local original: bloque L1095, líneas 1987-1987; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Recuperación de cuadros del PDDU Cuauhtémoc (J-19) — 26 de noviembre de 2026 -->
+**Integración al recuperador:** recomendación registrada en `auditoria_PDDU_cuadros.md` — no integrar aún; tarea J-22; una colección por función jurídica; cada fila como chunk con `cita_legal`; propagar `needs_review`/`nota`; solo el Cuadro 15 está listo para consulta de compatibilidad sin pasos adicionales.
+<!-- Fuente local original: bloque L1096, líneas 1989-1989; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > J-19 — Recuperación tabular del PDDU-Cuauhtémoc — 26 de noviembre de 2026 -->
+### J-19 — Recuperación tabular del PDDU-Cuauhtémoc — 26 de noviembre de 2026
+<!-- Fuente local original: bloque L1097, líneas 1991-1991; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > J-19 — Recuperación tabular del PDDU-Cuauhtémoc — 26 de noviembre de 2026 > Resultado -->
+#### Resultado
+<!-- Fuente local original: bloque L1098, líneas 1993-1993; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > J-19 — Recuperación tabular del PDDU-Cuauhtémoc — 26 de noviembre de 2026 > Resultado -->
+Se recuperaron y validaron contra el PDF fuente los siguientes cuadros y tablas, sin modificar `PDDU-CUAUHTÉMOC_extracted.txt` ni `PDDU-CUAUHTÉMOC_reviewed.txt`:
+<!-- Fuente local original: bloque L1099, líneas 1995-1995; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > J-19 — Recuperación tabular del PDDU-Cuauhtémoc — 26 de noviembre de 2026 > Resultado -->
+| Tabla o cuadro | Resultado |
+<!-- Fuente local original: bloque L1101, líneas 1997-1997; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > J-19 — Recuperación tabular del PDDU-Cuauhtémoc — 26 de noviembre de 2026 > Resultado -->
+| Cuadro 15, pp. 64–74 | 118 filas, 826 celdas; validación visual celda por celda completa |
+<!-- Fuente local original: bloque L1102, líneas 1998-1998; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > J-19 — Recuperación tabular del PDDU-Cuauhtémoc — 26 de noviembre de 2026 > Resultado -->
+| Inmuebles con uso autorizado, pp. 89–93 | 63 filas; numeración completa 1–63 |
+<!-- Fuente local original: bloque L1103, líneas 1999-1999; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > J-19 — Recuperación tabular del PDDU-Cuauhtémoc — 26 de noviembre de 2026 > Resultado -->
+| Cuadro 16, pp. 93–94 | 5 filas; se conservó literalmente el encabezado "Usos Permitido" (sic) |
+<!-- Fuente local original: bloque L1104, líneas 2000-2000; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > J-19 — Recuperación tabular del PDDU-Cuauhtémoc — 26 de noviembre de 2026 > Resultado -->
+| Cuadro 17-A, pp. 97–107 | 3 filas |
+<!-- Fuente local original: bloque L1105, líneas 2001-2001; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > J-19 — Recuperación tabular del PDDU-Cuauhtémoc — 26 de noviembre de 2026 > Resultado -->
+| Cuadro 17-B, pp. 97–107 | 64 bandas |
+<!-- Fuente local original: bloque L1106, líneas 2002-2002; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > J-19 — Recuperación tabular del PDDU-Cuauhtémoc — 26 de noviembre de 2026 > Resultado -->
+| Lista de acciones de la página 105 | 35 acciones |
+<!-- Fuente local original: bloque L1107, líneas 2004-2004; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > J-19 — Recuperación tabular del PDDU-Cuauhtémoc — 26 de noviembre de 2026 > Hallazgo técnico: recuperación mediante geometría real de la tabla -->
+#### Hallazgo técnico: recuperación mediante geometría real de la tabla
+<!-- Fuente local original: bloque L1108, líneas 2006-2006; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > J-19 — Recuperación tabular del PDDU-Cuauhtémoc — 26 de noviembre de 2026 > Hallazgo técnico: recuperación mediante geometría real de la tabla -->
+Durante la recuperación del Cuadro 17-B se identificó que el PDF fuente sí contiene una rejilla completa. El parser anterior descartaba esa geometría porque utilizaba umbrales demasiado altos (`min_height=50`, `min_width=200`).
+<!-- Fuente local original: bloque L1109, líneas 2008-2008; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > J-19 — Recuperación tabular del PDDU-Cuauhtémoc — 26 de noviembre de 2026 > Hallazgo técnico: recuperación mediante geometría real de la tabla -->
+Se corrigió `parse_cuadro17_programas` para trabajar con umbrales finos y recuperar la estructura mediante:
+<!-- Fuente local original: bloque L1110, líneas 2010-2010; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > J-19 — Recuperación tabular del PDDU-Cuauhtémoc — 26 de noviembre de 2026 > Hallazgo técnico: recuperación mediante geometría real de la tabla -->
+- bandas delimitadas por reglas horizontales;
+<!-- Fuente local original: bloque L1111, líneas 2011-2011; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > J-19 — Recuperación tabular del PDDU-Cuauhtémoc — 26 de noviembre de 2026 > Hallazgo técnico: recuperación mediante geometría real de la tabla -->
+- las cinco reglas verticales reales identificadas por página;
+<!-- Fuente local original: bloque L1112, líneas 2012-2012; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > J-19 — Recuperación tabular del PDDU-Cuauhtémoc — 26 de noviembre de 2026 > Hallazgo técnico: recuperación mediante geometría real de la tabla -->
+- límites de celdas basados en la geometría dibujada en el PDF.
+<!-- Fuente local original: bloque L1113, líneas 2014-2014; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > J-19 — Recuperación tabular del PDDU-Cuauhtémoc — 26 de noviembre de 2026 > Hallazgo técnico: recuperación mediante geometría real de la tabla -->
+Este procedimiento sustituyó la segmentación heurística anterior. Los overlays de las páginas 98 y 104 confirmaron que las bandas y columnas recuperadas coinciden con los bordes reales de la tabla.
+<!-- Fuente local original: bloque L1114, líneas 2016-2016; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > J-19 — Recuperación tabular del PDDU-Cuauhtémoc — 26 de noviembre de 2026 > Hallazgo técnico: recuperación mediante geometría real de la tabla -->
+**Conclusión técnica:** cuando un cuadro del PDF contiene una rejilla geométrica, se debe inspeccionar y utilizar primero esa geometría real —reglas horizontales y verticales— antes de recurrir a segmentación heurística por texto o tamaño de bloques. El método queda registrado como procedimiento exitoso y reutilizable para la recuperación de tablas y cuadros del corpus.
+<!-- Fuente local original: bloque L1115, líneas 2018-2018; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > J-19 — Recuperación tabular del PDDU-Cuauhtémoc — 26 de noviembre de 2026 > Validación y pendientes -->
+#### Validación y pendientes
+<!-- Fuente local original: bloque L1116, líneas 2020-2020; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > J-19 — Recuperación tabular del PDDU-Cuauhtémoc — 26 de noviembre de 2026 > Validación y pendientes -->
+La prueba `tests/validacion_cuadros_texto.py` verificó 6,213 tokens contra sus páginas fuente sin discrepancias, además de numeración y rangos de página.
+<!-- Fuente local original: bloque L1117, líneas 2022-2022; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > J-19 — Recuperación tabular del PDDU-Cuauhtémoc — 26 de noviembre de 2026 > Validación y pendientes -->
+Se generaron los informes:
+<!-- Fuente local original: bloque L1118, líneas 2023-2023; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > J-19 — Recuperación tabular del PDDU-Cuauhtémoc — 26 de noviembre de 2026 > Validación y pendientes -->
+- `auditoria_PDDU_cuadros.md`
+<!-- Fuente local original: bloque L1119, líneas 2024-2024; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > J-19 — Recuperación tabular del PDDU-Cuauhtémoc — 26 de noviembre de 2026 > Validación y pendientes -->
+- `inventario_cuadros_PDDU.md`
+<!-- Fuente local original: bloque L1120, líneas 2026-2026; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > J-19 — Recuperación tabular del PDDU-Cuauhtémoc — 26 de noviembre de 2026 > Validación y pendientes -->
+Se conservaron las evidencias visuales citadas en `tests/evidencia_pddu/`.
+<!-- Fuente local original: bloque L1121, líneas 2028-2028; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > J-19 — Recuperación tabular del PDDU-Cuauhtémoc — 26 de noviembre de 2026 > Validación y pendientes -->
+J-19 permanece en estado **🟡 Parcial**, porque requieren revisión humana:
+<!-- Fuente local original: bloque L1122, líneas 2029-2029; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > J-19 — Recuperación tabular del PDDU-Cuauhtémoc — 26 de noviembre de 2026 > Validación y pendientes -->
+- filas de continuación del Cuadro 17-B por celdas fusionadas (12 marcadas con `nota`);
+<!-- Fuente local original: bloque L1123, líneas 2030-2030; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > J-19 — Recuperación tabular del PDDU-Cuauhtémoc — 26 de noviembre de 2026 > Validación y pendientes -->
+- fila 3 del Cuadro 16, cuyo contenido atraviesa columnas en el original;
+<!-- Fuente local original: bloque L1124, líneas 2031-2031; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > J-19 — Recuperación tabular del PDDU-Cuauhtémoc — 26 de noviembre de 2026 > Validación y pendientes -->
+- duplicación parcial entre las páginas 105 y 106;
+<!-- Fuente local original: bloque L1125, líneas 2032-2032; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > J-19 — Recuperación tabular del PDDU-Cuauhtémoc — 26 de noviembre de 2026 > Validación y pendientes -->
+- formato de las filas 1–9 de inmuebles con uso autorizado.
+<!-- Fuente local original: bloque L1126, líneas 2034-2034; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > J-19 — Recuperación tabular del PDDU-Cuauhtémoc — 26 de noviembre de 2026 > Validación y pendientes -->
+El Cuadro 15 es el único conjunto del PDDU identificado como candidato inmediato a consulta estructurada de compatibilidad de uso de suelo. Esto no equivale a validación jurídica definitiva ni a confirmación de vigencia normativa.
+<!-- Fuente local original: bloque L1128, líneas 2038-2038; sección: 12. Estado de cierre de esta segunda parte > J-22 — Integración de recuperación estructurada — 27 de noviembre de 2026 -->
+## J-22 — Integración de recuperación estructurada — 27 de noviembre de 2026
+<!-- Fuente local original: bloque L1130, líneas 2042-2042; sección: 12. Estado de cierre de esta segunda parte > J-22 — Integración de recuperación estructurada — 27 de noviembre de 2026 > Resultado -->
+Se integró la recuperación estructurada de tablas al flujo de consulta de forma local, sin tocar Aurora, Terraform, Lambda desplegada ni frontend, y sin ejecutar cargas de datos ni commits.
+<!-- Fuente local original: bloque L1131, líneas 2044-2044; sección: 12. Estado de cierre de esta segunda parte > J-22 — Integración de recuperación estructurada — 27 de noviembre de 2026 > Resultado -->
+Cambios principales:
+<!-- Fuente local original: bloque L1132, líneas 2046-2046; sección: 12. Estado de cierre de esta segunda parte > J-22 — Integración de recuperación estructurada — 27 de noviembre de 2026 > Resultado -->
+- `retriever.py`: registro `INSTRUMENTOS_ESTRUCTURADOS` con PPCU Hipódromo (Tabla 22, zonas H/HCS) y PDDU Cuauhtémoc (Cuadro 15, zonas con CB en lugar de HCS); `resolve_instrumento()` resuelve el instrumento por zona exclusiva (CB→PDDU, HCS→PPCU) o por instrumento explícito, con PPCU como defecto para preservar el comportamiento previo; el SQL de `land_use_compatibility` quedó parametrizado por `documento_id`/`tabla_id`, de modo que una consulta nunca mezcla registros de instrumentos distintos; `retrieve_hybrid()` acepta `instrumento` y etiqueta cada fila estructurada con su documento, tabla, cita e instrumento.
+<!-- Fuente local original: bloque L1133, líneas 2047-2047; sección: 12. Estado de cierre de esta segunda parte > J-22 — Integración de recuperación estructurada — 27 de noviembre de 2026 > Resultado -->
+- `generar_respuesta.py`: la cita y el nombre de tabla de la evidencia estructurada se derivan del instrumento etiquetado en la fila (p. ej. "PDDU Cuauhtémoc, Cuadro 15"); las filas sin etiqueta previa conservan la cita "PPCU Hipódromo, Tabla 22" (regresión cubierta).
+<!-- Fuente local original: bloque L1134, líneas 2048-2048; sección: 12. Estado de cierre de esta segunda parte > J-22 — Integración de recuperación estructurada — 27 de noviembre de 2026 > Resultado -->
+- `lambda_function.py`: el cuerpo de la petición acepta el campo opcional `instrumento`; los parámetros estructurados siguen sin inferirse del texto.
+<!-- Fuente local original: bloque L1135, líneas 2049-2049; sección: 12. Estado de cierre de esta segunda parte > J-22 — Integración de recuperación estructurada — 27 de noviembre de 2026 > Resultado -->
+- `scripts/load_land_use_compatibility.py`: nueva validación local del Cuadro 15 (`--cuadro-15`), que verifica 118 filas, 826 celdas (283 permitido, 543 prohibido), las 7 zonificaciones del Cuadro 15 y las 10 notas de celda. La carga en Aurora está rechazada por diseño en este modo: la tabla actual no admite la zona CB ni conserva `notas_celda`, y el Cuadro 15 requiere su propia estrategia de `alias_busqueda`.
+<!-- Fuente local original: bloque L1137, líneas 2053-2053; sección: 12. Estado de cierre de esta segunda parte > J-22 — Integración de recuperación estructurada — 27 de noviembre de 2026 > Pruebas -->
+- `tests/test_retriever_multi_instrumento.py` (20 pruebas): enrutamiento CB/HCS, instrumento explícito, zonas no válidas por instrumento, conservación de estado literal y notas, etiquetado de procedencia, ausencia de coincidencias (`Table22NoRecords`), no mezcla de instrumentos, citas por instrumento y regresión del fallback.
+<!-- Fuente local original: bloque L1138, líneas 2054-2054; sección: 12. Estado de cierre de esta segunda parte > J-22 — Integración de recuperación estructurada — 27 de noviembre de 2026 > Pruebas -->
+- `tests/test_load_land_use_compatibility_cuadro15.py` (4 pruebas): validación del Cuadro 15 y rechazo de carga sin autorización.
+<!-- Fuente local original: bloque L1139, líneas 2055-2055; sección: 12. Estado de cierre de esta segunda parte > J-22 — Integración de recuperación estructurada — 27 de noviembre de 2026 > Pruebas -->
+- Regresión completa en verde: 136 pruebas unittest + 8 pytest del cargador + las pruebas pesadas de parser (265 s, lentitud preexistente del reprocesado del corpus).
+<!-- Fuente local original: bloque L1140, líneas 2057-2057; sección: 12. Estado de cierre de esta segunda parte > J-22 — Integración de recuperación estructurada — 27 de noviembre de 2026 > Estado y pendientes -->
+### Estado y pendientes
+<!-- Fuente local original: bloque L1143, líneas 2063-2063; sección: 12. Estado de cierre de esta segunda parte > Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026 -->
+## Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026
+<!-- Fuente local original: bloque L1144, líneas 2065-2065; sección: 12. Estado de cierre de esta segunda parte > Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026 > Frente A — Lógica de recuperación del Cuadro 15 (continuación J-22) -->
+### Frente A — Lógica de recuperación del Cuadro 15 (continuación J-22)
+<!-- Fuente local original: bloque L1145, líneas 2067-2069; sección: 12. Estado de cierre de esta segunda parte > Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026 > Frente A — Lógica de recuperación del Cuadro 15 (continuación J-22) -->
+Estado real de J-22 verificado: el enrutamiento por instrumento, el SQL
+parametrizado, el etiquetado de procedencia y las citas por instrumento ya
+estaban implementados y probados. Se completaron dos carencias reales:
+<!-- Fuente local original: bloque L1146, líneas 2071-2074; sección: 12. Estado de cierre de esta segunda parte > Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026 > Frente A — Lógica de recuperación del Cuadro 15 (continuación J-22) -->
+- `generar_respuesta.py`: `_get_nota()` ahora acepta el formato del Cuadro 15
+  (`notas_celda` dict por zonificación, p. ej. `{"H": [1]}`) además del formato
+  plano de la Tabla 22; el fragmento y la cita transmiten la nota de la celda
+  consultada sin reinterpretarla.
+<!-- Fuente local original: bloque L1147, líneas 2075-2077; sección: 12. Estado de cierre de esta segunda parte > Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026 > Frente A — Lógica de recuperación del Cuadro 15 (continuación J-22) -->
+- `retriever.py`: `retrieve_hybrid()` rechaza de forma controlada (antes de
+  consultar la base) las combinaciones instrumento/zonificación incompatibles
+  (p. ej. HCS con el Cuadro 15), con mensaje que no infiere estados.
+<!-- Fuente local original: bloque L1148, líneas 2079-2081; sección: 12. Estado de cierre de esta segunda parte > Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026 > Frente A — Lógica de recuperación del Cuadro 15 (continuación J-22) -->
+Pruebas: `tests/test_retriever_multi_instrumento.py` ampliado a 25 pruebas
+(notas por celda, fragmento, rechazo controlado sin consultar la base);
+regresión completa en verde (136 unittest + 8 pytest).
+<!-- Fuente local original: bloque L1149, líneas 2083-2086; sección: 12. Estado de cierre de esta segunda parte > Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026 > Frente A — Lógica de recuperación del Cuadro 15 (continuación J-22) -->
+Propuesta técnica documentada en `propuesta_carga_cuadro15.md`: DDL
+propuesto (CHECK de zonificación con CB, columna `nota_celda JSONB`, índice
+por instrumento), estrategia de `alias_busqueda` y plan de carga con
+rollback. NO se ejecutó ningún DDL ni carga; requiere autorización.
+<!-- Fuente local original: bloque L1150, líneas 2088-2088; sección: 12. Estado de cierre de esta segunda parte > Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026 > Frente B — Validación integral de las tres leyes -->
+### Frente B — Validación integral de las tres leyes
+<!-- Fuente local original: bloque L1151, líneas 2090-2092; sección: 12. Estado de cierre de esta segunda parte > Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026 > Frente B — Validación integral de las tres leyes -->
+Comprobaciones automáticas (scripts en scratchpad de sesión, PDF vía
+pymupdf vs extracted/reviewed/chunks): páginas, encabezados de artículos,
+secuencia y duplicados, cobertura de chunks, citas y marcas de revisión.
+<!-- Fuente local original: bloque L1152, líneas 2094-2094; sección: 12. Estado de cierre de esta segunda parte > Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026 > Frente B — Validación integral de las tres leyes -->
+**Ley de Establecimientos Mercantiles (5.4)**
+<!-- Fuente local original: bloque L1153, líneas 2095-2096; sección: 12. Estado de cierre de esta segunda parte > Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026 > Frente B — Validación integral de las tres leyes -->
+- Fuentes completas: PDF (62 pp., SHA-256 93b451f31ba0bfba…), extracted,
+  reviewed, 321 chunks. Páginas 62/62/62 sin páginas vacías.
+<!-- Fuente local original: bloque L1154, líneas 2097-2098; sección: 12. Estado de cierre de esta segunda parte > Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026 > Frente B — Validación integral de las tres leyes -->
+- Artículos 1–81 completos en PDF, reviewed y chunks (81/81); 321/321 chunks
+  con cita_legal; needs_review=true en 321/321.
+<!-- Fuente local original: bloque L1155, líneas 2099-2100; sección: 12. Estado de cierre de esta segunda parte > Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026 > Frente B — Validación integral de las tres leyes -->
+- Hallazgo menor: extracted trae "Artícu lo 55" partido; el contenido está
+  completo y el reviewed lo corrige. No bloquea.
+<!-- Fuente local original: bloque L1156, líneas 2101-2104; sección: 12. Estado de cierre de esta segunda parte > Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026 > Frente B — Validación integral de las tres leyes -->
+- Vigencia: publicada 20-ene-2011; última reforma 24-dic-2025 corroborada con
+  la Gaceta Oficial del 24-dic-2025 (PDF espejo PAOT:
+  https://paot.org.mx/centro/leyes/df/pdf/2025/GOCDMX%2024122025%20ESTABLE%20MERCA.pdf,
+  consultado 27-nov-2026).
+<!-- Fuente local original: bloque L1157, líneas 2105-2106; sección: 12. Estado de cierre de esta segunda parte > Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026 > Frente B — Validación integral de las tres leyes -->
+- Pendiente: el corpus no registra la invalidez del art. 4, fracción XIII bis
+  (Controversias Constitucionales 252–256/2023, G.O. CDMX 19-ene-2023).
+<!-- Fuente local original: bloque L1158, líneas 2107-2108; sección: 12. Estado de cierre de esta segunda parte > Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026 > Frente B — Validación integral de las tres leyes -->
+- Existencia de compilaciones oficiales posteriores (jul-2026) sugiere
+  confirmar que no haya reformas de 2026 aún no incorporadas.
+<!-- Fuente local original: bloque L1159, líneas 2110-2110; sección: 12. Estado de cierre de esta segunda parte > Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026 > Frente B — Validación integral de las tres leyes -->
+**Ley de Desarrollo Urbano del DF (5.1)**
+<!-- Fuente local original: bloque L1160, líneas 2111-2112; sección: 12. Estado de cierre de esta segunda parte > Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026 > Frente B — Validación integral de las tres leyes -->
+- Fuentes completas: PDF (69 pp., SHA-256 6309bb77b873f350…), extracted (69),
+  reviewed (60), 397 chunks.
+<!-- Fuente local original: bloque L1161, líneas 2113-2115; sección: 12. Estado de cierre de esta segunda parte > Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026 > Frente B — Validación integral de las tres leyes -->
+- Hallazgo 1: el reviewed omite las pp. 61–69 del PDF (transitorios y firmas
+  de los decretos de reforma; contenido normativo de transición, no artículos
+  de la ley).
+<!-- Fuente local original: bloque L1162, líneas 2116-2120; sección: 12. Estado de cierre de esta segunda parte > Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026 > Frente B — Validación integral de las tres leyes -->
+- Hallazgo 2 (corregible): los encabezados de los artículos 18, 60 y 90 traen
+  los dígitos partidos por OCR en reviewed/extracted ("1 8", "6 0", "9 0");
+  el contenido de esos artículos SÍ está en los chunks, pero dentro del chunk
+  del artículo previo y con el metadato `articulo` del anterior, por lo que
+  una cita "Artículo 18/60/90" no puede generarse desde el esquema actual.
+<!-- Fuente local original: bloque L1163, líneas 2121-2124; sección: 12. Estado de cierre de esta segunda parte > Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026 > Frente B — Validación integral de las tres leyes -->
+- Vigencia: publicada 15-jul-2010; última reforma 24-oct-2025 corroborada con
+  la Gaceta Oficial del 24-oct-2025 (PDF espejo PAOT:
+  https://paot.org.mx/centro/leyes/df/pdf/2025/GOCDMX%2024102025%20LDU.pdf y
+  síntesis SCJN, consultados 27-nov-2026).
+<!-- Fuente local original: bloque L1164, líneas 2126-2126; sección: 12. Estado de cierre de esta segunda parte > Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026 > Frente B — Validación integral de las tres leyes -->
+**Ley de Cultura Cívica (2.9)**
+<!-- Fuente local original: bloque L1165, líneas 2127-2128; sección: 12. Estado de cierre de esta segunda parte > Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026 > Frente B — Validación integral de las tres leyes -->
+- Fuentes completas: PDF (59 pp., SHA-256 f67b7b592b53eacf…), extracted,
+  reviewed, 452 chunks. Páginas 59/59/59.
+<!-- Fuente local original: bloque L1166, líneas 2129-2131; sección: 12. Estado de cierre de esta segunda parte > Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026 > Frente B — Validación integral de las tres leyes -->
+- Artículos: 137 encabezados numéricos (1–142) más "28 BIS". Los huecos
+  29, 30, 34, 47 y 73 existen en el propio texto publicado (TEXTO VIGENTE);
+  no son omisiones de extracción. Chunks cubren 137/137.
+<!-- Fuente local original: bloque L1167, líneas 2132-2138; sección: 12. Estado de cierre de esta segunda parte > Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026 > Frente B — Validación integral de las tres leyes -->
+- Vigencia: publicada 07-jun-2019 (verificada). El corpus declara última
+  reforma 10-abr-2026, pero existe al menos un decreto posterior publicado en
+  la G.O. CDMX el 21-ago-2026 que reforma el art. 31, el cuadro del art. 32 y
+  disposiciones relativas al art. 29, fracc. III y IV
+  (http://centro.paot.org.mx/centro/leyes/df/pdf/2026/GOCDMX_210826_CIVICA.pdf,
+  consultado 27-nov-2026). La versión del corpus quedó atrás de esa reforma:
+  vigencia PENDIENTE de actualización.
+<!-- Fuente local original: bloque L1168, líneas 2140-2140; sección: 12. Estado de cierre de esta segunda parte > Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026 > Distinción registrada -->
+### Distinción registrada
+<!-- Fuente local original: bloque L1169, líneas 2142-2142; sección: 12. Estado de cierre de esta segunda parte > Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026 > Distinción registrada -->
+- Integridad técnica (archivo = fuente): validada para las tres leyes.
+<!-- Fuente local original: bloque L1170, líneas 2143-2144; sección: 12. Estado de cierre de esta segunda parte > Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026 > Distinción registrada -->
+- Integridad de extracción: validada LEM y LCC; PARCIAL para LDU (páginas de
+  transitorios omitidas y metadato de artículo incorrecto en 18/60/90).
+<!-- Fuente local original: bloque L1171, líneas 2145-2147; sección: 12. Estado de cierre de esta segunda parte > Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026 > Distinción registrada -->
+- Vigencia normativa: LEM verificada al corte 24-dic-2025 (pendiente
+  confirmar reformas 2026); LDU verificada al corte 24-oct-2025; LCC
+  PENDIENTE (reforma 21-ago-2026 no incorporada).
+<!-- Fuente local original: bloque L1172, líneas 2148-2149; sección: 12. Estado de cierre de esta segunda parte > Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026 > Distinción registrada -->
+- Revisión jurídica humana: PENDIENTE en las tres (todos los chunks traen
+  needs_review=true; ninguna validación técnica la sustituye).
+<!-- Fuente local original: bloque L1176, líneas 2162-2162; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 -->
+## Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026
+<!-- Fuente local original: bloque L1177, líneas 2164-2168; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 -->
+**Alcance:** verificación final de M1 contra las fuentes primarias (PDF con pymupdf), en modo
+solo lectura: sin comandos git, sin Aurora, sin embeddings, sin retriever/Lambda/frontend.
+Tres auditorías paralelas (PPCU, PDDU, tres leyes) ejecutadas por agentes de solo lectura;
+los informes completos se conservan en los scratchpad de sesión y sus hallazgos quedan
+registrados en `ajustes_pendientes.md` (J-26 actualizado, J-27 y J-28 nuevos).
+<!-- Fuente local original: bloque L1178, líneas 2170-2170; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 > PPCU Hipódromo -->
+### PPCU Hipódromo
+<!-- Fuente local original: bloque L1179, líneas 2172-2177; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 > PPCU Hipódromo -->
+- PDF sin cambios (SHA `aec2baafa3dcd3fcdcccccf60ea78128c3621c39554bc9e048ce3e47a86309d5`, 122 pp);
+  `extracted.txt` sin cambios. `reviewed.txt` y `reviewed_chunks.json` actuales difieren de los SHAs
+  registrados en `auditoria_PPCU_indice.md` (12-nov-2026): corresponden a una regeneración local
+  posterior (76 chunks vs 52) que CORRIGIÓ las 9 omisiones (1.8, 1.14, 3.4.1, 3.6, 3.10, 4.2, 4.4,
+  V, VI) y las fusiones (II/III/IV, 1.24.4, 3.14, 4.4). Los SHAs del informe del índice quedaron
+  desactualizados (hallazgo de registro, no de contenido).
+<!-- Fuente local original: bloque L1180, líneas 2178-2180; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 > PPCU Hipódromo -->
+- Tabla 23: NO existe en el PDF (barrido exhaustivo de las 122 páginas: 0 rótulos "Tabla 23";
+  la numeración salta de la Tabla 22 en p. 80 a la Tabla 24 en p. 89). La ausencia de
+  `tabla_23.json` es correcta.
+<!-- Fuente local original: bloque L1181, líneas 2181-2182; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 > PPCU Hipódromo -->
+- Tabla 20 "Normatividad por vialidad" (pp. 60–61): 10 filas idénticas celda a celda en
+  `tablas_estructuradas/PPCU_Hipodromo_tabla_20.json`, reviewed y chunks.
+<!-- Fuente local original: bloque L1184, líneas 2197-2197; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 > PDDU Cuauhtémoc -->
+### PDDU Cuauhtémoc
+<!-- Fuente local original: bloque L1185, líneas 2199-2200; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 > PDDU Cuauhtémoc -->
+- PDF sin cambios (SHA `ab2966c6bdab395075a77601d1a81034ecbcd53afe22c1fcc32978af6f03cc66`, 316 pp).
+  reviewed 314/316 marcadores (faltan pp. 2–3); chunks 13, cobertura 98.59%.
+<!-- Fuente local original: bloque L1186, líneas 2201-2203; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 > PDDU Cuauhtémoc -->
+- Cuadro 15 (pp. 64–74): 118 filas, 826 celdas, 7 zonas (H, HO, HC, HM, CB, E, EA), 283
+  permitido / 543 prohibido / 0 por validar, notas literales; spot-check geométrico 84/84 celdas
+  coinciden; primera y última actividad coinciden con el orden del PDF.
+<!-- Fuente local original: bloque L1187, líneas 2204-2204; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 > PDDU Cuauhtémoc -->
+- Cuadro 16 (pp. 93–94): 5/5 filas; encabezado literal "Usos Permitido" (sic) conservado.
+<!-- Fuente local original: bloque L1188, líneas 2205-2205; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 > PDDU Cuauhtémoc -->
+- Inmuebles uso autorizado (pp. 89–93): 63 filas, numeración 1–63 completa; 5/5 spot-checks.
+<!-- Fuente local original: bloque L1189, líneas 2206-2210; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 > PDDU Cuauhtémoc -->
+- Cuadro 17 (pp. 97–107): parte A 3 filas, parte B 64 bandas (p. 105 correctamente sin bandas),
+  lista de p. 105 con 35 entradas. CONFIRMADO: el PDF no contiene los rótulos "17-A" ni "17-B"
+  (0 ocurrencias en 316 pp.; "Cuadro 17" aparece 1 vez, p. 97): son denominaciones de los
+  derivados, no de la fuente. Duplicación parcial pp. 105–106 documentada (2 entradas casi
+  literales + 1 parafraseada).
+<!-- Fuente local original: bloque L1190, líneas 2211-2213; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 > PDDU Cuauhtémoc -->
+- Zonificación CB: representada en cuadro_15.json (118 celdas), en reviewed.txt (definición
+  "Centro de Barrio (CB)" p. 63 y 16 tokens) y en el chunk `15f8544676bd`. Ningún índice
+  de sección (I–IX) ausente del reviewed.
+<!-- Fuente local original: bloque L1191, líneas 2214-2214; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 > PDDU Cuauhtémoc -->
+- Contenido celda a celda: 0 discrepancias en los spot-checks (84+5+5+parte A).
+<!-- Fuente local original: bloque L1192, líneas 2216-2216; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 > Ley de Establecimientos Mercantiles (5.4) -->
+### Ley de Establecimientos Mercantiles (5.4)
+<!-- Fuente local original: bloque L1193, líneas 2218-2221; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 > Ley de Establecimientos Mercantiles (5.4) -->
+- PDF 62 pp (SHA `93b451f31ba0bfbafc1c5e679271e79a46ef192ff15b9a3bc9219e2e5f3750e1`);
+  extracted y reviewed 62/62. Artículos 1–81 completos y en orden en PDF, extracted, reviewed
+  y chunks. "Artícu lo 55" (extracted) reparado en reviewed y con metadato `articulo='55'`
+  correcto en chunks.
+<!-- Fuente local original: bloque L1194, líneas 2222-2223; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 > Ley de Establecimientos Mercantiles (5.4) -->
+- HALLAZGO (J-28): los transitorios de la Ley y de 8 decretos de reforma (PDF pp. 47–62) no
+  tienen ningún chunk. Portada: publicada 20-ene-2011; última reforma 24-dic-2025 (literal).
+<!-- Fuente local original: bloque L1195, líneas 2224-2225; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 > Ley de Establecimientos Mercantiles (5.4) -->
+- Vigencia: confirmado que existen reformas de 2026 no incorporadas al corte del corpus
+  (J-26): adición publicada en la G.O. CDMX el 23-jul-2026 (compilación PAOT del 23-07-2026).
+<!-- Fuente local original: bloque L1196, líneas 2227-2227; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 > Ley de Desarrollo Urbano del DF (5.1) -->
+### Ley de Desarrollo Urbano del DF (5.1)
+<!-- Fuente local original: bloque L1197, líneas 2229-2232; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 > Ley de Desarrollo Urbano del DF (5.1) -->
+- PDF 69 pp (SHA `6309bb77b873f350833c83e7061514918c6c63bae80a313b4be0005c67594321`);
+  extracted 69/69 y reviewed 69/69: el registro previo de que el reviewed omitía pp. 61–69
+  NO corresponde al archivo actual (regenerado localmente; transitorios y firmas verificados
+  contra el PDF, idénticos salvo 1 acento). HALLAZGO (J-28): esos transitorios siguen sin chunks.
+<!-- Fuente local original: bloque L1198, líneas 2233-2236; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 > Ley de Desarrollo Urbano del DF (5.1) -->
+- Arts. 18/60/90: encabezados partidos por OCR en extracted ("Artículo 1 8.", "6 0", "9 0");
+  reviewed reparó 18 y 60, "Artículo 9 0" sigue partido; los tres artículos NO tienen chunk ni
+  metadato propio (contenido en chunks con `articulo` '17', '59' y '89'). Portada: publicado
+  15-jul-2010; última reforma 24-oct-2025 (literal).
+<!-- Fuente local original: bloque L1199, líneas 2237-2238; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 > Ley de Desarrollo Urbano del DF (5.1) -->
+- Vigencia: decreto que reforma el art. 59 publicado en la G.O. CDMX el 22-jul-2026,
+  posterior al corte del corpus (J-26).
+<!-- Fuente local original: bloque L1200, líneas 2240-2240; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 > Ley de Cultura Cívica (2.9) -->
+### Ley de Cultura Cívica (2.9)
+<!-- Fuente local original: bloque L1201, líneas 2242-2246; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 > Ley de Cultura Cívica (2.9) -->
+- PDF 59 pp (SHA `f67b7b592b53eacfaa99b5b49646aa054f784ee67029ce94a9673f846b229a87`);
+  extracted y reviewed 59/59. El PDF contiene los artículos 1–142 + 28 BIS SIN huecos: los
+  "huecos" 29/30/34/47/73 de la revisión previa existen en la fuente con encabezados
+  malformados ("Artículo. 29.-", "Articulo. 30.-", "Artículo. 34.-", "Artículo.47.-",
+  "Artículo73.-") que rompían la extracción; solo el 29 quedó normalizado en reviewed.
+<!-- Fuente local original: bloque L1202, líneas 2247-2248; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 > Ley de Cultura Cívica (2.9) -->
+- Arts. 29 y 31: idénticos al PDF en reviewed; el 31 tiene chunk propio con metadato correcto;
+  el 29 está absorbido en el chunk del art. 28 (J-28).
+<!-- Fuente local original: bloque L1203, líneas 2249-2251; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 > Ley de Cultura Cívica (2.9) -->
+- Tabla del art. 32 (pp. 20–21): reconstruida con coordenadas del PDF; texto corrido en
+  reviewed/chunks conserva TODOS los tokens (ninguna fila perdida); chunk `53a375f01978` con
+  metadato '32' correcto. No existe archivo estructurado de esta tabla.
+<!-- Fuente local original: bloque L1204, líneas 2252-2254; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 > Ley de Cultura Cívica (2.9) -->
+- HALLAZGO (J-28): 13 chunks del art. 47 llevan `articulo='46'` y el contenido real del
+  art. 46 está ausente de los chunks. HALLAZGO (J-28): `fecha_publicacion='2017-12-29'` en los
+  452 chunks no coincide con la portada ("EL 07 DE JUNIO DE 2019").
+<!-- Fuente local original: bloque L1205, líneas 2255-2256; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 > Ley de Cultura Cívica (2.9) -->
+- Vigencia: el decreto del 21-ago-2026 (arts. 31, cuadro del 32, relativo del 29 fracc. III/IV)
+  sigue sin incorporarse (J-26). Portada: publicada 07-jun-2019; última reforma 10-abr-2026 (literal).
+<!-- Fuente local original: bloque L1206, líneas 2258-2258; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 > Estado M1 -->
+### Estado M1
+<!-- Fuente local original: bloque L1207, líneas 2260-2263; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 > Estado M1 -->
+- Los cinco instrumentos fueron revisados y sus tablas/cuadros cotejados contra fuente, con
+  evidencia rastreable (SHAs, páginas, conteos, spot-checks). Inventario completo: PPCU 23
+  rótulos de tabla (1–22 y 24, sin Tabla 23) + tabla de acciones prioritarias + 24 gráficos;
+  PDDU Cuadros 1–17 + Gráficos 1–6 + mapas (pp. 112–123) + Anexo (pp. 124–315).
+<!-- Fuente local original: bloque L1208, líneas 2264-2268; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 > Estado M1 -->
+- No se modificó ningún archivo del repositorio en esta revisión (solo este registro documental).
+  Las correcciones identificadas quedaron registradas como bloqueos explícitos (J-27, J-28)
+  porque requieren decisión de canon, regeneración vía procesador o acceso a Aurora (prohibido
+  en M1). Revisión jurídica humana: pendiente en los cinco instrumentos. Ninguna versión se
+  declara jurídicamente vigente más allá de lo literal de las portadas y las fuentes oficiales citadas.
+<!-- Fuente local original: bloque L1209, líneas 2270-2270; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) -->
+## 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9)
+<!-- Fuente local original: bloque L1210, líneas 2272-2272; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Decisiones previas del usuario -->
+### Decisiones previas del usuario
+<!-- Fuente local original: bloque L1211, líneas 2274-2278; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Decisiones previas del usuario -->
+- J-27 (Tabla 22 PPCU): resuelto por corrección manual del usuario (JSON raíz con 79
+  actividades / 553 celdas / 401 prohibido). No se tocó la Tabla 22 ni sus JSON; no se
+  sincronizó Aurora. Los tests de `test_load_land_use_compatibility.py` se alinearon a los
+  valores corregidos como consecuencia documentada (78→79, 546→553, 394→401,
+  actividad_064→065 en las filas `permitido (**)`).
+<!-- Fuente local original: bloque L1212, líneas 2279-2281; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Decisiones previas del usuario -->
+- J-26 (actualización de versiones normativas): postergado por decisión del usuario. Se
+  trabaja con las versiones de los PDF ya presentes en el corpus; no se incorporan reformas
+  posteriores ni se alteran fechas/metadatos para simular vigencia.
+<!-- Fuente local original: bloque L1213, líneas 2283-2283; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Cambios en el procesador (`legal_document_processor.py`, marca J-28) -->
+### Cambios en el procesador (`legal_document_processor.py`, marca J-28)
+<!-- Fuente local original: bloque L1214, líneas 2285-2288; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Cambios en el procesador (`legal_document_processor.py`, marca J-28) -->
+1. `PUBLICACION_RE`: acepta `PUBLICADA`/`PUBLICADO` (la portada de LDU dice "PUBLICADO") y
+   días con dígito partido ("EL 0 7"); `extract_document_dates` ahora busca solo en los
+   primeros 2000 caracteres (portada), para no caer en fechas de leyes abrogadas citadas en
+   transitorios (LCC 2017-12-29; LDU 29-ene-1996).
+<!-- Fuente local original: bloque L1215, líneas 2289-2290; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Cambios en el procesador (`legal_document_processor.py`, marca J-28) -->
+2. `ARTICULO_RE` tolera encabezados malformados del propio PDF de LCC ("Artículo.47.-",
+   "Artículo73.-", "Articulo. 30.-").
+<!-- Fuente local original: bloque L1216, líneas 2291-2293; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Cambios en el procesador (`legal_document_processor.py`, marca J-28) -->
+3. Nueva reparación de dígitos partidos en encabezados ("Artículo 9 0."→"Artículo 90.",
+   "Artículo 2 4 Ter."→"Artículo 24 Ter.", "Artículo 4 3."→"Artículo 43."), verificada
+   contra los PDF (la fuente trae los encabezados limpios).
+<!-- Fuente local original: bloque L1217, líneas 2294-2294; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Cambios en el procesador (`legal_document_processor.py`, marca J-28) -->
+4. Nueva sección de transitorios: corte en el primer marcador `TRANSITORIOS( DEL DECRETO)?
+<!-- Fuente local original: bloque L1218, líneas 2295-2297; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Cambios en el procesador (`legal_document_processor.py`, marca J-28) -->
+   + ordinal` posterior al primer artículo; cada bloque (ley + cada decreto de reforma) se
+   emite como chunk con `articulo=None`, `contexto_superior='Transitorios'` y
+   `needs_review=True`.
+<!-- Fuente local original: bloque L1219, líneas 2298-2302; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Cambios en el procesador (`legal_document_processor.py`, marca J-28) -->
+5. `split_fracciones`: el preámbulo (texto entre el encabezado del artículo y su primera
+   fracción) se conserva adjunto a la fracción I. Antes se descartaba: esto recuperó la
+   fracción I "Gobierno;" del art. 71 de Alcaldías, las fracciones I ("Agua;") de los arts.
+   35 y 113 del Reglamento de Auditorías, y el texto propio del art. 42 de la Ley Ambiental
+   (cuyas fracciones I–IX estaban mis-atribuidas al 42 cuando son del 43).
+<!-- Fuente local original: bloque L1220, líneas 2304-2304; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Correcciones en archivos fuente (artefactos de extracción, respaldadas por PDF) -->
+### Correcciones en archivos fuente (artefactos de extracción, respaldadas por PDF)
+<!-- Fuente local original: bloque L1221, líneas 2306-2307; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Correcciones en archivos fuente (artefactos de extracción, respaldadas por PDF) -->
+- `LEY_DE_DESARROLLO_URBANO_DEL_DF_5.1_reviewed.txt`: "JU LIO"→"JULIO",
+  "Artículo 9 0."→"Artículo 90.", "Artículo 2 4 Ter."→"Artículo 24 Ter.".
+<!-- Fuente local original: bloque L1222, líneas 2308-2308; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Correcciones en archivos fuente (artefactos de extracción, respaldadas por PDF) -->
+- `LEY_DE_CULTURA_CIVICA_..._2.9_reviewed.txt`: "EL 0 7"→"EL 07".
+<!-- Fuente local original: bloque L1223, líneas 2309-2311; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Correcciones en archivos fuente (artefactos de extracción, respaldadas por PDF) -->
+- `LEY_DE_ESTABLECIMIENTOS_MERCANTILES_..._5.4_extracted.txt`:
+  "TRANSITOR IOS"→"TRANSITORIOS" (el PDF trae "TRANSITORIOS" limpio; el reviewed ya estaba
+  limpio).
+<!-- Fuente local original: bloque L1224, líneas 2313-2313; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Archivos regenerados (solo los 3 afectados; respaldos `.backup-20261201-195542.j28`) -->
+### Archivos regenerados (solo los 3 afectados; respaldos `.backup-20261201-195542.j28`)
+<!-- Fuente local original: bloque L1225, líneas 2315-2317; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Archivos regenerados (solo los 3 afectados; respaldos `.backup-20261201-195542.j28`) -->
+- `LEY_DE_ESTABLECIMIENTOS_MERCANTILES_PARA_LA_CDMX_5.4_reviewed_chunks.json`: 321→343
+  chunks; 22 bloques de transitorios (antes pegados al art. 81, ~50,530 chars; el art. 81
+  ahora tiene 292); fecha_publicacion 2011-01-20, reforma 2025-12-24.
+<!-- Fuente local original: bloque L1226, líneas 2318-2320; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Archivos regenerados (solo los 3 afectados; respaldos `.backup-20261201-195542.j28`) -->
+- `LEY_DE_DESARROLLO_URBANO_DEL_DF_5.1_reviewed_chunks.json`: 397→418; 18 bloques de
+  transitorios; arts. 18/60/90 con chunk y metadato propios (antes en '17'/'59'/'89');
+  fecha_publicacion 2010-07-15 (requirió aceptar "PUBLICADO"), reforma 2025-10-24.
+<!-- Fuente local original: bloque L1227, líneas 2321-2324; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Archivos regenerados (solo los 3 afectados; respaldos `.backup-20261201-195542.j28`) -->
+- `LEY_DE_CULTURA_CIVICA_..._2.9_reviewed_chunks.json`: 452→489; 15 bloques de
+  transitorios; arts. 46 (1 chunk, recuperado — antes ausente) y 47 (13 chunks, antes con
+  `articulo='46'`) separados y con metadato correcto; fecha_publicacion 2019-06-07
+  (portada del PDF: "EL 07 DE JUNIO DE 2019"), reforma 2026-04-10 (literal de portada).
+<!-- Fuente local original: bloque L1228, líneas 2326-2326; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Validaciones ejecutadas -->
+### Validaciones ejecutadas
+<!-- Fuente local original: bloque L1229, líneas 2328-2333; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Validaciones ejecutadas -->
+- Auditoría de los 17 documentos con `CONTEO_BASELINE`: en 12, delta == bloques de
+  transitorios exactamente. En los 5 restantes cada chunk extra/faltante se verificó contra
+  la fuente y resultó ser corrección (recuperos descritos arriba y en J-28 de
+  `ajustes_pendientes.md`); en REGTO Verificación el único chunk eliminado era el phantom
+  (93, None) que contenía el art. 93 ("Se deroga") + los transitorios pegados y mal
+  etiquetados. `CONTEO_BASELINE` actualizado con los 17 conteos nuevos.
+<!-- Fuente local original: bloque L1230, líneas 2334-2335; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Validaciones ejecutadas -->
+- Spot-checks contra PDF con pymupdf: LDU arts. 18/60/90 y TRANSITORIOS PRIMERO; LCC arts.
+  46/47 y portada 07-jun-2019; LEM TRANSITORIOS PRIMERO — todos coinciden.
+<!-- Fuente local original: bloque L1231, líneas 2336-2337; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Validaciones ejecutadas -->
+- Sin `chunk_id` duplicados en los 3 JSON regenerados. Cobertura de texto: LEM +6,820,
+  LDU +43,927, LCC +5,301 caracteres respecto de los JSON anteriores.
+<!-- Fuente local original: bloque L1232, líneas 2338-2341; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Validaciones ejecutadas -->
+- Verificación por mtime: solo los 3 chunks JSON de J-28 fueron modificados; los 17
+  restantes conservan sus fechas originales. `PPCU_Hipodromo_tabla_22.json` (30-nov) y
+  `documentos_config.json` (26-nov) intactos. La ruta PDDU/PPCU del procesador no usa
+  ninguna función modificada.
+<!-- Fuente local original: bloque L1233, líneas 2342-2347; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Validaciones ejecutadas -->
+- Tests: `test_load_land_use_compatibility.py` 3/3; `test_parser_ppcu_correccion.py` 20/22
+  (los 2 fallos — secciones 76 vs 78 y 7.3.x vs 8.3.x del PPCU — son PREEXISTENTES frente
+  al reviewed regenerado en la revisión M1, la ruta PPCU no fue tocada por J-28);
+  `test_conteos_baseline` no es ejecutable dentro del límite de tiempo de esta sesión
+  (procesa 17 documentos con NER), pero sus 17 aserciones se verificaron con la auditoría
+  independiente antes descrita.
+<!-- Fuente local original: bloque L1234, líneas 2349-2349; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Observaciones registradas (fuera del alcance J-28, sin corregir) -->
+### Observaciones registradas (fuera del alcance J-28, sin corregir)
+<!-- Fuente local original: bloque L1235, líneas 2351-2351; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Observaciones registradas (fuera del alcance J-28, sin corregir) -->
+- Artículos BIS/TER sin distinción en el campo `articulo` (la regex captura solo dígitos).
+<!-- Fuente local original: bloque L1236, líneas 2352-2354; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Observaciones registradas (fuera del alcance J-28, sin corregir) -->
+- Artículos cuyo texto completo es menor a 10 caracteres ("Se deroga") se descartan por el
+  filtro `len < 10` del bucle de chunks: REGTO Verificación arts. 89–93 (89–92 ya faltaban
+  antes de J-28; el 93 solo existía como chunk phantom con transitorios pegados).
+<!-- Fuente local original: bloque L1237, líneas 2355-2356; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Observaciones registradas (fuera del alcance J-28, sin corregir) -->
+- El texto previo al artículo 1 (portada + decreto de expedición) no genera chunks en las
+  tres leyes.
+<!-- Fuente local original: bloque L1238, líneas 2357-2358; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Observaciones registradas (fuera del alcance J-28, sin corregir) -->
+- `LEY_DE_DESARROLLO_URBANO_DEL_DF_5.1_extracted.txt` conserva "Artículo 1 8"/"6 0"/"9 0"
+  (no es consumido por el pipeline; el reviewed ya está reparado).
+<!-- Fuente local original: bloque L1239, líneas 2359-2360; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Observaciones registradas (fuera del alcance J-28, sin corregir) -->
+- Fallos preexistentes del baseline PPCU en tests (secciones 76 vs 78; 7.3.x vs 8.3.x),
+  correspondientes a la revisión M1 de ese instrumento.
+<!-- Fuente local original: bloque L1240, líneas 2362-2362; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Confirmaciones -->
+### Confirmaciones
+<!-- Fuente local original: bloque L1241, líneas 2364-2364; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Confirmaciones -->
+- No se ejecutó ningún comando Git.
+<!-- Fuente local original: bloque L1242, líneas 2365-2366; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Confirmaciones -->
+- No se modificó Aurora PostgreSQL, embeddings, retriever, Lambda, API, frontend ni
+  infraestructura AWS.
+<!-- Fuente local original: bloque L1243, líneas 2367-2367; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Confirmaciones -->
+- J-27 no fue modificado (solo documentado como resuelto por el usuario).
+<!-- Fuente local original: bloque L1244, líneas 2368-2368; sección: 12. Estado de cierre de esta segunda parte > 1-dic-2026 — J-28: corrección del procesador y regeneración de chunks (LEM 5.4, LDU 5.1, LCC 2.9) > Confirmaciones -->
+- J-26 no fue actualizado (solo documentado como postergado por el usuario).
+<!-- Fuente local original: bloque L1245, líneas 2370-2370; sección: 12. Estado de cierre de esta segunda parte > 4-dic-2026 — Revisión humana de los diez elementos pendientes/parciales del PPCU Hipódromo -->
+## 4-dic-2026 — Revisión humana de los diez elementos pendientes/parciales del PPCU Hipódromo
+<!-- Fuente local original: bloque L1246, líneas 2372-2373; sección: 12. Estado de cierre de esta segunda parte > 4-dic-2026 — Revisión humana de los diez elementos pendientes/parciales del PPCU Hipódromo -->
+El usuario realizó directamente la comprobación visual del PDF fuente
+`leyes_cdmx/PPCU_Hipodromo.pdf`. Resultados por elemento:
+<!-- Fuente local original: bloque L1247, líneas 2375-2375; sección: 12. Estado de cierre de esta segunda parte > 4-dic-2026 — Revisión humana de los diez elementos pendientes/parciales del PPCU Hipódromo -->
+| Elemento | Pág. PDF | Resultado de la revisión humana |
+<!-- Fuente local original: bloque L1249, líneas 2377-2377; sección: 12. Estado de cierre de esta segunda parte > 4-dic-2026 — Revisión humana de los diez elementos pendientes/parciales del PPCU Hipódromo -->
+| `PPCU_Hipodromo_tabla_08.json` (Salud) | 35 | Conforme con observación: el PDF contiene literalmente la errata «Sinaloa s/Nuevo»; se conserva como texto fuente. |
+<!-- Fuente local original: bloque L1250, líneas 2378-2378; sección: 12. Estado de cierre de esta segunda parte > 4-dic-2026 — Revisión humana de los diez elementos pendientes/parciales del PPCU Hipódromo -->
+| `PPCU_Hipodromo_tabla_09.json` (Educación) | 36–37 | Conforme con observación: domicilios correctamente extraídos. Algunos campos `Establecimiento` están vacíos en la fuente; el contexto permite inferir el tipo (p. ej. `Cozumel #55`, nombre `Cuauhtémoc`, aparentemente jardín de niños). Enriquecimiento semántico registrado como J-29, sin alterar el dato literal. |
+<!-- Fuente local original: bloque L1251, líneas 2379-2379; sección: 12. Estado de cierre de esta segunda parte > 4-dic-2026 — Revisión humana de los diez elementos pendientes/parciales del PPCU Hipódromo -->
+| `PPCU_Hipodromo_tabla_11.json` (Admón. Pública) | 40 | Conforme: las nueve filas y sus nombres están correctamente extraídos. |
+<!-- Fuente local original: bloque L1252, líneas 2380-2380; sección: 12. Estado de cierre de esta segunda parte > 4-dic-2026 — Revisión humana de los diez elementos pendientes/parciales del PPCU Hipódromo -->
+| `instrumentacion_fisico_natural.json` | 111–112 | Atribución confirmada: el fragmento «Dirección General de Construcción y Operación Hidráulica) programará y erogará los recursos necesarios, para completar las acciones que se describen en el apartado correspondiente a la estrategia.» corresponde al subprograma «Mejoramiento Ambiental, Renovación de Areas Verdes, Manejo y Mantenimiento de Areas Verdes, Manejo y Mantenimiento del Parque México». |
+<!-- Fuente local original: bloque L1253, líneas 2381-2381; sección: 12. Estado de cierre de esta segunda parte > 4-dic-2026 — Revisión humana de los diez elementos pendientes/parciales del PPCU Hipódromo -->
+| `instrumentacion_equipamiento.json` | 112 | Conforme con observación: el fragmento de la Dirección General de Construcción y Operación Hidráulica corresponde al mismo subprograma del registro anterior. |
+<!-- Fuente local original: bloque L1254, líneas 2382-2382; sección: 12. Estado de cierre de esta segunda parte > 4-dic-2026 — Revisión humana de los diez elementos pendientes/parciales del PPCU Hipódromo -->
+| `instrumentacion_vialidad_transporte.json` | 112 | Conforme: la extracción de la tabla es correcta. |
+<!-- Fuente local original: bloque L1255, líneas 2383-2383; sección: 12. Estado de cierre de esta segunda parte > 4-dic-2026 — Revisión humana de los diez elementos pendientes/parciales del PPCU Hipódromo -->
+| `instrumentacion_imagen_urbana_espacio_publico.json` | 113 | Conforme con observación: el PDF dice «Baquetas»; el usuario confirma que es errata y debe normalizarse a «Banquetas», conservando el texto literal original. Registrado como J-30. |
+<!-- Fuente local original: bloque L1256, líneas 2384-2384; sección: 12. Estado de cierre de esta segunda parte > 4-dic-2026 — Revisión humana de los diez elementos pendientes/parciales del PPCU Hipódromo -->
+| `instrumentacion_sitios_patrimoniales.json` | 113 | Conforme: la extracción de la celda extensa es correcta. |
+<!-- Fuente local original: bloque L1257, líneas 2385-2385; sección: 12. Estado de cierre de esta segunda parte > 4-dic-2026 — Revisión humana de los diez elementos pendientes/parciales del PPCU Hipódromo -->
+| `instrumentacion_estructura_urbana.json` | 114 | Conforme: las tres filas están correctamente extraídas. |
+<!-- Fuente local original: bloque L1258, líneas 2386-2386; sección: 12. Estado de cierre de esta segunda parte > 4-dic-2026 — Revisión humana de los diez elementos pendientes/parciales del PPCU Hipódromo -->
+| `instrumentacion_infraestructura.json` | 114 | Conforme: la última línea está correctamente extraída. |
+<!-- Fuente local original: bloque L1259, líneas 2388-2388; sección: 12. Estado de cierre de esta segunda parte > 4-dic-2026 — Revisión humana de los diez elementos pendientes/parciales del PPCU Hipódromo -->
+Notas de alcance:
+<!-- Fuente local original: bloque L1260, líneas 2390-2391; sección: 12. Estado de cierre de esta segunda parte > 4-dic-2026 — Revisión humana de los diez elementos pendientes/parciales del PPCU Hipódromo -->
+- Los diez elementos quedan con revisión humana al 4-dic-2026. No se volverá a pedir su
+  cotejo visual salvo evidencia concreta de una inconsistencia.
+<!-- Fuente local original: bloque L1261, líneas 2392-2393; sección: 12. Estado de cierre de esta segunda parte > 4-dic-2026 — Revisión humana de los diez elementos pendientes/parciales del PPCU Hipódromo -->
+- La revisión humana confirma fidelidad documental; NO equivale a aprobar la estructura de
+  los JSON ni su utilidad para recuperación RAG.
+<!-- Fuente local original: bloque L1262, líneas 2394-2395; sección: 12. Estado de cierre de esta segunda parte > 4-dic-2026 — Revisión humana de los diez elementos pendientes/parciales del PPCU Hipódromo -->
+- No se modificó el manifiesto ni ningún JSON. La actualización de estados del manifiesto se
+  realizará durante la consolidación formal de M1, una vez revisados los demás pendientes.
+<!-- Fuente local original: bloque L1263, líneas 2396-2398; sección: 12. Estado de cierre de esta segunda parte > 4-dic-2026 — Revisión humana de los diez elementos pendientes/parciales del PPCU Hipódromo -->
+- Ajustes nuevos registrados en `ajustes_pendientes.md`: J-29 (enriquecimiento semántico de
+  Tabla 09) y J-30 (normalización editorial de «Baquetas»), ambos pendientes, sin modificar
+  los JSON en esta etapa.
+<!-- Fuente local original: bloque L1264, líneas 2399-2401; sección: 12. Estado de cierre de esta segunda parte > 4-dic-2026 — Revisión humana de los diez elementos pendientes/parciales del PPCU Hipódromo -->
+- La matriz de intervención por catalogación (p. 119) y la tabla de acciones prioritarias
+  (pp. 101–104) NO forman parte de esta revisión humana; continúan como pendientes del
+  manifiesto. Las acciones prioritarias se analizan en la entrada siguiente.
+
+## Diferencias locales pendientes de conciliación
+Los registros de esta sección se mantienen junto a los registros remotos sin escoger unilateralmente cuál prevalece. Los textos locales se conservan íntegros; los estados y resultados remotos siguen en la estructura principal. Las citas de `ajustes_pendientes.md` apuntan a su snapshot remoto/local, sin modificar esos estados.
+
+
+### Plan local M1/M2 y secuencia remota M1
+**Contraste remoto conservado:**
+- GitHub, Plan remoto de Semana 10 / alcance M1:
+
+  ```text
+  **Esta actualización prevalece sobre la secuencia anterior en lo relativo al orden de ejecución y al alcance inmediato.** El trabajo operativo actual permanece en **M1: extracción y corrección de fuentes/artefactos de extracción**. M2 y los módulos posteriores no se consideran iniciados ni aprobados por el solo hecho de estar descritos aquí.
+  ```
+
+<!-- Fuente local original: bloque L1051, líneas 1927-1927; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Siguiente paquete de trabajo -->
+Preparar un único prompt de Cline que aborde M1.1–M1.3 y M2 en secuencia, con subpuntos numerados y reporte de evidencia por cada uno. Puede agrupar inspecciones compatibles, pero deberá detener la generación/regeneración de artefactos si encuentra una fuente no validada, una discrepancia de versión o una ambigüedad jurídica. Al finalizar, entregar matriz de estado, archivos revisados/modificados, comandos ejecutados, resultados, discrepancias, decisiones requeridas y lista exacta de puntos que habilitan M3.
+
+### J-17/J-27 — carga histórica de Aurora y corrección de referencia
+**Contraste remoto conservado:**
+- GitHub, Estado remoto J-17/J-27:
+
+  ```text
+  | J-17 / J-27 | Revisión de Tabla 22 PPCU. La revisión de J-27 se reporta resuelta; conservar el registro histórico y las marcas de revisión que correspondan. No inferir estados ni afirmar validación jurídica integral. | ✅ J-27 resuelto; J-17 actualizado por la evidencia posterior |
+  ```
+
+<!-- Fuente local original: bloque L1077, líneas 1961-1961; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Registro de correcciones M1 y cierre de J-17 — 26 de noviembre de 2026 -->
+- Pendiente J-17: sincronizar `land_use_compatibility` en Aurora con la versión 78/546.
+<!-- Fuente local original: bloque L1080, líneas 1964-1964; sección: 12. Estado de cierre de esta segunda parte > Semana 10 — Plan de trabajo, control de avance y auditoría exhaustiva > Registro de correcciones M1 y cierre de J-17 — 26 de noviembre de 2026 -->
+- Si la carga fue exitosa, el estado vigente en Aurora es 78/546. Si no, J-17 permanece abierto con la causa observada.
+<!-- Fuente local original: bloque L1182, líneas 2183-2189; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 > PPCU Hipódromo -->
+- Tabla 22 (pp. 80–81): encabezados H/HC/HO/HM/HCS/E/EA verificados; spot-check 10/10 celdas.
+  HALLAZGO MAYOR (J-27): el JSON raíz (79 actividades / 553 celdas / 401 prohibido) diverge del
+  estructurado (78 / 546 / 394). El raíz es más fiel al PDF: incluye "Terminales de
+  autotransporte urbano y foráneo" (p. 81) que el estructurado omite, y corrige tres grafías
+  ("verificentros", "paqueteria", "Industria vecina y pequeña"). El estructurado conserva el
+  esquema normalizado con notas. Aurora se sincronizó (J-17) con 78/546, la versión que omite
+  una fila del PDF. Decisión de canon + resincronización requieren autorización.
+
+### J-22 — alcance de la integración técnica
+**Contraste remoto conservado:**
+- GitHub, Estado remoto J-22 (alcance Tabla 22 PPCU):
+
+  ```text
+  | J-22 | Integración de recuperación estructurada de Tabla 22 PPCU en el flujo público de Lambda y generación de respuestas. | Semana 9 — 24-nov-2026 | Commit `1a138f7de8cee5a4cd83b2a06eac6205e0e13feb`; consulta puntual con `activity`/`zonification` por API y consulta general desde CloudFront reportadas como probadas. No cierra validación jurídica ni captura de parámetros en frontend. |
+  ```
+
+<!-- Fuente local original: bloque L1136, líneas 2051-2051; sección: 12. Estado de cierre de esta segunda parte > J-22 — Integración de recuperación estructurada — 27 de noviembre de 2026 > Pruebas -->
+**Encabezado local conservado literalmente:** `### Pruebas`
+<!-- Fuente local original: bloque L1141, líneas 2059-2059; sección: 12. Estado de cierre de esta segunda parte > J-22 — Integración de recuperación estructurada — 27 de noviembre de 2026 > Estado y pendientes -->
+J-22 queda en **🟡 Parcial** en `ajustes_pendientes.md`: pendiente de autorización los cambios de esquema en Aurora (CHECK de zonificación con CB, columna para notas, alias del Cuadro 15), la carga de datos, el despliegue de Lambda y la actualización del frontend. Ninguna prueba técnica equivale a validación jurídica.
+
+### J-25 — antecedente local de aliases y J-25 remoto de permitido (*)
+**Contraste remoto conservado:**
+- GitHub, Estado remoto de J-25:
+
+  ```text
+  | J-25 | El estado literal permitido (*) requiere conservar su procedencia y la resolución específica que corresponda; no cambiarlo por inferencia. | ⬜ Mantener abierto salvo evidencia específica de cierre |
+  ```
+
+<!-- Fuente local original: bloque L1174, líneas 2153-2158; sección: 12. Estado de cierre de esta segunda parte > Continuación J-22 + Validación integral de las tres leyes — 27 de noviembre de 2026 > Estado -->
+Ninguna ley se declara íntegramente validada para uso como fundamento
+jurídico sin revisión humana. Pendientes registrados en
+`ajustes_pendientes.md` (J-25 aliases del Cuadro 15; J-26 correcciones de
+integridad y vigencia). Las URLs de fuente oficial quedan registradas aquí;
+su incorporación a `documentos_config.json` queda como propuesta, no se
+ejecutó.
+
+### M1 — cortes de inventario del 1 y 6 de diciembre
+**Contraste remoto conservado:**
+- GitHub, Conteo remoto M1 de PPCU al 6-dic:
+
+  ```text
+  | PPCU Hipódromo | 122 | Índice, apartados, tablas y elementos de instrumentación revisados. Se identificaron 33 elementos; 21 cotejados, 10 parciales y 2 pendientes. |
+  ```
+
+<!-- Fuente local original: bloque L1183, líneas 2190-2195; sección: 12. Estado de cierre de esta segunda parte > Revisión integral M1 de los cinco instrumentos del corpus — 1 de diciembre de 2026 > PPCU Hipódromo -->
+- Tablas 1–21 y 24 + instrumentación: manifiesto con 33 elementos y 33 archivos existentes;
+  20 cotejadas, 10 parciales (incidencias documentadas: tabla_07 "+6"/"+46", tabla_09
+  instituciones fusionadas, tabla_12 12,442/12,742 de la propia fuente, etc.), 2 pendientes
+  (`acciones_prioritarias` pp. 101–104; `matriz_intervencion_catalogacion` p. 119, escaneo de
+  baja resolución). Spot-checks de tablas 1, 12 y 24: coinciden. Gráficos 1–23 y Gráfica 24 sin
+  archivo estructurado: exclusión documentada en el manifiesto.
+
+### Discrepancias interdocumentales que deben permanecer visibles
+
+#### X-01 — Dos asuntos distintos llevan localmente ID J-25: aliases del Cuadro 15 y significado de permitido (*). La versión remota conserva J-25 para permitido (*), no incluye por separado el pendiente de aliases.
+
+**Procedencia:** ajustes_pendientes.md local, filas previas L162 y L164; comparación previa con GitHub mvp-estancia. **Tratamiento:** Conservar ambos textos y procedencias; no reasignar ID, cambiar estado ni borrar ninguno. Esta reconciliación actualiza ambos documentos, conforme a la instrucción vigente.
+
+#### X-02 — S10-05 figura Pendiente en la tabla principal y Parcial en el snapshot actualizado del 6-dic.
+
+**Procedencia:** ajustes_pendientes.md local y GitHub, snapshot S10 con fecha 6-dic-2026; comparación previa. **Tratamiento:** Conservar ambos estados y distinguir tabla/snapshot; no declarar un estado único ni cambiar las filas originales. Documentar la discrepancia en ambos archivos.
+
+
+### Alcance de esta integración
+
+Se conservan los estados remotos de J-26, J-27, J-28, J-29 y J-30; M1 permanece abierto. PR-01 a PR-09 siguen siendo decisiones humanas resueltas, sin cambiar `needs_review: true` ni `estado_revision: por_validar`. Los antecedentes locales se conservan como antecedentes y las discrepancias anteriores quedan pendientes de decisión humana.
