@@ -2007,3 +2007,113 @@ La modularización se hará sobre el procesador existente, no mediante la creaci
 ### Restricciones que siguen vigentes
 Durante M1: no invocar Bedrock, no cargar ni modificar Aurora, no desplegar, no cambiar IAM/Terraform, no modificar API/frontend, no regenerar embeddings, no hacer commit/push de código ni destruir/reconstruir DEV sin autorización específica. Esta actualización documental no autoriza esas acciones.
 
+
+
+---
+
+## Actualización de avances de Semana 10 — 6 de diciembre de 2026
+
+**Rama:** `mvp-estancia`  
+**Fuente principal de control:** GitHub, archivos `Bitacora.md` y `ajustes_pendientes.md` en la raíz de esta rama.  
+**Alcance:** consolidación de los avances de auditoría documental M1, correcciones del procesador y revisión humana de la tabla de Acciones Prioritarias del PPCU. Esta entrada no declara cerrado M1 ni la Semana 10.
+
+### 1. Criterio de control documental
+
+Se establece por decisión del usuario que la versión de los documentos de control alojada en GitHub, rama `mvp-estancia`, será la referencia principal para continuar el proyecto. Las copias locales deberán mantenerse alineadas con esta versión; no se deben sobrescribir cambios locales sin compararlos previamente.
+
+En esta actualización se sincronizan los dos documentos expresamente indicados:
+- `Bitacora.md`
+- `ajustes_pendientes.md`
+
+No se modifican `AGENTS.md`, `Instructivo_operacion.md`, código, infraestructura, datos de Aurora, embeddings ni archivos del corpus.
+
+### 2. Auditoría M1 de los cinco instrumentos
+
+Durante la revisión documental del 1 de diciembre se identificaron y cotejaron los cinco PDF fuente del corpus MVP:
+
+| Instrumento | Páginas PDF | Resultado de la auditoría documental |
+|---|---:|---|
+| PPCU Hipódromo | 122 | Índice, apartados, tablas y elementos de instrumentación revisados. Se identificaron 33 elementos; 21 cotejados, 10 parciales y 2 pendientes. |
+| PDDU Cuauhtémoc | 316 | Cuadros 1–17 inventariados; Cuadro 15 y Cuadro 16 revisados. Se confirmó que no existe un «Cuadro 17-B» con ese nombre. |
+| Ley de Establecimientos Mercantiles CDMX | 62 | Cobertura de los artículos 1–81 y transitorios cotejada; cobertura documental 62/62 páginas. |
+| Ley de Desarrollo Urbano del DF | 69 | Artículos 1–110, artículos 18, 60 y 90 y transitorios cotejados; cobertura documental 69/69 páginas. |
+| Ley de Cultura Cívica CDMX | 59 | Artículos 1–142, artículo 28 BIS, tabla del artículo 32 y transitorios cotejados; cobertura documental 59/59 páginas. |
+
+La auditoría de las leyes se realizó sobre los PDF incorporados al corpus. No implica actualización normativa ni dictamen de vigencia jurídica.
+
+### 3. PPCU Hipódromo: extracción, tablas y revisión humana
+
+- Se cotejaron los 122 folios del PDF y se corrigieron las nueve omisiones y fusiones de secciones previamente identificadas en los artefactos de extracción.
+- Se confirmó que la Tabla 23 no aparece en el documento: la numeración pasa de la Tabla 22 (página 80) a la Tabla 24 (página 89), y se realizó un barrido del documento completo.
+- La Tabla 20 fue cotejada en sus diez filas.
+- El inventario de elementos del PPCU conserva el estado diferenciado: 21 cotejados, 10 parciales y 2 pendientes. El inventario excluye gráficas y mapas.
+- Permanece pendiente resolver la calidad de la imagen de la matriz de intervención/catalogación de la página 119, cuya resolución impide un cotejo completo. No se deben completar valores por inferencia.
+
+### 4. PDDU Cuauhtémoc
+
+- Cuadro 15: 118 actividades y 826 celdas; revisión puntual de consistencia geométrica 84/84.
+- Cuadro 16: revisión de cinco elementos, 5/5.
+- Se verificaron las páginas 105–106 y la referencia a CB.
+- Se corrigió documentalmente la referencia a «Cuadro 17-B»: no existe como cuadro independiente en el PDF; el elemento localizado es el Cuadro 17 de la página 97.
+
+Estos resultados acreditan revisión de extracción y estructura, no validación jurídica de cada uso o condición.
+
+### 5. Corrección del procesador — J-28
+
+El 1 de diciembre se corrigió `legal_document_processor.py` para atender fechas de portada, encabezados OCR malformados, dígitos partidos, transitorios como unidades propias y conservación de preámbulos de fracciones.
+
+Se regeneraron localmente únicamente los derivados de las tres leyes:
+- Ley de Establecimientos Mercantiles: 321 a 343 chunks.
+- Ley de Desarrollo Urbano del DF: 397 a 418 chunks.
+- Ley de Cultura Cívica: 452 a 489 chunks.
+
+Se registraron metadatos propios para los artículos 18, 60 y 90 de la LDU y separación de los artículos 46 y 47 de la LCC. J-28 queda documentado como corregido. No se regeneraron embeddings ni se cargó Aurora como parte de esta corrección.
+
+### 6. Tabla de Acciones Prioritarias PPCU — revisión humana
+
+Se construyó y revisó el archivo:
+
+`leyes_cdmx/tablas_estructuradas/PPCU_Hipodromo_acciones_prioritarias.json`
+
+La estructura conserva:
+- 10 bloques jerárquicos;
+- 31 acciones prioritarias;
+- 32 contenidos de la columna «Acción relacionada»;
+- celdas combinadas en el nivel de bloque y su referencia desde las acciones;
+- anomalías, observaciones y trazabilidad de las decisiones humanas.
+
+La revisión humana de PR-01 a PR-09 quedó resuelta. En particular, PR-08 conserva AP-B09-01 como una sola acción y registra dos grupos de plazo, ubicación y cuanto. El segundo grupo incorpora literalmente «M», «Sector III» y «Reubicar x no. de ambulantes»; el primer grupo se asocia por alineación geométrica documentada.
+
+Cline reportó 13 comprobaciones aprobadas y conteos consistentes. Sin embargo, el JSON mantiene deliberadamente `needs_review: true` y `estado_revision: por_validar`, a la espera de aceptación formal del usuario. La resolución de PR-01 a PR-09 no equivale a validación jurídica ni autoriza por sí misma integrar esta tabla al RAG.
+
+### 7. Ajustes documentales pendientes — J-29 y J-30
+
+- **J-29 — Tabla 09 de Educación, PPCU, páginas 36–37:** diseñar un enriquecimiento semántico separado para los campos `Establecimiento` vacíos. Conservar el dato fuente vacío y, si procede, añadir por separado el tipo inferido, su fundamento y la marca de revisión. No rellenar el texto literal como si apareciera en el PDF.
+- **J-30 — Instrumentación de imagen urbana y espacio público, página 113:** conservar literalmente la errata fuente «Baquetas» y proponer, en un campo separado, la normalización «Banquetas». No alterar el texto fuente.
+- La errata «Sinaloa s/Nuevo» de la Tabla 08 se conserva literalmente por corresponder al PDF.
+- El fragmento de instrumentación de las páginas 111–112 se mantiene asociado al subprograma identificado durante la revisión humana, sin reescribir la fuente.
+
+### 8. Actualización normativa postergada — J-26
+
+La actualización de versiones normativas posteriores a los PDF incorporados al corpus queda postergada por decisión del usuario. No descargar reformas, sustituir PDF, cambiar configuraciones ni regenerar derivados para reflejar versiones posteriores dentro de esta etapa.
+
+### 9. Estado de M1 y puertas de avance
+
+La auditoría y revisión humana descritas representan avances sustanciales de M1, pero **M1 no se declara cerrado**. Permanecen, entre otros, el cotejo pendiente de la matriz de la página 119 del PPCU, los ajustes J-29/J-30 y la aceptación formal del JSON de Acciones Prioritarias. Los elementos parciales del inventario PPCU deben conservar su estado.
+
+M2 no se inicia hasta que M1 tenga un reporte de cierre aceptado o cada bloqueo residual esté expresamente documentado y aceptado. No se regeneran embeddings, no se cargan datos en Aurora y no se modifica el retriever por el solo hecho de completar esta auditoría documental.
+
+### 10. Secuencia acordada para el cierre de Semana 10
+
+Se organiza el cierre en cuatro fases de control:
+
+1. **Control del estado actual:** reconciliar documentos de control, inventariar entregables y hallazgos, y determinar qué actividades de Semana 9 cuentan con evidencia de cierre.
+2. **Aceptación de artefactos jurídicos:** formalizar la aceptación de las estructuras revisadas, decidir su tratamiento documental o RAG y conservar las marcas de revisión cuando corresponda.
+3. **Cierre técnico:** atender únicamente hallazgos aprobados, resolver la autenticación de API conforme al alcance acordado, ejecutar pruebas locales y E2E autorizadas, documentar arquitectura y preparar demostración.
+4. **Entrega y control de versiones:** verificar los diez reportes, consolidar documentación, revisar y publicar cambios aceptados en GitHub y comprobar respaldos antes de apagar DEV.
+
+Esta secuencia no marca como completadas las actividades S10-01 a S10-10. Cada una conserva su estado hasta que exista evidencia verificable. La prueba de reconstrucción y el apagado de DEV requieren autorización expresa. La actualización de documentación tampoco autoriza cambios de código, AWS, IAM, Terraform o datos.
+
+### 11. Control de versiones
+
+La actualización de esta Bitácora se realiza en la rama `mvp-estancia` de GitHub como fuente principal de control. Se conserva el historial previo y se registran los avances sin reemplazar entradas históricas. La copia local deberá alinearse después de revisar sus diferencias; no se presume que el entorno local haya quedado sincronizado automáticamente.
