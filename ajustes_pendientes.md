@@ -1,5 +1,5 @@
 # Proyecto: Todo Derecho Vecino — MVP de estancia
-# Última actualización: 1 de diciembre de 2026 — revisión de extracción documental y plan Semana 10
+# Última actualización: 6 de diciembre de 2026 — avances M1, revisión humana PPCU y control documental
 # Mantenedor: Agente de IA (bajo validación del usuario)
 
 
@@ -128,6 +128,26 @@ Separar tres niveles de medición:
 | S10-09 | Incorporar un modo de consulta de logs desde el frontend, protegido por autenticación y autorización. | ⬜ Pendiente — solicitado 24-nov-2026 | Permitir que usuarios autorizados consulten los logs operativos de CloudWatch desde una sección o modo restringido de la interfaz. La consulta debe pasar por un backend/API con permisos IAM de mínimo privilegio; nunca exponer credenciales AWS ni acceso directo a CloudWatch desde el navegador. Definir roles, alcance de consulta, filtros, auditoría de accesos, protección de datos y límites de retención. No asumir que los logs contienen el texto completo de preguntas/respuestas; mantener separados logs operativos y telemetría de conversaciones. |
 | S10-10 | Mejorar la visualización de resultados de Tabla 22 y de las respuestas extensas: legibilidad de matrices, separación de estados y condiciones, visibilidad de advertencias y citas, y presentación progresiva para evitar cortes. | Observación de pruebas de Semana 9, 24-nov-2026 | ⬜ Pendiente — mejora de interfaz para Semana 10 | No bloquea la integración híbrida probada. Definir propuesta visual antes de modificar frontend; conservar los estados literales y las advertencias jurídicas. |
 
+### Estado de Semana 10 — actualización al 6 de diciembre de 2026
+
+La secuencia de cierre acordada se organiza en cuatro fases: (1) control del estado actual y evidencias de Semana 9; (2) aceptación de artefactos jurídicos; (3) cierre técnico, autenticación y pruebas autorizadas; (4) entrega documental, control de versiones y apagado de DEV con autorización.
+
+| ID | Estado vigente | Nota de control |
+|---|---|---|
+| S10-01 | ⬜ Pendiente de verificación | La auditoría documental M1 avanzó, pero no equivale al cierre de todos los hallazgos de S9. |
+| S10-02 | ⬜ Pendiente | Falta documentar y aprobar la arquitectura final. |
+| S10-03 | ⬜ Pendiente | Falta preparar y probar la demostración funcional. |
+| S10-04 | ⬜ Pendiente | Falta verificar la presencia de los diez reportes en Drive. |
+| S10-05 | 🟡 Parcial | Se actualizaron Bitacora.md y ajustes_pendientes.md en GitHub; falta alinear la copia local y comprobar la consistencia con Instructivo_operacion.md y AGENTS.md. |
+| S10-06 | ⬜ Pendiente — requiere autorización | La prueba de reconstrucción desde cero no se ha ejecutado en esta actualización. |
+| S10-07 | ⬜ Pendiente — requiere autorización | No apagar DEV ni destruir recursos sin comprobar respaldos y recibir autorización expresa. |
+| S10-08 | ⬜ Pendiente | Autenticación de API sigue siendo un compromiso de Semana 10; no se ha implementado aquí. |
+| S10-09 | ⬜ Pendiente | No implementar acceso a logs desde frontend sin diseño de roles, autorización, IAM y privacidad. |
+| S10-10 | ⬜ Pendiente | Mejora de presentación de matrices y respuestas extensas aún requiere propuesta y validación. |
+
+La sincronización documental no implica que los demás entregables de Semana 10 estén completados. Se conserva la ejecución paso a paso y la autorización previa para cambios técnicos u operativos.
+
+
 ---
 
 ## Actualización de control — 1 de diciembre de 2026
@@ -183,6 +203,30 @@ Esta actualización incorpora la revisión del archivo `Cambios en leyes.ods` y 
 | J-23 | Verificar cobertura y diversidad del retriever sobre los cinco instrumentos. La búsqueda vectorial es global, pero limita candidatos antes del reranking y no garantiza cuota ni cobertura por documento. Crear pruebas por fuente y consultas que requieran una o varias fuentes; distinguir búsqueda global de cobertura demostrada. | Auditoría estática de `retriever.py` y pruebas 11-nov-2026 | Alta | S9 | ⬜ Abierto |
 | J-24 | Mantener separadas las métricas de recuperación semántica, consulta estructurada de tablas y generación de respuestas. Definir preguntas esperadas, fuentes/disposiciones correctas y revisión jurídica humana; incluir regresión para tablas y continuidad de secciones. | Protocolo de evaluación S5 + auditoría 11-nov-2026 | Alta | S9 | ⬜ Abierto |
 | J-25 | Revisar el valor literal `permitido (*)` detectado en el registro 29 de `PPCU_Hipodromo_tabla_22.json`, cotejándolo con la tabla y la nota correspondiente del PDF fuente. Determinar qué representa el asterisco y adaptar, si procede, el esquema/validador de `scripts/load_land_use_compatibility.py` para admitirlo sin borrar ni reinterpretar información normativa. No convertirlo automáticamente en `permitido` ni cargar la tabla hasta resolverlo y validar el criterio. | Error de validación del cargador, 16-nov-2026: registro 29, zonificación H, estado no admitido `permitido (*)` | Alta — bloquea carga de Tabla 22 | S9 | ⬜ Abierto |
+
+### Estado actualizado de auditoría M1 y asuntos J — 6 de diciembre de 2026
+
+La tabla siguiente registra el estado vigente a esta fecha y prevalece sobre estados anteriores que describían la auditoría como pendiente antes del cotejo visual. Se conserva el historial de las entradas previas.
+
+| ID | Descripción / resultado actualizado | Estado vigente |
+|---|---|---|
+| J-07 / J-15 | Auditoría de fuentes de los cinco instrumentos cotejada contra los PDF incorporados; quedan elementos parciales y bloqueos explícitos en PPCU. No equivale a validar vigencia jurídica. | 🟡 Parcial — M1 no cerrado |
+| J-16 | Se revisaron las omisiones y fusiones de extracción PPCU y se corrigieron los artefactos identificados. La aceptación global de M1 sigue pendiente por otros elementos. | 🟡 Parcial — resultado técnico documentado |
+| J-17 / J-27 | Revisión de Tabla 22 PPCU. La revisión de J-27 se reporta resuelta; conservar el registro histórico y las marcas de revisión que correspondan. No inferir estados ni afirmar validación jurídica integral. | ✅ J-27 resuelto; J-17 actualizado por la evidencia posterior |
+| J-18 | Inventario PPCU: 33 elementos; 21 cotejados, 10 parciales y 2 pendientes. Tabla 23 no aparece en el PDF tras el barrido completo. La matriz de intervención/catalogación de p.119 sigue bloqueada por resolución insuficiente. | 🟡 Parcial |
+| J-19 | PDDU: Cuadro 15 con 118 actividades/826 celdas y revisión geométrica puntual 84/84; Cuadro 16 revisado 5/5; Cuadro 17-B no existe como cuadro independiente. | 🟡 Parcial — inventario y aceptación global pendientes |
+| J-20 / J-21 | No se declara cerrada la segmentación completa del PDDU ni el rediseño global de unidades normativas por los resultados de M1 aquí registrados. | ⬜ Pendiente de validación específica |
+| J-25 | El estado literal permitido (*) requiere conservar su procedencia y la resolución específica que corresponda; no cambiarlo por inferencia. | ⬜ Mantener abierto salvo evidencia específica de cierre |
+| J-26 | Actualización normativa posterior a los PDF incorporados al corpus. | ⏸️ Postergado por decisión del usuario; no actualizar versiones en esta etapa |
+| J-27 | Revisión de Tabla 22 PPCU y corrección manual de la fila omitida en el artefacto de referencia. | ✅ Resuelto — conservar la fuente y el registro de revisión |
+| J-28 | Corrección de legal_document_processor.py: fechas de portada, encabezados OCR, dígitos partidos, transitorios independientes y preámbulos de fracciones. Regenerados localmente los derivados LEM (343 chunks), LDU (418) y LCC (489). | ✅ Corregido y documentado — 1-dic-2026 |
+| J-29 | Tabla 09 PPCU, Educación, pp.36–37: diseñar enriquecimiento semántico para valores vacíos de Establecimiento, manteniendo el campo fuente vacío y separando tipo inferido, fundamento y revisión humana. | ⬜ Pendiente de diseño; no modificar JSON hasta validar |
+| J-30 | Instrumentación de imagen urbana y espacio público, p.113: conservar literalmente «Baquetas» y proponer «Banquetas» solo en un campo de normalización separado. | ⬜ Pendiente de diseño; no modificar JSON hasta validar |
+
+**Revisión de Acciones Prioritarias PPCU:** PR-01 a PR-09 están resueltos tras revisión humana. El JSON contiene 10 bloques, 31 acciones prioritarias y 32 contenidos de «Acción relacionada». PR-08 conserva AP-B09-01 como una sola acción y documenta los dos grupos asociados. Cline reportó 13 validaciones aprobadas. El archivo mantiene needs_review: true y estado_revision: por_validar; falta aceptación formal del usuario. No se considera validación jurídica ni autorización automática para integrar al RAG.
+
+**Estado de M1:** avances sustanciales documentados, pero M1 permanece abierto por los elementos parciales del inventario PPCU, el cotejo de la matriz de p.119, J-29/J-30 y la aceptación formal del JSON de Acciones Prioritarias. M2 no debe comenzar hasta que M1 se cierre o sus bloqueos residuales sean aceptados expresamente.
+
 
 ---
 
