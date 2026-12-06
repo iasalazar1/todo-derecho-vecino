@@ -140,6 +140,9 @@ Las copias de la Biblioteca del proyecto son referencias secundarias; no constit
 ### 7.1 Regla obligatoria de actualización documental
 
 - La versión vigente es la que se encuentra en la raíz de GitHub, rama `mvp-estancia`.
+- Cuando el usuario solicite actualizar `Bitacora.md` o `ajustes_pendientes.md`, **la edición se realizará directamente sobre el archivo vigente de la raíz de GitHub en `mvp-estancia`**: primero recuperar la versión actual desde GitHub, aplicar allí los cambios solicitados conservando el contenido existente y publicar el cambio en esa misma rama. No actualizar primero la copia de la Biblioteca ni la copia local, ni presentar esas copias como destino de la actualización.
+- Las copias de `Contexto/Bitacora.md` y `Agente/ajustes_pendientes.md` en la Biblioteca, así como las copias locales, solo se sincronizarán después desde GitHub cuando el usuario lo solicite o cuando el procedimiento de trabajo lo requiera expresamente. Si contienen información exclusiva, no descartarla: señalarla y pedir autorización para integrarla en la versión maestra.
+- Esta instrucción también aplica a `AGENTS.md`: su versión maestra es la de GitHub en `mvp-estancia`; las copias de Biblioteca y locales son secundarias.
 - Las actualizaciones documentales aprobadas se aplican a esos archivos y se versionan en esa rama. No existe obligación de actualizar primero una copia de la Biblioteca.
 - Si una copia secundaria difiere, prevalece GitHub, salvo instrucción expresa del usuario para recuperar información concreta de esa copia.
 - Conservar los nombres exactos: `Bitacora.md`, `Instructivo_operacion.md`, `ajustes_pendientes.md` y `AGENTS.md`. No crear variantes activas con sufijos como `_actualizada`, `_actualizado`, `(1)` o `(2)`.
