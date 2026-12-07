@@ -1,5 +1,5 @@
 # Proyecto: Todo Derecho Vecino — MVP de estancia
-# Última actualización: 6 de diciembre de 2026 — avances M1, revisión humana PPCU y control documental
+# Última actualización: 6 de diciembre de 2026 — consolidación de cinco condiciones prioritarias de cierre de Semana 10
 # Mantenedor: Agente de IA (bajo validación del usuario)
 
 
@@ -147,8 +147,50 @@ La secuencia de cierre acordada se organiza en cuatro fases: (1) control del est
 
 La sincronización documental no implica que los demás entregables de Semana 10 estén completados. Se conserva la ejecución paso a paso y la autorización previa para cambios técnicos u operativos.
 
+### Condiciones complementarias de cierre — cinco asuntos prioritarios (6-dic-2026)
+
+Estos puntos complementan S10-01 a S10-10 y la ruta modular de la Bitácora. No sustituyen los pendientes existentes ni cambian sus estados históricos. La ejecución inicial será de solo lectura y local.
+
+| ID | Verificación / condición de cierre | Evidencia requerida | Estado |
+|---|---|---|---|
+| S10-11 | Definir y reproducir criterios formales de aceptación de M1 para los cinco instrumentos. | Matriz por instrumento con PDF/versión/hash/páginas, archivos derivados, identificadores, comandos, salidas, discrepancias y resolución o bloqueo. Separar cotejo documental, pruebas técnicas y revisión jurídica. | ⬜ Pendiente |
+| S10-12 | Verificar integridad y asignación de chunks de LEM 5.4, LDU 5.1 y LCC 2.9, incluyendo transitorios, encabezados, artículos BIS/TER, artículos cortos, preámbulos y metadatos. | Matriz por ley y artículo/transitorio con página fuente, chunk esperado/actual, ID, cita, resultado y evidencia. Distinguir correcciones J-28 de observaciones no resueltas. No incorporar reformas posteriores ni reabrir J-26. | ⬜ Pendiente |
+| S10-13 | Conciliar los conteos 62/64 asociados al Cuadro 17 del PDDU Cuauhtémoc. | Lista nominal de bandas/elementos con páginas, continuaciones, celdas fusionadas y unidad de conteo; explicar la diferencia o documentar el bloqueo. | ⬜ Pendiente — requiere cotejo visual humano |
+| S10-14 | Determinar la representación literal y el significado de «condicionados» en el Cuadro 15 del PDDU. | Ubicación exacta en PDF, actividad/celda, encabezado, nota literal, correspondencia con JSON y ficha de revisión. La interpretación normativa requiere revisión jurídica humana. | ⬜ Pendiente — requiere cotejo visual y jurídico humano |
+| S10-15 | Verificar, antes de cualquier carga, el estado real de Aurora y la reversibilidad de la operación por `document_id`. | Diagnóstico de esquema/datos actuales, comparación con artefactos locales, revisión estática del cargador/rollback, respaldo, alcance transaccional y plan de recuperación. La consulta real a Aurora requiere autorización específica; no cargar ni modificar datos. | ⬜ Pendiente — requiere autorización para consulta de solo lectura |
+
+#### Distribución del trabajo: Copilot y revisión humana
+
+**Verificaciones iniciales que Copilot puede realizar en local, sin modificar archivos:**
+- Inventariar PDF, textos revisados, JSON, chunks, scripts y pruebas; registrar tamaños y SHA-256.
+- Validar JSON, esquemas existentes, IDs únicos, referencias y metadatos.
+- Contar registros y enumerar los elementos que componen cada conteo; no comparar cifras sin aclarar la unidad.
+- Buscar artículos, encabezados, transitorios y términos en PDF extraído, reviewed y chunks; generar tablas de correspondencia.
+- Detectar chunks vacíos, duplicados, artículos asignados a encabezados incorrectos y referencias a páginas/IDs inexistentes.
+- Inspeccionar estáticamente el cargador, SQL y mecanismos de rollback, sin ejecutarlos contra servicios.
+- Ejecutar únicamente pruebas locales no destructivas ya existentes y reportar comando, salida y limitaciones.
+
+**Cotejos que deben realizarse directamente por una persona:**
+1. PDDU, Cuadro 17: inspeccionar visualmente las páginas fuente y contar cada banda, continuación y celda fusionada para resolver 62/64. Copilot debe entregar previamente una hoja de cotejo con páginas y candidatos.
+2. PDDU, Cuadro 15: localizar visualmente «condicionados» en encabezados, celdas y notas. Una persona debe confirmar qué dice la fuente; la conclusión sobre su significado y efecto requiere revisión jurídica.
+3. PPCU, matriz de intervención/catalogación, p. 119: la resolución de la imagen ya está registrada como insuficiente. Solo una inspección humana del original legible puede decidir si los valores se distinguen; no completar por inferencia.
+4. En las tres leyes, revisar visualmente cualquier discrepancia de OCR o estructura que pueda cambiar encabezados, signos, tablas, transitorios o límites de disposición.
+5. La aceptación jurídica de vigencia, interpretación, aplicabilidad y suficiencia de citas para los cinco instrumentos es una decisión humana especializada; las pruebas automatizadas no la sustituyen.
+
+**Reglas de ejecución y seguridad:**
+- La primera intervención de Copilot será exclusivamente de inspección local, de solo lectura. Debe revisar rama, estado y cambios locales antes de comenzar; no limpiar, restaurar, sobrescribir ni incluir archivos ajenos.
+- No editar PDF, reviewed, JSON, procesador, chunks ni configuraciones. No regenerar artefactos ni embeddings.
+- No invocar Bedrock, abrir túneles, consultar Aurora, cargar/modificar datos, ejecutar Terraform, desplegar ni modificar IAM/API/frontend.
+- No cambiar `needs_review`, `estado_revision` ni estados literales.
+- No incorporar reformas posteriores al corpus; J-26 continúa postergado.
+- Si falta una fuente, un archivo o evidencia, detener ese punto y reportar el bloqueo. No inferir ni rellenar.
+- Cada resultado debe clasificarse como Comprobado, Parcial, Pendiente, Bloqueado o No aplica, con ruta/ID/página, método, comando, salida y evidencia.
+- El informe de Copilot no cierra M1 ni autoriza M2, una carga o un despliegue. La aceptación corresponde al usuario y la validación jurídica a revisión humana especializada.
+
+La secuencia detallada, la asignación de estos cinco asuntos a los módulos y los gates de avance se documentan en la nueva entrada de 6-dic-2026 de `Bitacora.md`.
 
 ---
+
 
 ## Actualización de control — 1 de diciembre de 2026
 
