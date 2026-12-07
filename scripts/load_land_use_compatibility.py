@@ -8,7 +8,9 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_JSON = ROOT / "leyes_cdmx" / "PPCU_Hipodromo_tabla_22.json"
+CUADRO15_DEFAULT_JSON = ROOT / "leyes_cdmx" / "PDDU-CUAUHTÉMOC_cuadro_15.json"
 ZONES = {"H", "HC", "HO", "HM", "HCS", "E", "EA"}
+CUADRO15_ZONES = {"H", "HO", "HC", "HM", "CB", "E", "EA"}
 STATES = {
     "permitido",
     "permitido (*)",
@@ -146,16 +148,164 @@ COMMIT;
     finally:
         csvpath.unlink(missing_ok=True)
 
-def main():
+def validate_cuadro15(path: Path):
+    """Valida el JSON del Cuadro 15 del PDDU Cuauhtémoc (solo validación local).
+
+    El Cuadro 15 tiene una función jurídica propia y NO se asume compatible
+    con el esquema de la Tabla 22. Esta función:
+
+    - valida la estructura del JSON de raíz (documento_id, tabla_id, filas);
+    - verifica que cada fila conserve las 7 zonificaciones literales del
+      Cuadro 15 (H, HO, HC, HM, CB, E, EA; CB sustituye a HCS);
+    - verifica que cada estado sea un literal admitido (permitido/prohibido,
+      sin inferir valores ausentes);
+    - conserva notas_celda y fuente tal como fueron recuperadas;
+    - exige needs_review=true (el Cuadro 15 completo está pendiente de
+      revisión humana).
+
+    NO ejecuta DDL y NO escribe en Aurora: la tabla actual
+    land_use_compatibility no admite la zona CB (CHECK de zonificacion) ni
+    conserva notas_celda; los cambios de esquema requeridos están
+    documentados en ajustes_pendientes.md y requieren autorización.
+
+    Devuelve (filas_validadas, celdas_planas) donde celdas_planas es la
+    expansión fila x zonificación con la procedencia literal.
+    """
+    if not path.is_file():
+        raise FileNotFoundError(f"No se encontró el JSON: {path}")
+    data = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(data, dict):
+        raise ValueError("La raíz del JSON del Cuadro 15 debe ser un objeto.")
+    doc = text(data.get("documento_id"), "documento_id", "Raíz")
+    table = text(data.get("tabla_id"), "tabla_id", "Raíz")
+    if (doc, table) != ("ppdu_cuauhtemoc", "cuadro_15"):
+        raise ValueError(
+            f"Raíz: documento_id/tabla_id inesperados: {doc}/{table}; "
+            "se esperaba ppdu_cuauhtemoc/cuadro_15."
+        )
+    if data.get("needs_review") is not True:
+        raise ValueError("Raíz: needs_review debe ser true.")
+
+    filas = data.get("filas")
+    if not isinstance(filas, list) or not filas:
+        raise ValueError("Raíz: filas debe ser una lista no vacía.")
+
+    filas_validadas, celdas = [], []
+    seen_fila = set()
+    for i, fila in enumerate(filas, 1):
+        ctx = f"Fila {i}"
+        if not isinstance(fila, dict):
+            raise ValueError(f"{ctx}: debe ser un objeto.")
+        fid = text(fila.get("fila_id"), "fila_id", ctx)
+        if fid in seen_fila:
+            raise ValueError(f"{ctx}: fila_id duplicado: {fid}")
+        seen_fila.add(fid)
+        name = text(
+            fila.get("actividad_original"), "actividad_original", ctx
+        )
+        if fila.get("needs_review") is not True:
+            raise ValueError(f"{ctx}: needs_review debe ser true.")
+        zones = fila.get("zonificaciones")
+        if not isinstance(zones, dict) or set(zones) != CUADRO15_ZONES:
+            raise ValueError(
+                f"{ctx}: debe contener exactamente las 7 zonificaciones del "
+                "Cuadro 15 (H, HO, HC, HM, CB, E, EA)."
+            )
+        notas = fila.get("notas_celda", {})
+        if not isinstance(notas, dict) or not all(
+            isinstance(k, str) and k in CUADRO15_ZONES
+            and (
+                isinstance(v, str)
+                or (
+                    isinstance(v, list)
+                    and v
+                    and all(
+                        isinstance(x, (int, str))
+                        and not isinstance(x, bool)
+                        for x in v
+                    )
+                )
+            )
+            for k, v in notas.items()
+        ):
+            raise ValueError(
+                f"{ctx}: notas_celda debe mapear zonificaciones del Cuadro 15 "
+                "a texto o a listas de referencias (p. ej., [1])."
+            )
+        src = fila.get("fuente")
+        if not isinstance(src, dict):
+            raise ValueError(f"{ctx}: fuente debe ser objeto.")
+        srcfile = text(src.get("archivo"), "fuente.archivo", ctx)
+        pages = src.get("paginas")
+        if not isinstance(pages, list) or not pages or not all(
+            isinstance(p, int) and not isinstance(p, bool) and p > 0
+            for p in pages
+        ):
+            raise ValueError(
+                f"{ctx}: fuente.paginas debe contener enteros positivos."
+            )
+
+        base = dict(
+            documento_id=doc,
+            tabla_id=table,
+            actividad_id=fid,
+            categoria=fila.get("clasificacion"),
+            subcategoria=fila.get("categoria"),
+            actividad_original=name,
+            alias_busqueda=json.dumps([], ensure_ascii=False),
+            fuente_archivo=srcfile,
+            fuente_paginas=json.dumps(pages, ensure_ascii=False),
+        )
+        filas_validadas.append(base)
+        for zone in sorted(CUADRO15_ZONES):
+            state = zones[zone]
+            if state not in STATES:
+                raise ValueError(f"{ctx}, {zone}: estado no admitido {state!r}.")
+            celdas.append({
+                **base,
+                "zonificacion": zone,
+                "estado_original": state,
+                "nota_celda": notas.get(zone),
+            })
+    return filas_validadas, celdas
+
+
+def main(argv=None):
     p = argparse.ArgumentParser(description="Valida e importa Tabla 22; por defecto no escribe.")
     p.add_argument("--json", type=Path, default=DEFAULT_JSON)
+    p.add_argument("--cuadro-15", action="store_true",
+                   help="Valida el Cuadro 15 del PDDU Cuauhtémoc (solo validación; nunca escribe).")
     p.add_argument("--apply", action="store_true", help="Escribe en Aurora dentro de una transacción.")
     p.add_argument("--host", default="127.0.0.1")
     p.add_argument("--port", type=int, default=15432)
     p.add_argument("--database", default="tododerechovecino")
     p.add_argument("--username", default="tdv_admin")
-    args = p.parse_args()
+    args = p.parse_args(argv)
     try:
+        if args.cuadro_15:
+            if args.apply:
+                print(
+                    "ERROR: el Cuadro 15 aún no admite carga: la tabla actual "
+                    "no admite la zona CB ni conserva notas_celda. Los cambios "
+                    "de esquema requieren autorización (J-22).",
+                    file=sys.stderr,
+                )
+                return 1
+            if args.json == DEFAULT_JSON:
+                args.json = CUADRO15_DEFAULT_JSON
+            filas, celdas = validate_cuadro15(args.json)
+            counts = Counter(r["estado_original"] for r in celdas)
+            notas = Counter(r["estado_original"] for r in celdas if r["nota_celda"])
+            print(f"JSON: {args.json}")
+            print(f"Filas validadas: {len(filas)}")
+            print(f"Celdas validadas: {len(celdas)}")
+            print(f"Valores: {dict(sorted(counts.items()))}")
+            print(f"Celdas con nota conservada: {sum(notas.values())}")
+            print("Zonificaciones: H, HO, HC, HM, CB, E, EA")
+            print("needs_review: true en todos los registros")
+            print("MODO DE PRUEBA: no se conectó ni escribió en Aurora.")
+            print("La carga requiere cambios de esquema autorizados (J-22).")
+            return 0
         activities, rows = validate(args.json)
     except (OSError, json.JSONDecodeError, ValueError) as e:
         print(f"ERROR: {e}", file=sys.stderr); return 1

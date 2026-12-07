@@ -22,15 +22,15 @@ def test_validate_preserves_all_table_22_states_and_cells():
     activities, rows = loader.validate(loader.DEFAULT_JSON)
 
     assert loader.STATES == EXPECTED_STATES
-    assert len(activities) == 78
-    assert len({activity["actividad_id"] for activity in activities}) == 78
-    assert len(rows) == 546
+    assert len(activities) == 79
+    assert len({activity["actividad_id"] for activity in activities}) == 79
+    assert len(rows) == 553
     assert Counter(row["estado_original"] for row in rows) == {
         "permitido": 136,
         "permitido (*)": 13,
         "permitido (**)": 2,
         "por validar": 1,
-        "prohibido": 394,
+        "prohibido": 401,
     }
 
     assert {
@@ -51,8 +51,8 @@ def test_validate_preserves_all_table_22_states_and_cells():
         ("actividad_054", "HO", "permitido (*)"),
         ("actividad_054", "HM", "permitido (*)"),
         ("actividad_054", "HCS", "permitido (*)"),
-        ("actividad_064", "H", "permitido (**)"),
-        ("actividad_064", "HC", "permitido (**)"),
+        ("actividad_065", "H", "permitido (**)"),
+        ("actividad_065", "HC", "permitido (**)"),
     }
 
 
@@ -99,7 +99,7 @@ def test_apply_serialization_preserves_starred_states_without_dropping_rows(
     )
 
     serialized = captured["csv_rows"]
-    assert len(serialized) == 546
+    assert len(serialized) == 553
     assert Counter(row["estado_original"] for row in serialized) == Counter(
         row["estado_original"] for row in rows
     )

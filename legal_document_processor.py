@@ -57,8 +57,15 @@ MESES = {
 }
 
 PAGE_MARKER_RE = re.compile(r"---\s*PAGE\s+\d+\s*---")
+# J-28 (2026-12-01): la fecha de publicación solo se toma de la portada del
+# documento (encabezado "PUBLICADA/PUBLICADO EN LA GACETA OFICIAL ... EL ...").
+# Antes el patrón corría sobre todo el texto y podía caer en fechas de leyes
+# abrogadas citadas dentro del cuerpo o de los transitorios: en la Ley de
+# Cultura Cívica 2.9 tomó "del 29 de diciembre de 2017" (la "EL" de "del") y
+# en la Ley de Desarrollo Urbano habría tomado "29 de enero de 1996".
+# Por eso extract_document_dates() solo busca dentro del encabezado.
 PUBLICACION_RE = re.compile(
-    r"PUBLICADA?\s+EN\s+LA\s+GACETA\s+OFICIAL[^.]*?EL\s+(\d{1,2})\s+DE\s+([A-ZÁÉÍÓÚa-záéíóú]+)\s+DE\s+(\d{4})",
+    r"PUBLICAD[OA]\s+EN\s+LA\s+GACETA\s+OFICIAL[^.]*?\bEL\s+(\d{1,2}(?:\s?\d)?)\s+DE\s+([A-ZÁÉÍÓÚa-záéíóú]+)\s+DE\s+(\d{4})",
     re.IGNORECASE,
 )
 REFORMA_RE = re.compile(
@@ -72,6 +79,13 @@ SECCION_RE = re.compile(r"\bSECCI[ÓO]N\s+([A-ZÁÉÍÓÚ]+)\b\.?", re.IGNORECAS
 
 # Cubre variantes reales observadas: "Artículo 1º .- " (con guion),
 # "Artículo 1." (solo punto, sin guion), "ARTÍCULO 12." (mayúsculas).
+# J-28 (2026-12-01): se tolera puntuación irregular entre "Artículo" y el
+# número (hasta 2 caracteres de punto/espacio), porque así vienen impresos
+# los encabezados en la fuente de la Ley de Cultura Cívica 2.9:
+# "Artículo.47.-", "Artículo. 34.-", "Artículo73.-". Con la variante previa
+# (espacio obligatorio) esos artículos no se detectaban y su texto quedaba
+# pegado al artículo anterior con el metadato de éste (13 chunks del art. 47
+# etiquetados como 46). El lookahead evita capturar el plural "artículos".
 # El punto se exige como obligatorio a propósito -- sin esa condición, el
 # patrón también capturaba referencias cruzadas dentro del propio texto
 # (p. ej. "de conformidad con el artículo 11 de la Ley General...") y
@@ -87,8 +101,31 @@ SECCION_RE = re.compile(r"\bSECCI[ÓO]N\s+([A-ZÁÉÍÓÚ]+)\b\.?", re.IGNORECAS
 # BIS. Párrafo adicionado..." coincidía con el patrón y rompía la
 # secuencia (31 -> 28 -> 32) antes de agregar este filtro.
 ARTICULO_RE = re.compile(
-    r"Art[íi]culo\s+(\d+)\s*(?:[°ºoO]|[Bb]is|[Tt]er)?\s*\.\s*-?\s*",
+    r"Art[íi]culo(?![A-Za-zÁÉÍÓÚáéíóú])[\s.]{0,2}(\d+)\s*(?:[°ºoO]|[Bb]is|[Tt]er)?\s*\.\s*-?\s*",
     re.IGNORECASE,
+)
+
+# J-28 (2026-12-01): encabezados con dígitos partidos por la extracción
+# ("Artículo 9 0.", "Artículo 2 4 Ter."), verificados contra el PDF de la
+# Ley de Desarrollo Urbano del DF 5.1, donde la fuente trae "Artículo 90."
+# y "Artículo 24 Ter." limpios. Se repara el encabezado antes de
+# split_articles(); el filtro de secuencia ascendente protege contra
+# uniones equivocadas.
+DIGITOS_PARTIDOS_ARTICULO_RE = re.compile(
+    r"(Art[íi]culo\s+)(\d)\s+(\d)((?:\s*(?:[Bb]is|[Tt]er))?\s*\.\s*-?)",
+    re.IGNORECASE,
+)
+
+# J-28 (2026-12-01): marcador de sección de transitorios. Sensible a
+# mayúsculas a propósito: los encabezados reales van en mayúsculas
+# ("TRANSITORIOS PRIMERO.", "TRANSITORIOS DEL DECRETO...", "TRANSITORIO DEL
+# DECRETO..."), mientras que las citas internas en minúsculas o con solo la
+# inicial mayúscula ("...; Transitorios Primero y Segundo del Decreto...",
+# "artículos transitorios") no son secciones. El lookahead exige que le siga
+# un ordinal o la palabra DECRETO, lo que descarta casos como "artículo
+# TRANSITORIO TERCERO del decreto..." (Ley de Desarrollo Urbano).
+TRANSITORIOS_MARK_RE = re.compile(
+    r"\bTRANSITORIOS?\s*(?=(?i:DEL\s+DECRETO|DECRETO\b|PRIMERO\b|PRIMER\b|PRIMERA\b|ÚNICO\b|UNICO\b|ÚNICA\b|UNICA\b))"
 )
 
 FRACCION_RE = re.compile(r"(?:^|\s)([IVXLCDM]{1,6})\.\s*-?\s*")
@@ -111,7 +148,38 @@ def _spanish_date_to_iso(dia: str, mes: str, anio: str) -> Optional[str]:
     mes_num = MESES.get(mes.strip().lower())
     if not mes_num:
         return None
-    return f"{int(anio):04d}-{mes_num:02d}-{int(dia):02d}"
+    # J-28: la portada puede traer el día con un espacio partido por la
+    # extracción ("EL 0 7 DE JUNIO"); se normaliza antes de convertir.
+    dia_limpio = int(str(dia).replace(" ", ""))
+    return f"{int(anio):04d}-{mes_num:02d}-{dia_limpio:02d}"
+
+
+def _reparar_digitos_partidos(text: str) -> str:
+    """J-28: une los dígitos partidos de encabezados tipo "Artículo 9 0."
+    y "Artículo 2 4 Ter." (artefacto de extracción; el PDF trae los
+    encabezados limpios)."""
+    return DIGITOS_PARTIDOS_ARTICULO_RE.sub(
+        lambda m: f"{m.group(1)}{m.group(2)}{m.group(3)}{m.group(4)}", text
+    )
+
+
+def _separar_transitorios(text: str):
+    """J-28: separa la zona de transitorios (de la ley y de los decretos de
+    reforma) del cuerpo de artículos. Devuelve (texto_articulos,
+    texto_transitorios). El corte se hace en el PRIMER marcador de
+    transitorios que aparece después del primer artículo, para no confundir
+    menciones del preámbulo o del cuerpo temprano."""
+    primer_articulo = ARTICULO_RE.search(text)
+    if not primer_articulo:
+        return text, ""
+    corte = None
+    for m in TRANSITORIOS_MARK_RE.finditer(text):
+        if m.start() > primer_articulo.start():
+            corte = m.start()
+            break
+    if corte is None:
+        return text, ""
+    return text[:corte], text[corte:]
 
 
 @dataclass
@@ -140,20 +208,45 @@ class LegalChunk:
 
 def clean_running_noise(text: str, titulo_completo: str) -> str:
     """Quita marcadores de página y el encabezado del documento que se
-    repite en cada página (ruido típico de la extracción con PyPDF2)."""
+    repite en cada página (ruido típico de la extracción con PyPDF2).
+
+    Corrección M1.1 (PPCU Hipódromo, diagnóstico de 2026): antes esta
+    función colapsaba TODOS los espacios en uno (6,640 saltos de línea
+    del PPCU -> 0). Eso destruyó la estructura de líneas del documento:
+    a) strip_toc_block() no pudo detectar el índice (que en PPCU no usa
+       puntos guía y solo se distingue por líneas), y b) números de
+       tablas separados del texto siguiente por un salto de línea
+       (p. ej. "Vivienda Plurifamiliar, 130, 29.90\nOficinas, ...")
+       quedaron seguidos de una mayúscula, y SECCION_DECIMAL_RE los
+       convirtió en falsos encabezados de sección (caso 29.90).
+    Ahora se conservan los saltos de línea: se colapsan espacios y
+    tabuladores dentro de cada línea, y se recortan espacios en los
+    extremos, pero los párrafos y encabezados conservan su separación.
+    """
     text = PAGE_MARKER_RE.sub(" ", text)
     header_pattern = re.compile(re.escape(titulo_completo.upper()))
     text = header_pattern.sub(" ", text)
-    return re.sub(r"\s+", " ", text).strip()
+    lineas = []
+    for linea in text.splitlines():
+        linea = re.sub(r"[ \t]+", " ", linea).strip()
+        lineas.append(linea)
+    return "\n".join(lineas).strip()
 
 
 def extract_document_dates(raw_text: str):
+    """J-28: ambas fechas se buscan SOLO en la portada (primeros 2,000
+    caracteres). Buscar en todo el texto hacía que la fecha de publicación
+    cayera en fechas de leyes abrogadas citadas en transitorios o en el
+    cuerpo (Ley de Cultura Cívica: tomó el 29-dic-2017 de la ley abrogada;
+    Ley de Desarrollo Urbano: habría tomado el 29-ene-1996). Si la portada
+    no declara la fecha, se devuelve None en lugar de inferirla."""
+    encabezado = raw_text[:2000]
     fecha_publicacion = None
     fecha_reforma = None
-    m = PUBLICACION_RE.search(raw_text)
+    m = PUBLICACION_RE.search(encabezado)
     if m:
         fecha_publicacion = _spanish_date_to_iso(*m.groups())
-    m = REFORMA_RE.search(raw_text)
+    m = REFORMA_RE.search(encabezado)
     if m:
         fecha_reforma = _spanish_date_to_iso(*m.groups())
     return fecha_publicacion, fecha_reforma
@@ -225,11 +318,22 @@ def split_fracciones(articulo_texto: str):
             expected += 1
     if len(accepted) < 2:
         return [(None, articulo_texto)]
+    # J-28 (2026-12-01): el texto entre el encabezado del artículo y su
+    # primera fracción (el preámbulo: "Para los efectos de esta Ley, se
+    # entenderá por:", "Son autoridades en materia de desarrollo urbano:",
+    # o el cuerpo íntegro de artículos sin fracciones propias seguidos de
+    # artículos con fracciones, como el art. 46 de la Ley de Cultura
+    # Cívica) se perdía por completo. Se conserva adjunto a la primera
+    # fracción, sin alterar el número de chunks ni sus identificadores.
+    preambulo = articulo_texto[: accepted[0].start()].strip()
     fracciones = []
     for i, m in enumerate(accepted):
         start = m.end()
         end = accepted[i + 1].start() if i + 1 < len(accepted) else len(articulo_texto)
-        fracciones.append((m.group(1), articulo_texto[start:end].strip()))
+        texto_fraccion = articulo_texto[start:end].strip()
+        if i == 0 and preambulo:
+            texto_fraccion = f"{preambulo}\n{texto_fraccion}".strip()
+        fracciones.append((m.group(1), texto_fraccion))
     return fracciones
 
 
@@ -255,7 +359,35 @@ def guess_sujetos_obligados(texto: str, entidades_documento: list):
     return encontrados[:5], bool(encontrados)
 
 
-SECCION_DECIMAL_RE = re.compile(r"(\d+(?:\.\d+){1,4})\.?\s+(?=[A-ZÁÉÍÓÚ])")
+SECCION_DECIMAL_RE = re.compile(r"(\d+(?:\.\d+){1,4})\.?(?:\s*[-–—]\s*)?\s+(?=[A-ZÁÉÍÓÚ])")
+
+# --- M1.1: estructuras de documentos multilínea (caso PPCU Hipódromo) ---
+# Numerales romanos ordenados de más largo a más corto para evitar
+# capturas parciales (VIII antes que V, etc.).
+_NUMERALES_ROMANOS = ("X", "IX", "VIII", "VII", "VI", "V", "IV", "III", "II", "I")
+# Marcador de índice ("ÍNDICE" / "INDICE") como línea propia.
+INDICE_MARKER_RE = re.compile(r"^[ \t]*Í?NDICE[ \t]*$", re.IGNORECASE)
+# Líneas decorativas de separación (reglas de "=" o "-").
+DECORACION_RE = re.compile(r"^[ \t]*[=\-_–—]{2,}[ \t]*$")
+# Encabezado de capítulo/estrategia en numeral romano, seguido de un
+# título EN MAYÚSCULAS. Los ítems de lista ("II. La altura máxima
+# permitida...", "I. Subprograma de restauración.") van en minúsculas y
+# NO calzan: solo calzan los encabezados estructurales del documento
+# (verificado en el PPCU: II. IMAGEN OBJETIVO, III. ESTRATEGIA DE
+# DESARROLLO URBANO, ... VIII. ACCIONES ESTRATÉGICAS Y CORRESPONSABILIDAD
+# SECTORIAL; los títulos de los ítems de lista nunca van en mayúsculas).
+_ROMAN_HEADING_STR = (
+    r"^[ \t]*(" + "|".join(_NUMERALES_ROMANOS) + r")[ \t]*\.?[ \t]+"
+    r"([A-ZÁÉÍÓÚÜÑ][A-ZÁÉÍÓÚÜÑ \t\d.,;:()%\-–—]*)$"
+)
+ROMAN_HEADING_RE = re.compile(_ROMAN_HEADING_STR, re.MULTILINE)
+# A partir de este número de líneas no vacías se asume un documento con
+# estructura de líneas (PPCU: ~6.500 líneas vs PDDU-Cuauhtémoc: ~39 líneas,
+# volcado de PyPDF2 prácticamente en un solo renglón). En documentos
+# multilínea los encabezados reales van al inicio de línea; en documentos
+# de flujo continuo el único camino posible es el original (correr el
+# patrón sobre todo el texto una vez quitados los líderes de puntos).
+UMBRAL_DOCUMENTO_MULTI_LINEA = 100
 
 
 def _seccion_valida(numero: str) -> bool:
@@ -273,27 +405,62 @@ def _seccion_valida(numero: str) -> bool:
     return True
 
 
-def split_sections_pddu(text: str):
-    """Chunking para Programas de Desarrollo Urbano (PDDU/PPCU), que no usan
-    'Artículo N.' sino secciones numeradas con decimales (4.1, 4.2, 4.3.1...).
-    Solo acepta una sección si su número es mayor (jerárquicamente) que el
-    último aceptado -- mismo criterio anti-referencia-cruzada que
-    split_articles(), necesario ahora que el punto final ya no es
-    obligatorio (algunos documentos, como el PDDU de Cuauhtémoc, escriben
-    "4.4.1 Normas..." sin punto).
-    Devuelve una lista de (numero_seccion, titulo_seccion, texto, posicion)."""
-    raw_matches = [m for m in SECCION_DECIMAL_RE.finditer(text) if _seccion_valida(m.group(1))]
+def _en_inicio_de_linea(text: str, pos: int) -> bool:
+    """M1.1: True si entre el inicio de la línea y `pos` solo hay espacios.
+
+    Es el que separa encabezados reales (una línea propia, p. ej.
+    "1.8. Usos del Suelo") de cifras y referencias numéricas dentro de
+    párrafos o tablas (p. ej. "Vivienda Plurifamiliar, 130, 29.90"), y de
+    los cruces de matriz del anexo (2.1, 6.1... a mitad de línea).
+    """
+    inicio = text.rfind("\n", 0, pos) + 1
+    return not text[inicio:pos].strip()
+
+
+def _titulo_desde_primer_linea(chunk_text: str) -> str:
+    """Título de la sección: primera línea del fragmento, sin punto final."""
+    primera = chunk_text.split("\n", 1)[0].strip()
+    return primera.rstrip(".").strip() or primera
+
+
+def _filtrar_secuencia_ascendente(matches, clave):
+    """Filtro anti-referencia-cruzada compartido: solo acepta un número si
+    su clave es mayor que la última aceptada. Se conserva sin cambios
+    respecto a la versión anterior (el diagnóstico comprobó que, una vez
+    quitado el índice y con encabezados al inicio de línea, la secuencia
+    del cuerpo del PPCU es ascendente completa: 1.1...1.24.4, 3.1...3.14,
+    4.1...4.4, 6.1...6.3, 7.1...7.3.3, 8.1...8.2; los reinicios entre
+    capítulos (3.1 tras 1.24.4, 6.1 tras 4.4...) son ascendentes en
+    comparación por tupla, y los cruces descendentes (1.1, 2.1, 6.1 de la
+    matriz del anexo) siguen rechazándose)."""
+    matches_aceptados = []
+    ultima_clave = ()
+    for m in matches:
+        clave_actual = clave(m.group(1))
+        if not matches_aceptados or clave_actual > ultima_clave:
+            matches_aceptados.append(m)
+            ultima_clave = clave_actual
+    return matches_aceptados
+
+
+def _split_sections_multilinea(text: str):
+    """Camino M1.1 para documentos con estructura de líneas (PPCU).
+
+    Solo se acepta como encabezado una coincidencia al inicio de línea
+    (con espacios opcionales delante). El índice ya se retiró con
+    strip_toc_block(), así que aquí no vuelve a aceptarse: si una entrada
+    de índice sobreviviera, la regla de inicio de línea la deja en su
+    línea, y el filtro ascendente evita aceptarla dos veces.
+    """
+    raw_matches = [
+        m for m in SECCION_DECIMAL_RE.finditer(text)
+        if _en_inicio_de_linea(text, m.start()) and _seccion_valida(m.group(1))
+    ]
 
     def clave(numero: str):
         return tuple(int(p) for p in numero.split("."))
 
-    matches = []
-    ultima_clave = ()
-    for m in raw_matches:
-        clave_actual = clave(m.group(1))
-        if not matches or clave_actual > ultima_clave:
-            matches.append(m)
-            ultima_clave = clave_actual
+    matches = _filtrar_secuencia_ascendente(raw_matches, clave)
 
     sections = []
     for i, m in enumerate(matches):
@@ -301,10 +468,94 @@ def split_sections_pddu(text: str):
         start = m.end()
         end = matches[i + 1].start() if i + 1 < len(matches) else len(text)
         chunk_text = text[start:end].strip()
-        title_match = re.match(r"(.{5,100}?)(?:\.\s+[A-ZÁÉÍÓÚ]|$)", chunk_text)
-        titulo_seccion = title_match.group(1).strip() if title_match else chunk_text[:80]
-        sections.append((numero, titulo_seccion, chunk_text, m.start()))
+        titulo_seccion = _titulo_desde_primer_linea(chunk_text)
+        sections.append((numero, titulo_seccion, chunk_text, m.start(), m.end()))
     return sections
+
+
+def _split_sections_flujo(text: str):
+    """Camino original (documento de flujo continuo, sin líneas útiles:
+    PDDU Cuauhtémoc). Se conserva intacto el comportamiento previo a M1.1."""
+    raw_matches = [m for m in SECCION_DECIMAL_RE.finditer(text) if _seccion_valida(m.group(1))]
+
+    def clave(numero: str):
+        return tuple(int(p) for p in numero.split("."))
+
+    matches = _filtrar_secuencia_ascendente(raw_matches, clave)
+
+    sections = []
+    for i, m in enumerate(matches):
+        numero = m.group(1)
+        start = m.end()
+        end = matches[i + 1].start() if i + 1 < len(matches) else len(text)
+        chunk_text = text[start:end].strip()
+        # El texto plano original (pre-M1.1) no tenía saltos de línea, así
+        # que la extracción de título se hace sobre la versión colapsada,
+        # para reproducir el comportamiento previo al pie de la letra.
+        plano = " ".join(chunk_text.split())
+        title_match = re.match(r"(.{5,100}?)(?:\.\s+[A-ZÁÉÍÓÚ]|$)", plano)
+        titulo_seccion = title_match.group(1).strip() if title_match else chunk_text[:80]
+        sections.append((numero, titulo_seccion, chunk_text, m.start(), m.end()))
+    return sections
+
+
+def split_sections_pddu(text: str):
+    """Chunking para Programas de Desarrollo Urbano (PDDU/PPCU), que no usan
+    'Artículo N.' sino secciones numeradas con decimales (4.1, 4.2, 4.3.1...).
+
+    M1.1: el comportamiento ahora depende de la estructura del texto:
+
+    - Documento multilínea (>= UMBRAL_DOCUMENTO_MULTI_LINEA líneas no
+      vacías; caso PPCU Hipódromo): los encabezados reales van al inicio
+      de su propia línea (p. ej. "1.8. Usos del Suelo"), así que solo se
+      aceptan coincidencias al inicio de línea. Esto evita que cifras y
+      referencias numéricas dentro de párrafos o tablas (29.90, 36.57,
+      los cruces de la matriz del anexo...) se conviertan en encabezados.
+    - Documento de flujo continuo (pocas líneas; caso PDDU Cuauhtémoc,
+      volcado de PyPDF2 prácticamente en un renglón): se conserva el
+      comportamiento original exacto.
+
+    En ambos caminos se mantiene la regla de secuencia ascendente, que
+    sigue filtrando referencias cruzadas y numeraciones incidentales.
+
+    Devuelve una lista de (numero_seccion, titulo_seccion, texto, pos,
+    fin_encabezado)."""
+    lineas = [l for l in text.split("\n") if l.strip()]
+    if len(lineas) >= UMBRAL_DOCUMENTO_MULTI_LINEA:
+        return _split_sections_multilinea(text)
+    return _split_sections_flujo(text)
+
+
+def _indice_cuerpo_desde(lineas: list, desde: int):
+    """M1.1: localiza el inicio del cuerpo del documento después del
+    marcador ÍNDICE.
+
+    Regla (verificada en el PPCU): el índice lista los capítulos romanos
+    y el cuerpo los repite, con el mismo título. El cuerpo empieza en la
+    PRIMERA repetición de un título de capítulo ya visto dentro del
+    índice (los títulos se normalizan: mayúsculas, espacios colapsados,
+    sin punto final). Se exige que esa línea repetida tenga encima una
+    línea decorativa de reglas ("===="), marca del bloque de encabezado
+    del cuerpo en el PPCU.
+    Devuelve el índice de línea donde inicia la decoración del cuerpo, o
+    None si no hay repetición (y entonces no se corta nada)."""
+    vistos = set()
+    norm = _normalizar_titulo_encabezado
+    for i in range(desde + 1, len(lineas)):
+        m = ROMAN_HEADING_RE.match(lineas[i])
+        if not m:
+            continue
+        nombre = norm(m.group(2))
+        decor_arriba = i > 0 and DECORACION_RE.match(lineas[i - 1]) is not None
+        if decor_arriba and nombre in vistos:
+            return i - 1
+        vistos.add(nombre)
+    return None
+
+
+def _normalizar_titulo_encabezado(titulo: str) -> str:
+    titulo = titulo.strip().upper().rstrip(".").strip()
+    return re.sub(r"\s+", " ", titulo)
 
 
 def strip_toc_block(text: str) -> str:
@@ -314,13 +565,38 @@ def strip_toc_block(text: str) -> str:
     el índice generaba encabezados de sección duplicados que chocaban con el
     filtro de secuencia ascendente al llegar al cuerpo real -- se detectó
     con el PDDU de Cuauhtémoc, cuyo índice interno (48 líneas de puntos
-    guía en un solo bloque) producía solo 2 fragmentos en vez de decenas."""
-    dot_leaders = list(re.finditer(r"\.{5,}\s*\d{1,4}", text))
-    if len(dot_leaders) < 5:
-        return text
-    inicio = dot_leaders[0].start()
-    fin = dot_leaders[-1].end()
-    return text[:inicio] + " " + text[fin:]
+    guía en un solo bloque) producía solo 2 fragmentos en vez de decenas.
+
+    M1.1: el PPCU Hipódromo NO usa puntos guía, por lo que el método de los
+    líderes de puntos no lo identificaba (0 coincidencias en el
+    diagnóstico). Se agrega un segundo método para índices con estructura
+    de líneas: si existe un marcador "ÍNDICE" y después de él se REPITE
+    un título de capítulo romano ya listado en el índice (con línea
+    decorativa encima), se elimina todo el bloque desde el marcador hasta
+    el inicio del cuerpo. El índice del PPCU va desde el marcador
+    "ÍNDICE" hasta la repetición de "I. FUNDAMENTACIÓN, MOTIVACIÓN Y
+    DIAGNÓSTICO" en el cuerpo; localizado el bloque, se eliminan las
+    entradas y con ellas la causa de que el filtro ascendente las
+    aceptara antes que los encabezados reales del cuerpo."""
+    resultado = text
+    # 1) Método original: bloque delimitado por líneas de puntos guía.
+    dot_leaders = list(re.finditer(r"\.{5,}\s*\d{1,4}", resultado))
+    if len(dot_leaders) >= 5:
+        inicio = dot_leaders[0].start()
+        fin = dot_leaders[-1].end()
+        resultado = resultado[:inicio] + " " + resultado[fin:]
+    # 2) M1.1: índice con marcador y estructura de líneas, sin puntos guía.
+    lineas = resultado.split("\n")
+    idx_marker = None
+    for i, linea in enumerate(lineas):
+        if INDICE_MARKER_RE.match(linea):
+            idx_marker = i
+            break
+    if idx_marker is not None:
+        inicio_cuerpo = _indice_cuerpo_desde(lineas, idx_marker)
+        if inicio_cuerpo is not None:
+            resultado = "\n".join(lineas[:idx_marker] + lineas[inicio_cuerpo:])
+    return resultado
 
 
 def process_pddu_document(reviewed_path: str, titulo_completo: str, jurisdiccion: str,
@@ -331,34 +607,132 @@ def process_pddu_document(reviewed_path: str, titulo_completo: str, jurisdiccion
     text = strip_toc_block(text)
     sections = split_sections_pddu(text)
 
+    es_multi = (
+        len([l for l in text.split("\n") if l.strip()]) >= UMBRAL_DOCUMENTO_MULTI_LINEA
+    )
+
     chunks = []
-    for numero, titulo_seccion, texto, _pos in sections:
-        if len(texto) < 15:
-            continue
-        capitulo = numero.split(".")[0]
-        chunk = LegalChunk(
-            chunk_id=hashlib.sha1(f"{titulo_completo}-{numero}".encode()).hexdigest()[:12],
-            tipo_documento=tipo_documento,
-            titulo_completo=titulo_completo,
-            jurisdiccion=jurisdiccion,
-            fecha_publicacion=None,
-            fecha_ultima_reforma=None,
-            estado_vigencia="Vigente",
-            titulo=f"Capítulo {capitulo}",
-            capitulo=None,
-            seccion=numero,
-            articulo=numero,
-            fraccion=None,
-            contexto_superior=titulo_seccion,
-            tema_principal=titulo_seccion,
-            tipo_disposicion=None,
-            sujetos_obligados=[],
-            cita_legal=f"{titulo_completo}, Sección {numero} ({titulo_seccion})",
-            fuente=fuente,
-            texto=texto,
-            needs_review=True,
-        )
-        chunks.append(chunk)
+    if not es_multi:
+        # Camino original (PDDU Cuauhtémoc): solo secciones decimales,
+        # con el filtro de longitud previo a M1.1.
+        for numero, titulo_seccion, texto, _pos, _fin in sections:
+            if len(texto) < 15:
+                continue
+            capitulo = numero.split(".")[0]
+            chunk = LegalChunk(
+                chunk_id=hashlib.sha1(f"{titulo_completo}-{numero}".encode()).hexdigest()[:12],
+                tipo_documento=tipo_documento,
+                titulo_completo=titulo_completo,
+                jurisdiccion=jurisdiccion,
+                fecha_publicacion=None,
+                fecha_ultima_reforma=None,
+                estado_vigencia="Vigente",
+                titulo=f"Capítulo {capitulo}",
+                capitulo=None,
+                seccion=numero,
+                articulo=numero,
+                fraccion=None,
+                contexto_superior=titulo_seccion,
+                tema_principal=titulo_seccion,
+                tipo_disposicion=None,
+                sujetos_obligados=[],
+                cita_legal=f"{titulo_completo}, Sección {numero} ({titulo_seccion})",
+                fuente=fuente,
+                texto=texto,
+                needs_review=True,
+            )
+            chunks.append(chunk)
+        return [asdict(c) for c in chunks]
+
+    # Camino M1.1 (PPCU Hipódromo): fusiona capítulos romanos (II. IMAGEN
+    # OBJETIVO, V. ESTRATEGIA ECONÓMICA...) con secciones decimales en una
+    # única lista de límites ordenados por posición. Cada chunk cubre el
+    # texto desde el fin de su encabezado hasta el inicio del límite
+    # siguiente, de modo que no se pierde contenido entre límites
+    # consecutivos. El texto de los encabezados romanos se conserva dentro
+    # del texto de su chunk; para los decimales, el encabezado ya venía
+    # incluido desde la versión anterior (el título inicia el texto).
+    limites = []
+    for m in ROMAN_HEADING_RE.finditer(text):
+        limites.append({
+            "pos": m.start(),
+            "fin": m.end(),
+            "tipo": "capitulo",
+            "numero": m.group(1),
+            "titulo": m.group(2).strip(),
+        })
+    for numero, titulo_seccion, _texto, pos, fin in sections:
+        limites.append({
+            "pos": pos,
+            "fin": fin,
+            "tipo": "seccion",
+            "numero": numero,
+            "titulo": titulo_seccion,
+        })
+    limites.sort(key=lambda b: b["pos"])
+
+    capitulo_num = None
+    capitulo_titulo = None
+    for i, lim in enumerate(limites):
+        siguiente = limites[i + 1]["pos"] if i + 1 < len(limites) else len(text)
+        if lim["tipo"] == "capitulo":
+            capitulo_num = lim["numero"]
+            capitulo_titulo = lim["titulo"]
+            # El encabezado romano queda dentro del texto de su chunk.
+            texto = text[lim["pos"]:siguiente].strip()
+            chunk = LegalChunk(
+                chunk_id=hashlib.sha1(f"{titulo_completo}-{lim['numero']}".encode()).hexdigest()[:12],
+                tipo_documento=tipo_documento,
+                titulo_completo=titulo_completo,
+                jurisdiccion=jurisdiccion,
+                fecha_publicacion=None,
+                fecha_ultima_reforma=None,
+                estado_vigencia="Vigente",
+                titulo=f"Capítulo {lim['numero']}",
+                capitulo=None,
+                seccion=lim["numero"],
+                articulo=lim["numero"],
+                fraccion=None,
+                contexto_superior=lim["titulo"],
+                tema_principal=lim["titulo"],
+                tipo_disposicion=None,
+                sujetos_obligados=[],
+                cita_legal=f"{titulo_completo}, Capítulo {lim['numero']} ({lim['titulo']})",
+                fuente=fuente,
+                texto=texto,
+                needs_review=True,
+            )
+            chunks.append(chunk)
+        else:
+            numero = lim["numero"]
+            titulo_seccion = lim["titulo"]
+            texto = text[lim["fin"]:siguiente].strip()
+            cita = (f"{titulo_completo}, Cap. {capitulo_num}, "
+                    f"Sección {numero} ({titulo_seccion})" if capitulo_num
+                    else f"{titulo_completo}, Sección {numero} ({titulo_seccion})")
+            chunk = LegalChunk(
+                chunk_id=hashlib.sha1(f"{titulo_completo}-{numero}".encode()).hexdigest()[:12],
+                tipo_documento=tipo_documento,
+                titulo_completo=titulo_completo,
+                jurisdiccion=jurisdiccion,
+                fecha_publicacion=None,
+                fecha_ultima_reforma=None,
+                estado_vigencia="Vigente",
+                titulo=f"Capítulo {capitulo_num}" if capitulo_num else f"Capítulo {numero.split('.')[0]}",
+                capitulo=f"{capitulo_num}. {capitulo_titulo}" if capitulo_num else None,
+                seccion=numero,
+                articulo=numero,
+                fraccion=None,
+                contexto_superior=titulo_seccion,
+                tema_principal=titulo_seccion,
+                tipo_disposicion=None,
+                sujetos_obligados=[],
+                cita_legal=cita,
+                fuente=fuente,
+                texto=texto,
+                needs_review=True,
+            )
+            chunks.append(chunk)
     return [asdict(c) for c in chunks]
 
 
@@ -372,6 +746,7 @@ def process_document(reviewed_path: str, titulo_completo: str, jurisdiccion: str
 
     fecha_publicacion, fecha_reforma = extract_document_dates(raw_text)
     text = clean_running_noise(raw_text, titulo_completo)
+    text = _reparar_digitos_partidos(text)
 
     entidades_documento = []
     if _NER_AVAILABLE:
@@ -384,7 +759,15 @@ def process_document(reviewed_path: str, titulo_completo: str, jurisdiccion: str
         print("[aviso] spaCy/es_core_news_sm no disponible: sujetos_obligados quedará vacío.")
 
     hierarchy_markers = split_by_hierarchy(text)
-    articles = split_articles(text)
+
+    # J-28 (2026-12-01): los transitorios de la ley y de sus decretos de
+    # reforma quedaban pegados al último artículo (el texto del último
+    # artículo corría hasta el fin del documento), concentrando decenas de
+    # miles de caracteres en un solo chunk con el metadato de ese artículo.
+    # Se separan y se les generan chunks propios, uno por bloque
+    # (transitorios de la ley, transitorios de cada decreto).
+    articulos_texto, transitorios_texto = _separar_transitorios(text)
+    articles = split_articles(articulos_texto)
 
     chunks = []
     for articulo_num, articulo_texto, pos in articles:
@@ -427,7 +810,43 @@ def process_document(reviewed_path: str, titulo_completo: str, jurisdiccion: str
             )
             chunks.append(chunk)
 
-    return [asdict(c) for c in chunks]
+    # J-28: chunks de transitorios, uno por bloque (ley / cada decreto).
+    if transitorios_texto:
+        marcas = list(TRANSITORIOS_MARK_RE.finditer(transitorios_texto))
+        contexto = current_hierarchy_at(hierarchy_markers, len(articulos_texto))
+        for idx, m in enumerate(marcas):
+            end = marcas[idx + 1].start() if idx + 1 < len(marcas) else len(transitorios_texto)
+            texto_bloque = transitorios_texto[m.start():end].strip()
+            if len(texto_bloque) < 10:
+                continue
+            chunks.append(
+                {
+                    "chunk_id": hashlib.sha1(
+                        f"{titulo_completo}-transitorios-{idx}".encode()
+                    ).hexdigest()[:12],
+                    "tipo_documento": tipo_documento,
+                    "titulo_completo": titulo_completo,
+                    "jurisdiccion": jurisdiccion,
+                    "fecha_publicacion": fecha_publicacion,
+                    "fecha_ultima_reforma": fecha_reforma,
+                    "estado_vigencia": "Vigente",
+                    "titulo": contexto["titulo"],
+                    "capitulo": contexto["capitulo"],
+                    "seccion": contexto["seccion"],
+                    "articulo": None,
+                    "fraccion": None,
+                    "contexto_superior": "Transitorios",
+                    "tema_principal": "Transitorios",
+                    "tipo_disposicion": None,
+                    "sujetos_obligados": [],
+                    "cita_legal": f"{titulo_completo}, Transitorios",
+                    "fuente": fuente,
+                    "texto": texto_bloque,
+                    "needs_review": True,
+                }
+            )
+
+    return [asdict(c) if isinstance(c, LegalChunk) else c for c in chunks]
 
 
 def main():

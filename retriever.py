@@ -14,6 +14,14 @@ import boto3
 
 from generar_embeddings import generate_embedding, DIMENSIONS
 
+# Identificadores del instrumento por defecto (PPCU Hipódromo, Tabla 22).
+# Se definen antes de las funciones de recuperación porque sus valores por
+# defecto los referencian; el registro completo de instrumentos
+# (INSTRUMENTOS_ESTRUCTURADOS) se define más abajo, junto a
+# resolve_instrumento().
+HIPPODROMO_DOCUMENTO_ID = "ppdu_hipodromo"
+HIPODROMO_TABLA_ID = "tabla_22"
+
 
 def _build_retrieval_sql(mode):
     """Construye la consulta híbrida para psql o psycopg."""
@@ -382,7 +390,12 @@ def retrieve(
 
 
 def _build_land_use_sql(mode):
-    """Construye la consulta SQL de la Tabla 22 según el modo de conexión."""
+    """Construye la consulta SQL de compatibilidad de usos de suelo.
+
+    documento_id y tabla_id del instrumento se reciben SIEMPRE como
+    parámetros (nunca interpolados) para que cada consulta lea exclusivamente
+    la tabla del instrumento solicitado, sin mezclar procedencias.
+    """
     if mode == "local":
         sql = r"""
     SELECT COALESCE(json_agg(row_to_json(result)), '[]'::json)::text
@@ -398,8 +411,8 @@ def _build_land_use_sql(mode):
             fuente_paginas,
             needs_review AS pendiente_revision
         FROM land_use_compatibility
-        WHERE documento_id = 'ppdu_hipodromo'
-          AND tabla_id = 'tabla_22'
+        WHERE documento_id = :'documento_id'
+          AND tabla_id = :'tabla_id'
           AND zonificacion = :'zonification'
           AND (
               LOWER(actividad_original) = LOWER(:'activity')
@@ -454,8 +467,10 @@ def _retrieve_land_use_local(
     port,
     database,
     username,
+    documento_id=HIPPODROMO_DOCUMENTO_ID,
+    tabla_id=HIPODROMO_TABLA_ID,
 ):
-    """Ejecuta la consulta de la Tabla 22 mediante psql y PGPASSFILE."""
+    """Ejecuta la consulta estructurada mediante psql y PGPASSFILE."""
 
     pgpassfile = os.environ.get("PGPASSFILE")
 
@@ -474,6 +489,8 @@ def _retrieve_land_use_local(
         "-U", username,
         "-d", database,
         "-v", "ON_ERROR_STOP=1",
+        "-v", f"documento_id={documento_id}",
+        "-v", f"tabla_id={tabla_id}",
         "-v", f"activity={activity.strip()}",
         "-v", f"zonification={zonification}",
     ]
@@ -506,8 +523,10 @@ def _retrieve_land_use_aurora(
     secret_arn=None,
     secrets_client=None,
     region_name="us-east-1",
+    documento_id=HIPPODROMO_DOCUMENTO_ID,
+    tabla_id=HIPODROMO_TABLA_ID,
 ):
-    """Ejecuta la consulta de la Tabla 22 directamente contra Aurora mediante psycopg."""
+    """Ejecuta la consulta estructurada directamente contra Aurora mediante psycopg."""
 
     credentials = _get_aurora_credentials(
         secret_arn=secret_arn,
@@ -518,8 +537,8 @@ def _retrieve_land_use_aurora(
     sql = _build_land_use_sql("aurora")
 
     parameters = {
-        "documento_id": "ppdu_hipodromo",
-        "tabla_id": "tabla_22",
+        "documento_id": documento_id,
+        "tabla_id": tabla_id,
         "zonification": zonification,
         "activity": activity.strip(),
     }
@@ -548,8 +567,21 @@ def retrieve_land_use(
     secret_arn=None,
     secrets_client=None,
     region_name="us-east-1",
+    instrumento=None,
 ):
-    """Busca una actividad y zonificación en la Tabla 22 de Hipódromo.
+    """Busca una actividad y zonificación en la tabla estructurada del instrumento.
+
+    instrumento:
+        None             -> se resuelve por la zonificación (zonas exclusivas
+                            CB -> PDDU Cuauhtémoc, HCS -> PPCU Hipódromo) o,
+                            en su defecto, el instrumento por defecto
+                            (PPCU Hipódromo), preservando el comportamiento
+                            previo a J-22.
+        Nombre de clave  -> instrumento explícito de INSTRUMENTOS_ESTRUCTURADOS.
+
+    La validación de la zonificación se hace contra las zonificaciones del
+    instrumento resuelto (el Cuadro 15 admite CB pero no HCS, y la Tabla 22
+    admite HCS pero no CB). Los estados nunca se infieren.
 
     connection_mode:
         local  -> psql, PGPASSFILE y túnel SSM en puerto 15432.
@@ -563,11 +595,18 @@ def retrieve_land_use(
         raise ValueError("La zonificación debe ser texto.")
 
     zonification = zonification.strip().upper()
-    valid_zonifications = {"H", "HC", "HO", "HM", "HCS", "E", "EA"}
+
+    instrumento = resolve_instrumento(
+        instrumento=instrumento,
+        zonification=zonification,
+    )
+    config = INSTRUMENTOS_ESTRUCTURADOS[instrumento]
+    valid_zonifications = config["zonificaciones"]
 
     if zonification not in valid_zonifications:
         raise ValueError(
-            f"Zonificación no válida: {zonification}. "
+            f"Zonificación no válida para {config['tabla_nombre']} "
+            f"({config['documento']}): {zonification or '(vacía)'}. "
             f"Valores admitidos: {', '.join(sorted(valid_zonifications))}."
         )
 
@@ -579,6 +618,8 @@ def retrieve_land_use(
             port=port,
             database=database,
             username=username,
+            documento_id=config["documento_id"],
+            tabla_id=config["tabla_id"],
         )
 
     if connection_mode == "aurora":
@@ -588,6 +629,8 @@ def retrieve_land_use(
             secret_arn=secret_arn,
             secrets_client=secrets_client,
             region_name=region_name,
+            documento_id=config["documento_id"],
+            tabla_id=config["tabla_id"],
         )
 
     raise ValueError(
@@ -599,9 +642,79 @@ logger = logging.getLogger(__name__)
 
 VALID_ZONIFICATIONS = {"H", "HC", "HO", "HM", "HCS", "E", "EA"}
 
-HIPPODROMO_DOCUMENTO_ID = "ppdu_hipodromo"
-HIPODROMO_TABLA_ID = "tabla_22"
 GENERAL_TABLE22_TIPO_EVIDENCIA = "structured_table_summary"
+
+# ---------------------------------------------------------------------------
+# Registro de instrumentos con evidencia estructurada de tablas (contrato
+# común de recuperación estructurada, J-22).
+#
+# Cada instrumento conserva su propia función jurídica, zonificaciones y
+# procedencia. Las consultas NUNCA mezclan registros de instrumentos
+# distintos: el SQL filtra siempre por documento_id y tabla_id del
+# instrumento resuelto, y los resultados se etiquetan con esa procedencia.
+# ---------------------------------------------------------------------------
+INSTRUMENTOS_ESTRUCTURADOS = {
+    "ppcu_hipodromo": {
+        "documento_id": "ppdu_hipodromo",
+        "tabla_id": "tabla_22",
+        "documento": "Programa Parcial de Desarrollo Urbano Hipódromo",
+        "tabla_nombre": "Tabla 22",
+        "cita_prefijo": "PPCU Hipódromo, Tabla 22",
+        "zonificaciones": {"H", "HC", "HO", "HM", "HCS", "E", "EA"},
+        "tipo_tabla": "compatibilidad_uso_suelo",
+    },
+    "ppdu_cuauhtemoc": {
+        "documento_id": "ppdu_cuauhtemoc",
+        "tabla_id": "cuadro_15",
+        "documento": "Programa Delegacional de Desarrollo Urbano de Cuauhtémoc",
+        "tabla_nombre": "Cuadro 15",
+        "cita_prefijo": "PDDU Cuauhtémoc, Cuadro 15",
+        # Zonas según el Cuadro 15 recuperado del PDF (la séptima es CB,
+        # no HCS). Estados literales: permitido / prohibido.
+        "zonificaciones": {"H", "HO", "HC", "HM", "CB", "E", "EA"},
+        "tipo_tabla": "compatibilidad_uso_suelo",
+    },
+}
+
+INSTRUMENTO_POR_DEFECTO = "ppcu_hipodromo"
+
+# Zonificaciones que solo existen en un instrumento: resuelven el
+# instrumento de forma determinística. No es inferencia jurídica: solo
+# decide de qué tabla estructurada se lee; los estados jamás se infieren.
+ZONAS_EXCLUSIVAS = {
+    "CB": "ppdu_cuauhtemoc",     # solo existe en el Cuadro 15 del PDDU
+    "HCS": "ppcu_hipodromo",     # solo existe en la Tabla 22 del PPCU
+}
+
+# Unión de las zonificaciones de todos los instrumentos: una zona que
+# pertenezca a cualquiera de ellas es candidata a consulta estructurada
+# (la pertenencia a un instrumento concreto se resuelve después).
+ZONIFICACIONES_ESTRUCTURADAS = set().union(
+    *(config["zonificaciones"] for config in INSTRUMENTOS_ESTRUCTURADOS.values())
+)
+
+
+def resolve_instrumento(instrumento=None, zonification=None):
+    """Resuelve el instrumento estructurado para una consulta.
+
+    - instrumento explícito: debe existir en INSTRUMENTOS_ESTRUCTURADOS.
+    - sin instrumento explícito: una zonificación exclusiva de un
+      instrumento (CB -> PDDU Cuauhtémoc; HCS -> PPCU Hipódromo) lo
+      determina; cualquier otra zona usa el instrumento por defecto
+      (PPCU Hipódromo), preservando el comportamiento previo a J-22.
+    """
+    if instrumento is not None:
+        if instrumento not in INSTRUMENTOS_ESTRUCTURADOS:
+            raise ValueError(
+                "Instrumento estructurado no reconocido: "
+                f"{instrumento}. Instrumentos disponibles: "
+                + ", ".join(sorted(INSTRUMENTOS_ESTRUCTURADOS))
+            )
+        return instrumento
+    zona = (zonification or "").strip().upper()
+    if zona in ZONAS_EXCLUSIVAS:
+        return ZONAS_EXCLUSIVAS[zona]
+    return INSTRUMENTO_POR_DEFECTO
 
 
 class StructuredRetrievalError(RuntimeError):
@@ -1007,12 +1120,17 @@ def retrieve_table_22_general(
 
 
 def _is_valid_structured_request(activity, zonification):
-    """Determina si activity y zonification cumplen los criterios estrictos para consulta estructurada."""
+    """Determina si activity y zonification cumplen los criterios estrictos para consulta estructurada.
+
+    La zonificación se valida contra la unión de las zonificaciones de los
+    instrumentos registrados (incluye CB del Cuadro 15); el instrumento
+    concreto se resuelve con resolve_instrumento().
+    """
     if not isinstance(activity, str) or not activity.strip():
         return False
     if not isinstance(zonification, str) or not zonification.strip():
         return False
-    if zonification.strip().upper() not in VALID_ZONIFICATIONS:
+    if zonification.strip().upper() not in ZONIFICACIONES_ESTRUCTURADAS:
         return False
     return True
 
@@ -1031,13 +1149,16 @@ def retrieve_hybrid(
     secret_arn=None,
     secrets_client=None,
     region_name="us-east-1",
+    instrumento=None,
 ):
-    """Recuperación híbrida: combina búsqueda semántica amplia y consulta estructurada de Tabla 22.
+    """Recuperación híbrida: búsqueda semántica amplia y consulta estructurada.
 
     Reglas de enrutamiento:
     - Ejecuta siempre recuperación semántica vía `retrieve()`. Los errores en esta ruta se propagan.
     - Escenario B: si `activity` y `zonification` son explícitos y válidos, ejecuta la consulta
-      estructurada vía `retrieve_land_use()`. No infiere parámetros a partir del texto de la
+      estructurada vía `retrieve_land_use()`. El instrumento estructurado se resuelve con
+      `resolve_instrumento()` (instrumento explícito, zonificación exclusiva CB/HCS o el
+      instrumento por defecto, PPCU Hipódromo). No infiere parámetros a partir del texto de la
       pregunta. Un fallo técnico (conexión, SQL, credenciales) lanza `StructuredRetrievalError`;
       una consulta sin coincidencias lanza `Table22NoRecords`: no se continúa con la evidencia
       semántica como sustituto y no se infiere que la actividad esté permitida o prohibida.
@@ -1106,7 +1227,30 @@ def retrieve_hybrid(
 
     # 2. Escenario B: recuperación estructurada puntual (actividad + zonificación)
     structured_results = []
+    instrumento_resuelto = None
     if _is_valid_structured_request(activity, zonification):
+        # La zonificación normalizada decide (o el instrumento explícito)
+        # de qué tabla estructurada se lee: nunca se mezclan registros de
+        # instrumentos distintos en una misma consulta.
+        instrumento_resuelto = resolve_instrumento(
+            instrumento=instrumento,
+            zonification=zonification,
+        )
+        config_instrumento = INSTRUMENTOS_ESTRUCTURADOS[instrumento_resuelto]
+
+        # Rechazo controlado de combinaciones instrumento/zonificación
+        # incompatibles (p. ej., HCS con el Cuadro 15 del PDDU): se detecta
+        # antes de consultar la base y se comunica sin inferir estados.
+        if zonification.strip().upper() not in config_instrumento["zonificaciones"]:
+            raise StructuredRetrievalError(
+                f"La zonificación '{zonification.strip().upper()}' no pertenece "
+                f"a {config_instrumento['tabla_nombre']} "
+                f"({config_instrumento['documento']}). Zonificaciones válidas "
+                "para este instrumento: "
+                + ", ".join(sorted(config_instrumento["zonificaciones"]))
+                + ". No se consultó la base ni se inferió ningún estado."
+            )
+
         try:
             raw_structured = retrieve_land_use(
                 activity=activity.strip(),
@@ -1119,20 +1263,21 @@ def retrieve_hybrid(
                 secret_arn=secret_arn,
                 secrets_client=secrets_client,
                 region_name=region_name,
+                instrumento=instrumento_resuelto,
             )
         except (StructuredRetrievalError, Table22NoRecords):
             raise
         except Exception as exc:
             # Fallo técnico (conexión, SQL, psycopg, credenciales/secretos o
-            # cualquier error de ejecución que impida recuperar Tabla 22):
-            # la evidencia semántica no es sustituto de la estructurada; se
-            # propaga un error tipado para respuesta controlada. La cadena
-            # (raise ... from_exc) conserva el diagnóstico para los logs
-            # sin exponer credenciales.
+            # cualquier error de ejecución que impida recuperar la tabla
+            # estructurada): la evidencia semántica no es sustituto de la
+            # estructurada; se propaga un error tipado para respuesta
+            # controlada. La cadena (raise ... from exc) conserva el
+            # diagnóstico para los logs sin exponer credenciales.
             raise StructuredRetrievalError(
                 "No fue posible consultar la evidencia estructurada de "
-                "Tabla 22 (PPCU Hipódromo): la consulta a la base de datos "
-                f"falló ({type(exc).__name__})."
+                f"{config_instrumento['cita_prefijo']}: la consulta a la "
+                f"base de datos falló ({type(exc).__name__})."
             ) from exc
 
         if not raw_structured:
@@ -1140,7 +1285,8 @@ def retrieve_hybrid(
             # técnico, pero tampoco evidencia. Se impide inferir estado.
             raise Table22NoRecords(
                 "La consulta estructurada se ejecutó correctamente pero no "
-                "encontró coincidencias en la Tabla 22 para la actividad y "
+                f"encontró coincidencias en {config_instrumento['tabla_nombre']} "
+                f"({config_instrumento['documento']}) para la actividad y "
                 "zonificación indicadas. No puede concluirse que la "
                 "actividad esté permitida ni prohibida."
             )
@@ -1153,9 +1299,11 @@ def retrieve_hybrid(
             seen_structured_keys.add(key)
             entry = dict(row)
             entry["tipo_evidencia"] = "structured_row"
-            entry.setdefault("documento", "Programa Parcial de Desarrollo Urbano Hipódromo")
-            entry.setdefault("documento_id", "ppdu_hipodromo")
-            entry.setdefault("tabla_id", "tabla_22")
+            entry.setdefault("documento", config_instrumento["documento"])
+            entry.setdefault("documento_id", config_instrumento["documento_id"])
+            entry.setdefault("tabla_id", config_instrumento["tabla_id"])
+            entry.setdefault("tabla_nombre", config_instrumento["tabla_nombre"])
+            entry.setdefault("instrumento", instrumento_resuelto)
             structured_results.append(entry)
 
     # 3. Escenario C: pregunta general sobre Tabla 22, sin exigir actividad ni zonificación

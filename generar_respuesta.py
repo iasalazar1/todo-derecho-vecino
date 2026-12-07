@@ -13,6 +13,7 @@ from pathlib import Path
 from typing import Any, Callable
 
 from retriever import (
+    INSTRUMENTOS_ESTRUCTURADOS,
     MissingStructuredParameters,
     StructuredRetrievalError,
     Table22NoRecords,
@@ -25,10 +26,34 @@ CITATION_PATTERN = re.compile(r"\[(F\d+)\]")
 ASTERISK_MARK = "*"
 NOTA_PENDIENTE_ADVERTENCIA = (
     "Advertencia: el estado contiene un asterisco (*) que remite a una nota "
-    "de la Tabla 22; la nota asociada no está disponible en la tabla "
-    "estructurada y su condición está pendiente de interpretación. No debe "
-    "interpretarse como autorización incondicional."
+    "de la tabla de usos del suelo; la nota asociada no está disponible en la "
+    "tabla estructurada y su condición está pendiente de interpretación. No "
+    "debe interpretarse como autorización incondicional."
 )
+
+# Fallback para registros etiquetados antes de J-22 (solo PPCU Hipódromo).
+_TABLA_POR_DEFECTO = "Tabla 22"
+_CITA_POR_DEFECTO = "PPCU Hipódromo, Tabla 22"
+
+
+def _identificar_instrumento(item: dict[str, Any]) -> tuple[str, str]:
+    """Deriva (nombre_de_tabla, cita_prefijo) del instrumento de la fila.
+
+    La etiqueta del instrumento (documento_id + tabla_id) la fija el
+    retriever al resolver el instrumento; aquí solo se traduce a las
+    etiquetas legibles de la cita. Registros sin etiqueta conocida usan el
+    fallback de la Tabla 22 del PPCU Hipódromo (comportamiento previo).
+    """
+    documento_id = item.get("documento_id")
+    tabla_id = item.get("tabla_id")
+    if documento_id and tabla_id:
+        for config in INSTRUMENTOS_ESTRUCTURADOS.values():
+            if (
+                config["documento_id"] == documento_id
+                and config["tabla_id"] == tabla_id
+            ):
+                return config["tabla_nombre"], config["cita_prefijo"]
+    return _TABLA_POR_DEFECTO, _CITA_POR_DEFECTO
 
 
 class CitationIntegrityError(ValueError):
@@ -196,8 +221,13 @@ def _render_estados_detallados(estados: Any) -> tuple[list[str], list[str], list
     return lineas, notas, asteriscos_sin_nota
 
 
-def _get_nota(item: dict[str, Any]) -> str:
-    """Devuelve la nota del registro solo si existe y es texto con contenido.
+def _get_nota(item: dict[str, Any], zonificacion: str | None = None) -> str:
+    """Devuelve la nota del registro solo si existe y tiene contenido.
+
+    Acepta dos formas, sin reinterpretarlas:
+    - `nota` como texto plano (formato Tabla 22 del PPCU).
+    - `nota_celda` / `notas_celda` como dict por zonificación (formato
+      Cuadro 15 del PDDU); con `zonificacion` se toma la nota de esa celda.
 
     No se incorporan notas cuando no hay relación comprobable con el registro
     (ausencia de la clave o valor vacío).
@@ -205,6 +235,15 @@ def _get_nota(item: dict[str, Any]) -> str:
     nota = item.get("nota")
     if isinstance(nota, str) and nota.strip():
         return nota.strip()
+
+    notas_celda = item.get("nota_celda") or item.get("notas_celda")
+    if isinstance(notas_celda, dict) and zonificacion:
+        valor = notas_celda.get(zonificacion)
+        if isinstance(valor, str) and valor.strip():
+            return valor.strip()
+        if isinstance(valor, list) and valor:
+            # Referencias de nota como [1] o ["1"]: se presentan literales.
+            return ", ".join(str(x) for x in valor)
     return ""
 
 
@@ -220,7 +259,7 @@ def _structured_row_fragment(item: dict[str, Any]) -> tuple[str, dict[str, Any]]
     subcategoria = item.get("subcategoria", "")
     fuente = item.get("fuente_archivo", "")
     paginas = _format_paginas(item.get("fuente_paginas"))
-    nota = _get_nota(item)
+    nota = _get_nota(item, zonificacion)
     advertencia_nota = False
 
     # Los estados se presentan literalmente: permitido, prohibido, por validar,
@@ -332,29 +371,32 @@ def _build_context(results: list[dict[str, Any]]) -> tuple[str, list[dict[str, A
             # --- Evidencia estructurada puntual (fila de land_use_compatibility) ---
             fragment, extra_source = _structured_row_fragment(item)
             source.update(extra_source)
-            # Trazabilidad documental de la fila estructurada
+            # Trazabilidad documental de la fila estructurada: el nombre de
+            # tabla y la cita se derivan del instrumento que etiquetó la
+            # fila (retriever.py), nunca de un texto incrustado.
+            _tabla, _cita = _identificar_instrumento(item)
             if not source.get("articulo"):
-                source["articulo"] = "Tabla 22"
+                source["articulo"] = _tabla
             if not source.get("cita_legal"):
                 referencia = (
-                    f"PPCU Hipódromo, Tabla 22 — {extra_source['actividad']} "
+                    f"{_cita} — {extra_source['actividad']} "
                     f"({extra_source['zonificacion']})"
                     if extra_source.get("actividad")
-                    else "PPCU Hipódromo, Tabla 22"
+                    else _cita
                 )
                 source["cita_legal"] = referencia
         elif _is_table_summary(item):
             # --- Evidencia estructurada general (resumen de Tabla 22 por actividad) ---
             fragment, extra_source = _table_summary_fragment(item)
             source.update(extra_source)
+            _tabla, _cita = _identificar_instrumento(item)
             if not source.get("articulo"):
-                source["articulo"] = "Tabla 22"
+                source["articulo"] = _tabla
             if not source.get("cita_legal"):
                 referencia = (
-                    "PPCU Hipódromo, Tabla 22 — "
-                    + str(extra_source.get("actividad") or "")
+                    f"{_cita} — {extra_source.get('actividad')}"
                     if extra_source.get("actividad")
-                    else "PPCU Hipódromo, Tabla 22"
+                    else _cita
                 )
                 source["cita_legal"] = referencia
         else:

@@ -71,9 +71,14 @@ def _response(status_code, payload):
     }
 
 def _parse_request(event):
-    """Parsea el evento HTTP y extrae question, top_k, activity, zonification.
+    """Parsea el evento HTTP y extrae question, top_k, activity, zonification, instrumento.
 
-    Returns (question, top_k, activity, zonification).
+    Returns (question, top_k, activity, zonification, instrumento).
+
+    `instrumento` es opcional y selecciona el instrumento estructurado a
+    consultar (p. ej., 'ppcu_hipodromo' o 'ppdu_cuauhtemoc'); si se omite,
+    retrieve_hybrid lo resuelve por la zonificación o usa el instrumento por
+    defecto. Los parámetros estructurados nunca se infieren del texto.
 
     Raises ValueError con mensaje descriptivo si los parámetros son inválidos.
     """
@@ -86,6 +91,7 @@ def _parse_request(event):
     top_k = body.get("top_k", 5)
     activity = body.get("activity")
     zonification = body.get("zonification")
+    instrumento = body.get("instrumento")
 
     # Validación: question es obligatorio
     if not question:
@@ -106,7 +112,11 @@ def _parse_request(event):
                 "Si se proporciona zonification, también debe proporcionarse activity."
             )
 
-    return question, top_k, activity, zonification
+    # Validación: instrumento debe ser texto o ausente
+    if instrumento is not None and not isinstance(instrumento, str):
+        raise ValueError("El campo instrumento debe ser texto.")
+
+    return question, top_k, activity, zonification, instrumento
 
 
 def lambda_handler(event, context):
@@ -118,7 +128,7 @@ def lambda_handler(event, context):
     Returns dict con la respuesta HTTP formateada.
     """
     # 1. Parsear y validar parámetros
-    question, top_k, activity, zonification = _parse_request(event)
+    question, top_k, activity, zonification, instrumento = _parse_request(event)
 
     # 2. Obtener cliente Bedrock
     bedrock_client = _get_bedrock_client()
@@ -180,6 +190,7 @@ def lambda_handler(event, context):
                 secret_arn=os.environ.get("DB_SECRET_ARN", ""),
                 region_name=AWS_REGION,
                 client=bedrock_client,
+                instrumento=instrumento,
             )
     else:
         # Path semántico: retrieve simple
