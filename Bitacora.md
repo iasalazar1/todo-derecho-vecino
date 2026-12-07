@@ -2747,3 +2747,127 @@ ejecutó.
 ### Alcance de esta integración
 
 Se conservan los estados remotos de J-26, J-27, J-28, J-29 y J-30; M1 permanece abierto. PR-01 a PR-09 siguen siendo decisiones humanas resueltas, sin cambiar `needs_review: true` ni `estado_revision: por_validar`. Los antecedentes locales se conservan como antecedentes y las discrepancias anteriores quedan pendientes de decisión humana.
+
+## 6-dic-2026 — Consolidación de la ruta de cierre de Semana 10 y cinco condiciones prioritarias
+
+**Propósito:** integrar al plan de Semana 10 cinco asuntos prioritarios identificados en la revisión del dictamen preliminar de M1. Esta entrada complementa —no sustituye ni reescribe— el plan original del 25-nov-2026, la actualización modular del 1-dic-2026 ni los avances registrados el 6-dic-2026.
+
+### 1. Jerarquía de la ruta de trabajo
+
+Se conservan las dos vistas de Semana 10 que ya existen en esta Bitácora:
+
+- El plan inicial de ocho frentes (M1–M8), que cubre integridad documental, chunks/embeddings, tablas, recuperación, evaluación, arquitectura/API/frontend, operación AWS y seguridad.
+- La actualización modular del 1-dic-2026, que precisa el pipeline documental y prevalece para el orden operativo inmediato: M1 extracción; M2 calidad de extracción y cotejo; M3 chunking/metadatos; M4 calidad de vectorización; M5 recuperación; M6 generación y citas; M7 integración/API/frontend; M8 evaluación, operación y entrega.
+
+**Estado operativo:** el trabajo inmediato permanece limitado a M1 y sus comprobaciones de calidad vinculadas. No se considera M1 aceptado ni se habilita M2/M3 por la existencia de informes, pruebas aisladas o archivos. Cada gate requiere evidencia y aceptación explícita.
+
+### 2. Cinco asuntos prioritarios incorporados al cierre
+
+#### C-01 — Criterio formal de aceptación de M1 y reproducción de pruebas
+
+**Relacionados:** plan inicial M1/M5; pipeline modular M1/M2; asuntos J-07/J-15 y S10.
+
+- Definir criterios verificables para cada uno de los cinco instrumentos del corpus.
+- Identificar PDF fuente, versión, páginas, artefactos derivados, hashes disponibles y relación entre ellos.
+- Reproducir las verificaciones con comandos registrados y conservar salidas completas.
+- Para cada hallazgo registrar identificador, instrumento, página, archivo/objeto/chunk, resultado, evidencia y resolución o bloqueo.
+- Separar comprobación documental, validación técnica, prueba AWS/E2E y revisión jurídica humana.
+- Preparar una matriz de aceptación con estado Comprobado, Parcial, Pendiente, Bloqueado o No aplica. La aceptación global de M1 requiere decisión expresa; no se deduce de porcentajes ni de conteos agregados.
+
+**Entregable:** matriz de aceptación M1 reproducible para los cinco instrumentos y relación explícita de bloqueos residuales.
+
+#### C-02 — Integridad de chunks de las tres leyes
+
+**Relacionados:** plan inicial M1/M2/M5; pipeline modular M1/M2/M3; J-28 y observaciones posteriores.
+
+- Reexaminar los artefactos vigentes de LEM 5.4, LDU 5.1 y LCC 2.9 contra sus PDF incorporados al corpus.
+- Comprobar transitorios, encabezados, artículos BIS/TER, asignación de metadatos, artículos cortos, preámbulos y fechas de publicación.
+- Distinguir los defectos ya corregidos por J-28 de las observaciones expresamente dejadas fuera de su alcance.
+- Verificar que los chunks actuales reflejen los derivados corregidos y que sus IDs, citas, páginas y metadatos sean consistentes.
+- No incorporar reformas posteriores ni sustituir los PDF del corpus: J-26 continúa postergado por decisión del usuario.
+- No regenerar chunks ni embeddings hasta que se valide la fuente, se presente comparación previa y exista autorización.
+
+**Entregable:** matriz por ley con artículo/transitorio, página PDF, chunk esperado/actual, defecto, evidencia y estado. Cualquier corrección propuesta debe señalar el archivo fuente o procesador responsable.
+
+#### C-03 — Conciliación del conteo 62/64 del Cuadro 17 del PDDU
+
+**Relacionados:** plan inicial M1/M3; pipeline modular M1/M2; J-19 y el inventario de cuadros PDDU.
+
+- Localizar los documentos y artefactos que reportan 62 y 64 bandas/elementos.
+- Determinar si los conteos usan la misma unidad: bandas, filas, segmentos, continuaciones o registros estructurados.
+- Cotejar títulos, páginas, continuaciones, celdas fusionadas, duplicaciones y límites de cada elemento contra el PDF.
+- Identificar exactamente qué dos elementos explican la diferencia, si la diferencia se confirma; no asumir de antemano que se trata de dos bandas omitidas.
+- Conservar el inventario con identificadores estables y páginas de procedencia.
+
+**Entregable:** conciliación reproducible 62/64, con lista nominal de elementos y explicación de cada diferencia o bloqueo.
+
+#### C-04 — Significado y tratamiento de «condicionados» en el Cuadro 15 del PDDU
+
+**Relacionados:** plan inicial M1/M3/M4; pipeline modular M1/M2/M5/M6; J-19, J-22 y el pendiente de aliases del Cuadro 15.
+
+- Localizar el término y sus apariciones en el PDF, encabezados, celdas, notas y artefactos derivados.
+- Determinar primero qué dice literalmente la fuente y dónde aparece; no asumir que «condicionados» constituye una categoría/estado independiente.
+- Distinguir el texto literal de la nota o condición, la representación estructurada y cualquier interpretación.
+- Verificar que las 118 actividades, 826 celdas, zonificaciones y notas tengan trazabilidad, sin convertir condiciones en permisos o prohibiciones.
+- Someter la interpretación normativa y su efecto sobre la consulta a revisión jurídica humana.
+- No modificar esquema, aliases, datos de Aurora, recuperador ni frontend como parte de esta comprobación.
+
+**Entregable:** ficha de cotejo del Cuadro 15 con página, celda/actividad, texto literal, nota asociada, representación actual y pregunta jurídica pendiente.
+
+#### C-05 — Estado real de Aurora, reversibilidad y autorización jurídica
+
+**Relacionados:** plan inicial M2/M3/M8; pipeline modular M3/M4/M8; J-17/J-22/J-25/J-26.
+
+- Antes de cualquier carga, verificar el estado real del esquema y los datos de Aurora; los conteos históricos no acreditan el estado actual.
+- Contrastar los registros locales con la carga histórica conocida y señalar explícitamente cualquier dato que no pueda confirmarse.
+- Revisar estáticamente el procedimiento de carga y el posible rollback por `document_id`: alcance de borrado/reemplazo, claves foráneas, transacciones, respaldo y recuperación.
+- Preparar una propuesta de operación reversible, sin ejecutarla.
+- Obtener revisión jurídica de vigencia, significado de estados/notas, aplicabilidad y suficiencia de citas antes de utilizar las estructuras como fundamento.
+- No conectarse ni ejecutar consultas contra Aurora, no cargar ni modificar datos, no alterar esquema y no desplegar sin autorización expresa específica.
+
+**Entregable:** diagnóstico documentado de esquema/datos (cuando exista autorización para consulta de solo lectura), revisión estática del cargador/rollback y plan de operación con riesgos, respaldos, validaciones y autorizaciones requeridas.
+
+### 3. Cotejos que debe realizar una persona
+
+Las siguientes comprobaciones son más confiables y eficientes mediante revisión visual directa del PDF, con registro de página y resultado. Copilot puede preparar las referencias y señalar diferencias, pero no sustituye la observación humana:
+
+1. **PDDU, Cuadro 17:** cotejo visual de cada banda, continuación y celda fusionada en las páginas correspondientes para resolver el conteo 62/64. La inspección debe registrar qué se contó y evitar comparar unidades distintas.
+2. **PDDU, Cuadro 15:** lectura visual del encabezado, celdas y notas donde aparezca «condicionados». La determinación de su significado y efecto normativo requiere además revisión jurídica humana.
+3. **PPCU, matriz de intervención/catalogación, página 119:** la Bitácora ya registra que la resolución de la imagen impide un cotejo completo. Solo una persona que inspeccione el original legible puede decidir si los valores se distinguen; no completar por inferencia.
+4. **Cualquier discrepancia OCR o de estructura detectada en las tres leyes:** Copilot puede localizar y comparar texto, pero los casos dudosos de encabezados, signos, tablas, transitorios o distribución visual deben cotejarse contra la página del PDF.
+5. **Aceptación jurídica final de los cinco instrumentos:** la vigencia, interpretación, aplicabilidad y suficiencia de una disposición/cita no se resuelven con pruebas de software ni con coincidencia textual.
+
+### 4. Verificaciones automatizables por Copilot
+
+Copilot puede realizar primero, en modo de solo lectura y sobre el repositorio local:
+
+- inventario de los archivos fuente y derivados existentes, tamaños y hashes;
+- validación sintáctica de JSON y esquemas ya definidos;
+- conteos reproducibles de registros, actividades, celdas, chunks, artículos, transitorios y bandas, indicando exactamente qué unidad cuenta cada script;
+- búsqueda de encabezados/artículos/transitorios y comparación de índices, texto revisado y chunks;
+- detección de IDs duplicados, referencias ausentes, chunks vacíos, metadatos inconsistentes y relaciones documento/chunk;
+- comparación de scripts, tests y artefactos de carga, incluyendo alcance de rollback;
+- ejecución de pruebas locales no destructivas ya existentes, con comando y salida completos.
+
+Una comprobación automatizada no convierte un resultado en validación jurídica ni autoriza regenerar artefactos. Los conteos deben acompañarse de la lista de elementos que los componen.
+
+### 5. Secuencia de cierre y puertas de avance
+
+1. Ejecutar las verificaciones locales de solo lectura de C-01 a C-04 y preparar la evidencia para los cotejos humanos.
+2. Realizar los cotejos visuales señalados en la sección 3 y registrar las decisiones humanas, sin alterar los originales.
+3. Integrar resultados y bloqueos en la matriz M1. Distinguir errores confirmados, diferencias de conteo, dudas documentales y cuestiones jurídicas.
+4. Solicitar aceptación expresa de M1. Si quedan bloqueos, describir su impacto y solicitar decisión; no declarar cierre tácito.
+5. Solo después de aceptar M1, proponer el paquete M2/M3 correspondiente. La generación o regeneración de chunks, embeddings y cualquier carga permanecen sujetas a autorización.
+6. Revisar Aurora, rollback y datos únicamente bajo autorización específica. La revisión jurídica es una condición independiente y no se sustituye por la aceptación técnica.
+7. Continuar con los módulos restantes del plan original de Semana 10: recuperación y evaluación; generación/citas; integración/API/frontend; documentación, seguridad, operación, demo y entrega.
+
+### 6. Restricciones y estado
+
+- M1 permanece **abierto**; esta entrada no acepta ni cierra el módulo.
+- M2 y los módulos posteriores no se consideran iniciados por esta actualización.
+- No modificar PDFs originales, fuentes revisadas, JSON, procesador, chunks, embeddings, retriever, Lambda, API, frontend, Aurora, IAM, Terraform ni recursos AWS durante las verificaciones iniciales.
+- No invocar Bedrock, ejecutar cargas, desplegar, reconstruir ni destruir DEV.
+- No cambiar `needs_review`, `estado_revision` ni estados literales.
+- No incorporar reformas posteriores al corpus ni reabrir J-26.
+- No hacer commit/push local desde Copilot sin autorización expresa. Esta actualización documental se publicó directamente en GitHub, rama `mvp-estancia`.
+
