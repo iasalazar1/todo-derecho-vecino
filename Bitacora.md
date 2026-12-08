@@ -2871,3 +2871,112 @@ Una comprobación automatizada no convierte un resultado en validación jurídic
 - No incorporar reformas posteriores al corpus ni reabrir J-26.
 - No hacer commit/push local desde Copilot sin autorización expresa. Esta actualización documental se publicó directamente en GitHub, rama `mvp-estancia`.
 
+
+
+## 7-dic-2026 — Registro de cotejos humanos 1–14 (PPCU, PDDU y leyes)
+
+**Alcance:** incorporar los resultados comunicados por el usuario para los 14 cotejos humanos. Esta nota documenta observaciones de fuente, decisiones de representación y pendientes. No modifica PDF, archivos reviewed, JSON, chunks, embeddings, recuperador, Aurora, Lambda, API ni frontend. Tampoco declara aceptado M1.
+
+### A. PPCU Hipódromo
+
+**Cotejo Humano 1 — Tabla 08, página 35**
+- Archivo: `PPCU_Hipodromo_tabla_08.json`.
+- Resultado: la extracción es correcta. La celda dice literalmente «Sinaloa s/Nuevo».
+- Tratamiento: conservar el texto literal; no corregirlo editorialmente.
+
+**Cotejo Humano 2 — Tabla 09, páginas 36–37**
+- Archivo: `PPCU_Hipodromo_tabla_09.json`.
+- Resultado: son dos filas separadas. «Cámara de Comercio» corresponde al domicilio «Guanajuato #69» y «Amado Nervo» corresponde a «Bajío #307». La calle «Choapan» está correctamente transcrita.
+- Tratamiento: conservar la separación de las dos filas y sus correspondencias. No fusionar los registros.
+
+**Cotejo Humano 3 — Instrumentación físico-natural, páginas 111–112**
+- Archivo: `PPCU_Hipodromo_instrumentacion_fisico_natural.json`.
+- Resultado: el fragmento «…Operación Hidráulica) programará…» pertenece a la celda anterior, cuyo subprograma es «Mejoramiento Ambiental. Renovación…».
+- Tratamiento: registrar la continuidad de la celda; no tratar el fragmento como una fila independiente.
+
+**Cotejo Humano 4 — Instrumentación de equipamiento, página 112**
+- Archivo: `PPCU_Hipodromo_instrumentacion_equipamiento.json`.
+- Resultado: la nota del JSON es correcta. Una sola celda contiene dos acciones del subprograma, separadas por punto y seguido, y una sola instrumentación.
+- Tratamiento: conservar una celda; no dividirla en dos.
+
+**Cotejo Humano 5 — Instrumentación de vialidad y transporte, página 112**
+- Archivo: `PPCU_Hipodromo_instrumentacion_vialidad_transporte.json`.
+- Resultado: la extracción del JSON es correcta.
+- Tratamiento: no se identifica corrección derivada de este cotejo.
+
+**Cotejo Humano 6 — Instrumentación de sitios patrimoniales, página 113**
+- Archivo: `PPCU_Hipodromo_instrumentacion_sitios_patrimoniales.json`.
+- Resultado: el texto está completo y contiene dos acciones del subprograma y varias instrumentaciones. El JSON las representa actualmente como dos filas, aunque el cotejo humano identifica una sola fila extensa.
+- Tratamiento: no modificar ahora la estructura. Se conserva la observación para decidir si la diferencia de representación afecta la recuperación; el usuario considera que posiblemente no sea necesario cambiarla.
+
+**Cotejo Humano 7 — Instrumentación de infraestructura, página 114**
+- Archivo: `PPCU_Hipodromo_instrumentacion_infraestructura.json`.
+- Resultado: los textos están completos.
+- Tratamiento: no se identifica corrección derivada de este cotejo.
+
+**Cotejo Humano 8 — Acciones prioritarias, páginas 101–104**
+- Archivo: `PPCU_Hipodromo_acciones_prioritarias.json`.
+- Resultado reportado por el usuario: el JSON actual contiene 56 páginas y se encuentra en el entorno local.
+- Límite de verificación: el artefacto local no se ha inspeccionado ni se ha confirmado que esté incorporado en GitHub. Por tanto, el antecedente anterior de cero filas queda actualizado como observación histórica, pero no se declara validado el nuevo archivo ni se considera cerrado el elemento del inventario hasta comprobar el artefacto local y su estructura.
+- Tratamiento: no sobrescribir ni sustituir archivos. Mantener la verificación pendiente de la versión local.
+
+**Cotejo Humano 9 — Matriz de intervención por calidad de catalogación, página 119**
+- Archivo: `PPCU_Hipodromo_matriz_intervencion_catalogacion.json`.
+- Resultado: la matriz no es legible en el PDF disponible. Se requiere consultar el texto original para determinar si existe una versión legible.
+- Tratamiento: trasladar esta actividad a trabajo posterior al cronograma de 10 semanas. No completar valores por inferencia ni declarar resuelta la matriz.
+
+### B. PDDU Cuauhtémoc
+
+**Cotejo Humano 10 — Artefacto denominado `PDDU-CUAUHTÉMOC_cuadro_17.json`, páginas 97–107**
+- Resultado: el JSON reúne varias tablas y su nombre/identificador actual no describe adecuadamente la estructura. El Cuadro 17 propiamente dicho en la página 97 es una tabla de cuatro filas, incluido el título. El JSON, en cambio, inicia en la página 97 y termina en la 107.
+- La revisión humana identifica las siguientes tablas asociadas a acciones estratégicas:
+  1. Página 98: tabla completa en esa página.
+  2. Páginas 99–100: tabla que inicia en la 99 y continúa hasta la 100.
+  3. Páginas 101–102: tabla que inicia en la 101 y termina en la 102.
+  4. Páginas 102–103: tabla que inicia en la 102 y termina en la 103.
+  5. Página 103: tabla que inicia y termina en esa página.
+  6. Página 104: tabla que inicia y termina en esa página.
+  7. Página 106: tabla que inicia y termina en esa página.
+  8. Página 107: tabla que inicia y termina en esa página.
+- Cada tabla se asocia a una acción estratégica; por ejemplo, «6.1.1 Socioeconómicas» corresponde a la tabla de la página 98. Las tablas que comienzan en la página 98 utilizan las columnas «Programa», «Subprograma», «Ubicación» y «Plazos de Ejecución». El número de filas debe determinarse distinguiendo el contenido de cada columna; no basta contar bandas de texto sin identificar su columna.
+- Tratamiento: revisar el modelo de datos y la denominación del artefacto para representar por separado las tablas y su acción estratégica asociada. La lista de la página 105 debe conservarse como elemento separado. No asumir que las 64 bandas previamente reportadas equivalen a filas homogéneas de una sola tabla.
+
+**Cotejo Humano 11 — Cuadro 15, notas 1 y 2**
+- Archivo: `PDDU-CUAUHTÉMOC_cuadro_15.json`.
+- Resultado: el usuario identifica el significado de las notas de la siguiente manera:
+  - **Nota 1:** «En las Colonias: Morelos, Peralvillo, Ex Hipódromo de Peralvillo, Maza, Felipe Pescador, Valle Gómez, Tránsito, Esperanza y Paulino Navarro, con zonificación Habitacional se permitirá el Comercio vecinal de productos alimenticios frescos o semiprocesados y el Comercio vecinal de productos básicos, de uso personal y doméstico en planta baja y en un área máxima de 50 m2.»
+  - **Nota 2:** «En las Colonias Juárez (excepto el Sector Oriente de la Colonia Juárez), Roma Norte y Tabacalera con zonificación HM, se permitirán estos usos del suelo, sólo en los predios localizados sobre los corredores urbanos con zonificación HO y HM.»
+- Interpretación comunicada por el usuario: son condicionantes para permisos de actividades de uso de suelo, aplicables únicamente en determinadas colonias; no son condiciones de carácter general.
+- Tratamiento: conservar las notas completas y su asociación con las celdas correspondientes. La revisión humana aclara su alcance descriptivo, pero no sustituye la revisión jurídica de su efecto normativo.
+
+**Cotejo Humano 12 — Inmuebles con uso autorizado, páginas 89–93**
+- Archivo: `PDDU-CUAUHTÉMOC_inmuebles_uso_autorizado.json`.
+- Resultado: las páginas 80 y 85 no guardan relación con el cuadro de inmuebles con uso autorizado. El JSON identifica correctamente el inicio en la página 89 y el final en la página 93.
+- Tratamiento: cada fila que contenga un inmueble o dirección con la leyenda «condicionado» debe conservar íntegramente el texto «Cambio condicionado a cumplir con el procedimiento establecido en el Artículo 26 de la LDUDF», asociado al inmueble o dirección correspondiente. No convertir esa condición particular en un estado general del Cuadro 15.
+
+### C. Corpus de leyes
+
+**Cotejo Humano 13 — LEM 5.4, artículo 4, fracción XIII**
+- Archivo: `leyes_cdmx/LEY_DE_ESTABLECIMIENTOS_MERCANTILES_PARA_LA_CDMX_5.4_reviewed_chunks.json`.
+- Verificación en GitHub: el commit `f11866baabecb8f2907364f799b3b72307d51810` (6-dic-2026) incluye la versión regenerada del JSON de chunks de LEM y su respaldo `.backup-20261201-195542.j28`. El archivo actual contiene 343 chunks.
+- El chunk `7605c19b4822` existe. Sus metadatos identifican `articulo: "4"`, `fraccion: "XIII"`; su texto incorpora las fracciones XIII bis, XIII ter y XIII quáter dentro del mismo chunk y la cita corresponde al artículo 4, fracción XIII.
+- El mismo commit incorpora el JSON regenerado de LCC con 489 chunks y su respaldo J-28.
+- Conclusión: la regeneración asociada a J-28 sí quedó incorporada en GitHub; el artículo 4, fracción XIII y sus apartados bis/ter/quáter ya están en el chunk señalado. No se requiere regenerar de nuevo por este cotejo. Esta constatación de estructura no constituye una conclusión sobre la vigencia o los efectos jurídicos de esas disposiciones.
+
+**Cotejo Humano 14 — LCC 2.9, tabla del artículo 32, páginas 20–21**
+- Archivo: `LEY_DE_CULTURA_CIVICA_DE_LA_CIUDAD_DE_MEXICO_2.9_reviewed_chunks.json` y el artefacto estructurado que se defina para la tabla.
+- Resultado: esta tabla debe recuperarse mediante el recuperador estructurado; no debe depender exclusivamente de recuperación semántica de texto lineal.
+- Antecedente: J-28 ya documenta que el texto corrido conserva las filas, pero que no existe un archivo estructurado de la tabla.
+- Tratamiento: registrar como trabajo pendiente el diseño de extracción/representación y recuperación estructurada para que la tabla pueda consultarse conservando filas, columnas, valores y procedencia. No modificar ahora el retriever, el esquema de Aurora ni crear tablas nuevas.
+
+### D. Estado derivado de los 14 cotejos
+
+- **Cotejos con resultado humano confirmado:** 1, 2, 3, 4, 5, 7, 11 (aclaración descriptiva de las notas) y 12.
+- **Cotejo 13:** confirmado contra el archivo y el historial de GitHub; J-28 ya había regenerado y publicado los chunks.
+- **Cotejo 6:** texto completo; discrepancia de representación entre una fila visual y dos filas JSON queda documentada, sin cambio autorizado ni necesidad demostrada de modificarla.
+- **Cotejo 8:** existencia de un JSON local de 56 páginas reportada por el usuario; falta inspección directa y confirmación de versionado.
+- **Cotejo 9:** pospuesto para después del cronograma de 10 semanas.
+- **Cotejo 10:** pendiente rediseñar la representación del conjunto de tablas por acción estratégica.
+- **Cotejo 14:** pendiente habilitar recuperación estructurada de la tabla del artículo 32.
+- Estos resultados no aceptan M1 ni autorizan M2/M3, regeneración de artefactos, carga de datos o cambios al recuperador.
+
